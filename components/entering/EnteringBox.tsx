@@ -84,7 +84,7 @@ const EnteringBox: React.FC<Props> = ({
               id="email"
               placeholder="enterYourEmail"
               required={true}
-              title={title === "login" ? "test@info.co" : undefined}
+              title={title === "login" ? "test@info.com" : undefined}
             />
 
             <Input
