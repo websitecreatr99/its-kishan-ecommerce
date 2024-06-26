@@ -38,7 +38,7 @@ export type TImage = {
 export interface IProduct {
   image: any;
   name: string;
-  slug: TSlug;
+  slug: string;
   price: number;
   discount?: number;
   details?: IProductDetails[];

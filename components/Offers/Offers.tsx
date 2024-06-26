@@ -4,10 +4,113 @@ import { useSelector } from "react-redux";
 import { IProduct } from "../../lib/types/products";
 import CarouselBoxCard from "../UI/CarouselBox/CarouselBoxCard";
 
+// Dummy data for testing
+const dummyOfferProducts: IProduct[] = [
+  {
+    image: "/path/to/image1.jpg",
+    name: "Product 1",
+    slug: "product-1", // Correctly using string type for slug
+    price: 100,
+    brand: "Brand A",
+    category: ["Category A", "Category B"],
+    starRating: 4.5,
+  },
+  {
+    image: "/path/to/image2.jpg",
+    name: "Product 2",
+    slug: "product-2",
+    price: 200,
+    discount: 20,
+    brand: "Brand B",
+    category: ["Category C"],
+    starRating: 4.0,
+  },
+  {
+    image: "/path/to/image3.jpg",
+    name: "Product 3",
+    slug: "product-3",
+    price: 300,
+    brand: "Brand C",
+    category: ["Category A", "Category D"],
+    isOffer: true,
+    starRating: 4.2,
+  },
+  {
+    image: "/path/to/image4.jpg",
+    name: "Product 4",
+    slug: "product-4",
+    price: 400,
+    brand: "Brand D",
+    category: ["Category A", "Category D"],
+    isOffer: true,
+    starRating: 4.2,
+  },
+  {
+    image: "/path/to/image5.jpg",
+    name: "Product 5",
+    slug: "product-5",
+    price: 500,
+    brand: "Brand D",
+    category: ["Category A", "Category D"],
+    isOffer: true,
+    starRating: 4.2,
+  },
+  {
+    image: "/path/to/image6.jpg",
+    name: "Product 6",
+    slug: "product-6",
+    price: 600,
+    brand: "Brand D",
+    category: ["Category A", "Category D"],
+    isOffer: true,
+    starRating: 4.2,
+  },
+  {
+    image: "/path/to/image7.jpg",
+    name: "Product 7",
+    slug: "product-7",
+    price: 700,
+    brand: "Brand D",
+    category: ["Category A", "Category D"],
+    isOffer: true,
+    starRating: 4.2,
+  },
+  {
+    image: "/path/to/image8.jpg",
+    name: "Product 8",
+    slug: "product-8",
+    price: 800,
+    brand: "Brand D",
+    category: ["Category A", "Category D"],
+    isOffer: true,
+    starRating: 4.2,
+  },
+  {
+    image: "/path/to/image9.jpg",
+    name: "Product 9",
+    slug: "product-9",
+    price: 900,
+    brand: "Brand D",
+    category: ["Category A", "Category D"],
+    isOffer: true,
+    starRating: 4.2,
+  },
+  {
+    image: "/path/to/image10.jpg",
+    name: "Product 10",
+    slug: "product-10",
+    price: 1000,
+    brand: "Brand D",
+    category: ["Category A", "Category D"],
+    isOffer: true,
+    starRating: 4.2,
+  },
+  // Add more dummy products as needed
+];
+
 const Offers = () => {
-  const OfferProducts = useSelector(
-    (state: any) => state.specialOfferProductsList.specialOfferProducts
-  );
+  // Using dummy data instead of fetching from Redux
+  const OfferProducts = dummyOfferProducts;
 
   return (
     <div className="md:mt-10 w-full xl:max-w-[2100px] mx-auto">
