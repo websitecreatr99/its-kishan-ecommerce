@@ -51,7 +51,7 @@ const CartBox = () => {
           </span>
         </header>
         <hr className="mt-2" />
-        <div>
+        {/* <div>
           <>
             {cartItems.length ? (
               cartItems.map((item) => {
@@ -63,7 +63,7 @@ const CartBox = () => {
               </p>
             )}
           </>
-        </div>
+        </div> */}
         {cartItems.length ? (
           <div className="flex items-center sticky bottom-0 left-0 right-0 bg-palette-card font-normal py-3 px-4">
             <div className="flex flex-col flex-grow ltr:mr-2 rtl:ml-2">
