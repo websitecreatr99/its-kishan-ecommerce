@@ -11,7 +11,7 @@ const SimilarProducts: React.FC<Props> = ({ products }) => {
     <div>
       <CarouselBox title="similarProducts" full={true}>
         {products.map((product) => (
-          <CarouselBoxCard key={product.slug.current} product={product} />
+          <CarouselBoxCard key={product.slug} product={product} />
         ))}
       </CarouselBox>
     </div>

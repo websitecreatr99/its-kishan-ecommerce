@@ -15,7 +15,7 @@ const Favorites = () => {
         <div className="grid gap-4 grid-cols-6 lg:grid-cols-12">
           {favoriteItems.map((favoriteItem) => (
             <FavoriteItem
-              key={favoriteItem.slug.current}
+              key={favoriteItem.slug}
               product={favoriteItem}
             />
           ))}

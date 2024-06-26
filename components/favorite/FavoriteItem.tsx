@@ -34,7 +34,7 @@ const FavoriteItem: React.FC<Props> = ({ product }) => {
   return (
     <div className="col-span-6 sm:col-span-3 lg:col-span-4 xl:col-span-3 flex flex-col w-full h-full px-2 my-2 shadow-lg rounded-md bg-palette-card relative">
       <Link
-        href={`/${product.category[0]}/${product.category[1]}/${product.category[2]}/${product.slug.current}`}
+        href={`/${product.category[0]}/${product.category[1]}/${product.category[2]}/${product.slug}`}
       >
         <a className="flex flex-col w-full p-3 flex-grow">
           <div className="text-center">
@@ -76,7 +76,7 @@ const FavoriteItem: React.FC<Props> = ({ product }) => {
         </button>
         <button
           className="flex items-center border-2 border-gray-600/40 dark:border-gray-200/60 shadow-md rounded-md py-1 px-3 text-palette-base/60 text-sm sm:text-base"
-          onClick={() => onRemoveFavoriteItem(product.slug.current)}
+          onClick={() => onRemoveFavoriteItem(product.slug)}
         >
           <span className="ltr:mr-1 rtl:ml-1">
             <HiOutlineTrash />

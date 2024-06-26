@@ -14,13 +14,13 @@ const ProductPageActions: React.FC<Props> = ({ product }) => {
     (state: IFavoriteRootState) => state.favorite.items
   );
   const isInFavorite = favoriteItems.some(
-    (item) => item.slug.current === product.slug.current
+    (item) => item.slug === product.slug
   );
   let FavoriteIcon = isInFavorite ? RiHeartFill : RiHeartAddLine;
   function toggleFavoriteHandler() {
     !isInFavorite
       ? dispatch(favoriteActions.addToFavorite(product))
-      : dispatch(favoriteActions.removeFromFavorite(product.slug.current));
+      : dispatch(favoriteActions.removeFromFavorite(product.slug));
   }
   return (
     <div className=" py-4 -mt-6 flex flex-col justify-evenly absolute top-0 ltr:left-0 rtl:right-0 md:static rounded-lg z-10">
