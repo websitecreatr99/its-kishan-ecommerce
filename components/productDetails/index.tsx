@@ -13,7 +13,7 @@ interface Props {
 const ProductDetails: React.FC<Props> = ({ product, products }) => {
   const similarProductsList = products
     .filter(
-      (similarProduct) => similarProduct.slug.current !== product.slug.current
+      (similarProduct) => similarProduct.slug !== product.slug
     )
     .slice(0, 10);
 

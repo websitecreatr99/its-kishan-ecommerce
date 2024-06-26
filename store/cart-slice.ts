@@ -20,7 +20,7 @@ const cartSlice = createSlice({
       const newItem = action.payload.product;
 
       const existingItem = state.items.find(
-        (item) => item.slug.current === newItem.slug.current
+        (item) => item.slug.current === newItem.slug
       );
 
       state.totalQuantity = state.totalQuantity + action.payload.quantity;
@@ -41,11 +41,11 @@ const cartSlice = createSlice({
             ? calculateDiscountPercentage(newItem.price, newItem.discount)
             : newItem.price) * action.payload.quantity;
 
-        state.items.push({
-          ...newItem,
-          quantity: action.payload.quantity,
-          totalPrice,
-        });
+        // state.items.push({
+        //   ...newItem,
+        //   quantity: action.payload.quantity,
+        //   totalPrice,
+        // });
       } else {
         const totalPrice =
           existingItem.totalPrice +
