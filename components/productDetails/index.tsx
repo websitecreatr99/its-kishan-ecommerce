@@ -11,7 +11,7 @@ interface Props {
   product: IProduct;
   products: IProduct[];
 }
-const ProductDetails = () => {
+const ProductDetails = () => {  //const ProductDetails: React.FC<Props> = ({ product, products }) => {
   const product: IProduct = Products[0];
   const products: IProduct[] = Products;
   const similarProductsList = products

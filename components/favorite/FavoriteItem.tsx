@@ -76,7 +76,7 @@ const FavoriteItem: React.FC<Props> = ({ product }) => {
         </button>
         <button
           className="flex items-center border-2 border-gray-600/40 dark:border-gray-200/60 shadow-md rounded-md py-1 px-3 text-palette-base/60 text-sm sm:text-base"
-          onClick={() => onRemoveFavoriteItem(product.slug)}
+          onClick={() => onRemoveFavoriteItem(product.slug.current)}
         >
           <span className="ltr:mr-1 rtl:ml-1">
             <HiOutlineTrash />

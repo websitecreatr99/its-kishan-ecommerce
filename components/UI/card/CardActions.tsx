@@ -28,7 +28,7 @@ const CardActions: React.FC<Props> = ({ product }) => {
     (state: IFavoriteRootState) => state.favorite.items
   );
   const isInFavorite = favoriteItems.some(
-    (item) => item.slug === product.slug
+    (item) => item.slug.current === product.slug.current
   );
   const FavoriteIcon = isInFavorite ? RiHeartFill : RiHeartAddLine;
 
@@ -42,7 +42,7 @@ const CardActions: React.FC<Props> = ({ product }) => {
   function toggleFavoriteHandler() {
     !isInFavorite
       ? dispatch(favoriteActions.addToFavorite(product))
-      : dispatch(favoriteActions.removeFromFavorite(product.slug));
+      : dispatch(favoriteActions.removeFromFavorite(product.slug.current));
   }
 
   return (
