@@ -13,14 +13,15 @@ interface Props {
 
 const Card: React.FC<Props> = ({ product }) => {
   // Check if the image path is a relative path or an actual URL
-  const imageUrl = product.image[0].startsWith("/")
-    ? product.image[0]
-    : `/images/${product.image[0]}`;
+  const imageUrl = product.image.url
+  // const imageUrl = product.image[0].startsWith("/")
+  //   ? product.image[0]
+  //   : `/images/${product.image[0]}`;
 
   return (
     <div className="col-span-6 sm:col-span-3 md:col-span-4 lg:col-span-3 2xl:col-span-2 shadow-xl my-1 md:my-4 ltr:mr-2 rtl:ml-1 md:mx-6  bg-palette-card rounded-xl flex relative">
       <Link
-        href={`/${product.category[0]}/${product.category[1]}/${product.category[2]}/${product.slug}`}
+        href={`/${product.category[0]}/${product.category[1]}/${product.category[2]}/${product.slug.current}`}
       >
         <a className="flex md:items-center md:flex-col relative w-full">
           <div className="w-1/2 md:w-full relative bg-slate-400/30 px-1 md:px-6 py-2 rounded-bl-xl rounded-tl-xl md:rounded-tr-xl md:rounded-bl-none rtl:order-2 rtl:md:order-none flex flex-col justify-between items-center">

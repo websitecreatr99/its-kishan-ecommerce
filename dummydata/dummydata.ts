@@ -271,6 +271,54 @@ const Products: IProduct[] = [
     brand: "HomeTech",
     category: ["Smart Home", "Electronics"],
     starRating: 4.3,
+  },
+  {
+    image: {
+    _key: "image1",
+    _type: "image",
+    asset: {
+      _ref: "imageAsset1",
+      _type: "reference",
+    },
+    url: "/path/to/image1.jpg", // Add image path here
+  },
+    name: "Smart Assistant",
+    slug: { _type: "slug", current: "smart-assistant" } as TSlug,
+    price: 250,
+    details: [
+      {
+        wireless: true,
+        bluetooth: true,
+        microphone: true,
+      }
+    ] as IProductDetails[],
+    brand: "HomeTech",
+    category: ["Smart Home", "Electronics"],
+    starRating: 4.3,
+  },
+  {
+    image: {
+    _key: "image1",
+    _type: "image",
+    asset: {
+      _ref: "imageAsset1",
+      _type: "reference",
+    },
+    url: "/path/to/image1.jpg", // Add image path here
+  },
+    name: "Smart Home",
+    slug: { _type: "slug", current: "smart-home" } as TSlug,
+    price: 250,
+    details: [
+      {
+        wireless: true,
+        bluetooth: true,
+        microphone: true,
+      }
+    ] as IProductDetails[],
+    brand: "HomeTech",
+    category: ["Smart Home", "Electronics"],
+    starRating: 4.3,
   }
 ];
 
