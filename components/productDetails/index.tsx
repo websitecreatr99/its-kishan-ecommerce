@@ -5,15 +5,18 @@ import ImageSection from "./ImageSection";
 import DetailsSection from "./DetailsSection";
 import Benefits from "../Benefits";
 import SimilarProducts from "./SimilarProducts";
+import Products from "../../dummydata/dummydata"
 
 interface Props {
   product: IProduct;
   products: IProduct[];
 }
-const ProductDetails: React.FC<Props> = ({ product, products }) => {
+const ProductDetails = () => {
+  const product: IProduct = Products[0];
+  const products: IProduct[] = Products;
   const similarProductsList = products
     .filter(
-      (similarProduct) => similarProduct.slug !== product.slug
+      (similarProduct) => similarProduct.slug.current !== product.slug.current
     )
     .slice(0, 10);
 
