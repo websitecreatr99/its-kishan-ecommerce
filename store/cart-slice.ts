@@ -20,7 +20,7 @@ const cartSlice = createSlice({
       const newItem = action.payload.product;
 
       const existingItem = state.items.find(
-        (item) => item.slug.current === newItem.slug
+        (item) => item.slug.current === newItem.slug.current
       );
 
       state.totalQuantity = state.totalQuantity + action.payload.quantity;
