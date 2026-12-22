@@ -168,7 +168,7 @@ const OrderPage: NextPage = () => {
 
   return (
     <div>
-      <Breadcrumb />
+      <Breadcrumb lastLabel={order?.ref} />
       <div className="max-w-[900px] mx-auto px-2 md:px-6 mb-12">
         {loadError ? (
           <p className="text-center text-palette-mute text-lg mt-12">

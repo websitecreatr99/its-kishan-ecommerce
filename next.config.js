@@ -10,6 +10,12 @@ const nextConfig = {
   images: {
     domains: ["cdn.sanity.io"],
   },
+  // the "Admin" breadcrumb links here; the admin area is the orders page
+  async redirects() {
+    return [
+      { source: "/admin", destination: "/admin/orders", permanent: false },
+    ];
+  },
   webpack: function (config, { isServer }) {
     if (!isServer) {
       // lib/localDb.ts is server-only; stub Node built-ins in browser bundles.
