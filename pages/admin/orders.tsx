@@ -95,7 +95,7 @@ const AdminOrders: NextPage = () => {
 
   return (
     <div>
-      <Breadcrumb />
+      <Breadcrumb lastLabel={t.adminOrders} />
       <div className="max-w-[1200px] mx-auto px-2 md:px-6 mb-12">
         <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
           <h2 className="text-lg md:text-2xl font-bold">{t.adminOrders}</h2>

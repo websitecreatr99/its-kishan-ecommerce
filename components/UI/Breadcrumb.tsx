@@ -13,13 +13,19 @@ const convertBreadcrumb = (str: string) => {
     .replace(/ue/g, "ü");
 };
 
-const Breadcrumb = () => {
+interface Props {
+  // Label for the last crumb, e.g. an order reference instead of its id.
+  lastLabel?: string;
+}
+
+const Breadcrumb: React.FC<Props> = ({ lastLabel }) => {
   const { t } = useLanguage();
   const router = useRouter();
   const [breadcrumbs, setBreadcrumbs] = useState<IBreadcrumb[] | []>([]);
   useEffect(() => {
     if (router) {
-      const paths = router.asPath.split("/");
+      // ignore ?query and #hash (e.g. /orders/<id>?placed=1)
+      const paths = router.asPath.split(/[?#]/)[0].split("/");
       paths.shift();
 
       const pathsArray = paths.map((path, i) => {
@@ -57,7 +63,9 @@ const Breadcrumb = () => {
                 <span>/</span>
                 <Link href={breadcrumb.href}>
                   <a className="inline-block px-2">
-                    {t[convertBreadcrumb(breadcrumb.breadcrumb)]
+                    {lastLabel && i === breadcrumbs.length - 1
+                      ? lastLabel
+                      : t[convertBreadcrumb(breadcrumb.breadcrumb)]
                       ? t[convertBreadcrumb(breadcrumb.breadcrumb)]
                       : convertBreadcrumb(breadcrumb.breadcrumb)}
                   </a>
