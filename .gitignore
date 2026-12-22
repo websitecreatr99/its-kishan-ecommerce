@@ -34,3 +34,6 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
+# local user store
+/data/users.json
+/data/orders.json

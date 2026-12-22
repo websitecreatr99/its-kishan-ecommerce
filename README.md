@@ -60,43 +60,58 @@ You can visit and explore in the ZiShop template at [ZiShop.vercel.app](https://
 <p align="right">(<a href="#top">BACK TO TOP 🔝</a>)</p>
 
 ## 🚀Getting Started
-1. Sign up in [sanity.io](https://www.sanity.io/) and get `projectId` and `token`
+No external accounts are needed — the shop runs fully locally.
 
-> **Warning**&nbsp;
-> To work with sanity, people how live in Iran should run `VPN`.
-
-2. Clone the project
-  ```bash
-  git clone https://github.com/ZahraMirzaei/online-shop.git
-  ```
-3. Install project dependencies
+1. Install dependencies (an `.npmrc` enables `legacy-peer-deps`):
   ```bash
   npm install
-  #or
-  yarn add
   ```
-4. Enter your `projectId` into `lib/client.ts`
-5. Add `.env` file to root project, and enter your `token` into `.env`
-  ```js
-  NEXT_PUBLIC_SANITY_TOKEN= [ENTER YOUR TOKEN]
-  ```
-6. Go to sanity_onlineshop folder and open new terminal in this path, then
+2. Create `.env.local` with a secret used to sign login tokens:
   ```bash
-  sanity start
+  JWT_SECRET=<any long random string>
   ```
-open `http://localhost:3333` and enter products.
- 
-7. Run the development server in project root path:
-
+3. Run the dev server and open [http://localhost:3000](http://localhost:3000):
   ```bash
   npm run dev
-  # or
-  yarn dev
   ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**Data:** products (prices in ₹) are in `data/products.json` (images load from the public Sanity CDN). Users and orders are stored in MongoDB when `MONGODB_URI` is set; otherwise (local development) in `data/users.json` and `data/orders.json` (git-ignored). Product queries are GROQ, evaluated locally by `lib/catalog.ts` with groq-js.
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+### 💳 UPI & bank transfer payments (no payment gateway, no fees)
+Prices are in Indian Rupees. Customers pay straight to you, so there is no payment gateway and no fees:
+
+* **Orders up to ₹1,00,000:** UPI. The customer scans a QR code for your UPI ID.
+* **Orders above ₹1,00,000:** bank transfer (NEFT / RTGS / IMPS) to your account, because UPI apps cap a single payment at ₹1 lakh.
+
+The server picks the method from the order total (`utilities/paymentLimits.ts`).
+
+1. In `.env.local` set your UPI ID, bank account and the admin emails (see `.env.example`), then restart the server:
+   ```bash
+   UPI_ID=yourshop@okhdfcbank
+   UPI_PAYEE_NAME=ZiShop
+   BANK_ACCOUNT_NAME=Your Shop Pvt Ltd
+   BANK_ACCOUNT_NUMBER=50100123456789
+   BANK_IFSC=HDFC0001234
+   BANK_NAME=HDFC Bank, MG Road Branch
+   ADMIN_EMAILS=you@example.com
+   ```
+2. **Customer:** cart → **Checkout** → enters shipping address → **Place order**. The order page shows a UPI QR code (amount and order reference pre-filled; on mobile an **Open UPI app** button). For orders above ₹1 lakh it shows your bank account, IFSC and the order reference to put in the remarks instead. After paying, the customer enters the transaction reference: the 12-digit UPI **UTR**, or the NEFT / RTGS / IMPS reference (12–22 letters/digits).
+3. **You (admin):** log in with an admin email → account menu → **Manage Orders** (`/admin/orders`). Check your bank/UPI app for a payment with that UTR and amount, then **Mark paid** (or **Reject payment** so the customer can re-enter the UTR, or **Cancel order**).
+
+Order statuses: *Awaiting payment* → *Verifying payment* (UTR submitted) → *Paid* (or *Cancelled*). Customers see their orders at `/orders`.
+
+Prices are looked up on the server from `data/products.json` (never trusted from the browser). Orders are saved in MongoDB (or `data/orders.json` locally).
+
+> Payments are confirmed manually: the shop cannot see your bank account, so always check that the money arrived before marking an order paid.
+
+## ▲ Deploying to Vercel
+Vercel can't keep files between requests, so production needs the database:
+
+1. Create a free MongoDB Atlas cluster: in the Vercel project open **Storage / Integrations → MongoDB Atlas** (this sets `MONGODB_URI` for you), or create it at [mongodb.com/cloud/atlas](https://www.mongodb.com/cloud/atlas), allow access from anywhere (`0.0.0.0/0`, Vercel has no fixed IPs) and copy the connection string.
+2. In **Project Settings → Environment Variables** add `MONGODB_URI`, `JWT_SECRET`, `UPI_ID`, `UPI_PAYEE_NAME`, the `BANK_*` values and `ADMIN_EMAILS` (see `.env.example`).
+3. Redeploy. Collections and indexes are created automatically on first use.
+
+Without `MONGODB_URI` the deployed site still shows products, but sign-up, login and orders answer with a "Database is not configured" error. `package.json` pins Node.js 22 (`engines`).
 
 ## 🤝Contributing
 

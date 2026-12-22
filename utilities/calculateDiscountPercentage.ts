@@ -1,6 +1,7 @@
+// Discounted price, rounded to whole rupees.
 export const calculateDiscountPercentage = (
   price: number,
   discountPercentage: number
 ) => {
-  return price - price * (discountPercentage * 0.01);
+  return Math.round(price - price * (discountPercentage * 0.01));
 };

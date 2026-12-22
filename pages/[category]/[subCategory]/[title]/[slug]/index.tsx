@@ -11,7 +11,7 @@ const productDetailsPage: NextPage<{
 }> = ({ product, products }) => {
   return (
     <div>
-      <ProductDetails />   {/*product={product} products={products}*/}
+      <ProductDetails product={product} products={products} />
     </div>
   );
 };

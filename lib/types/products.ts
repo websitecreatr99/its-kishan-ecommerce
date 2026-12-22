@@ -1,7 +1,5 @@
 export interface IProductDetails {
   processor?: string;
-  resolution?: string;
-  refresh_rate?: string;
   screen?: string;
   operating_system?: string;
   ram?: string;
@@ -35,7 +33,6 @@ export type TImage = {
     _ref: string;
     _type: "reference";
   };
-  url: string;
 };
 
 export interface IProduct {

@@ -6,6 +6,10 @@ import { useLanguage } from "../../../hooks/useLanguage";
 import { AiOutlineHeart } from "react-icons/ai";
 import { IoLogOutOutline } from "react-icons/io5";
 import jsCookie from "js-cookie";
+import { useSelector } from "react-redux";
+import { BsBoxSeam } from "react-icons/bs";
+import { MdOutlineAdminPanelSettings } from "react-icons/md";
+import { IUserInfoRootState } from "../../../lib/types/user";
 
 interface Props {
   onClose: () => void;
@@ -13,6 +17,9 @@ interface Props {
 const UserAccountBox: React.FC<Props> = ({ onClose }) => {
   const { t } = useLanguage();
   const dispatch = useDispatch();
+  const userInfo = useSelector(
+    (state: IUserInfoRootState) => state.userInfo.userInformation
+  );
   function onLogoutClickHandler() {
     dispatch(userInfoActions.userLogout());
     jsCookie.remove("userInfo");
@@ -36,6 +43,36 @@ const UserAccountBox: React.FC<Props> = ({ onClose }) => {
             </a>
           </Link>
         </li>
+        <li className="my-1 py-1" onClick={onClose}>
+          <Link href={"/orders"}>
+            <a className="flex items-center hover:text-palette-primary">
+              <BsBoxSeam
+                style={{
+                  fontSize: "1.1rem",
+                  width: "1.8rem",
+                }}
+              />
+              <span className="font-normal rtl:mr-1 ltr:ml-1">{t.orders}</span>
+            </a>
+          </Link>
+        </li>
+        {userInfo?.isAdmin ? (
+          <li className="my-1 py-1" onClick={onClose}>
+            <Link href={"/admin/orders"}>
+              <a className="flex items-center hover:text-palette-primary">
+                <MdOutlineAdminPanelSettings
+                  style={{
+                    fontSize: "1.3rem",
+                    width: "1.8rem",
+                  }}
+                />
+                <span className="font-normal rtl:mr-1 ltr:ml-1">
+                  {t.adminOrders}
+                </span>
+              </a>
+            </Link>
+          </li>
+        ) : null}
         <li className="my-1 py-1" onClick={onLogoutClickHandler}>
           <Link href={`/`}>
             <a className="flex items-center hover:text-palette-primary">

@@ -5,9 +5,11 @@ import { cartUiActions } from "../../store/cartUI-slice";
 import { useLanguage } from "../../hooks/useLanguage";
 import { ICartRootState } from "../../lib/types/cart";
 import { changeNumbersFormatEnToFa } from "../../utilities/changeNumbersFormatEnToFa";
-import { gbpCurrencyFormat } from "../../utilities/currencyFormat";
+import {
+  inrCurrencyFormat,
+  CURRENCY_SYMBOL,
+} from "../../utilities/currencyFormat";
 import CartItem from "./CartItem";
-import { useExchangeRateGBPToIRR } from "../../hooks/useExchangeRateGBPToIRR";
 import { IUserInfoRootState } from "../../lib/types/user";
 
 const CartBox = () => {
@@ -32,7 +34,6 @@ const CartBox = () => {
     dispatch(cartUiActions.toggleCartBox(false));
   }
 
-  const irPrice = useExchangeRateGBPToIRR(cartTotalAmount);
 
   return (
     <div className="hidden lg:flex flex-col absolute top-full rtl:left-0 ltr:right-0 min-h-[15rem] max-h-[25rem] w-[20rem] bg-palette-card z-[110] shadow-md rounded-lg overflow-auto">
@@ -51,7 +52,7 @@ const CartBox = () => {
           </span>
         </header>
         <hr className="mt-2" />
-        {/* <div>
+        <div>
           <>
             {cartItems.length ? (
               cartItems.map((item) => {
@@ -63,20 +64,18 @@ const CartBox = () => {
               </p>
             )}
           </>
-        </div> */}
+        </div>
         {cartItems.length ? (
           <div className="flex items-center sticky bottom-0 left-0 right-0 bg-palette-card font-normal py-3 px-4">
             <div className="flex flex-col flex-grow ltr:mr-2 rtl:ml-2">
               <p className="text-sm">{t.payableAmount}</p>
               <p className="self-end text-sm font-bold">
-                {locale === "en"
-                  ? `£ ${gbpCurrencyFormat(cartTotalAmount)}`
-                  : `تومان ${irPrice}`}
+                {`${CURRENCY_SYMBOL} ${inrCurrencyFormat(cartTotalAmount, locale)}`}
               </p>
             </div>
             {!userInfo ? (
               <div onClick={onCloseCartBoxHandler}>
-                <Link href={"/login"}>
+                <Link href={"/login?redirect=/checkout"}>
                   <a className="py-2 px-3 bg-palette-primary text-[12px] text-palette-side rounded-lg">
                     {t.loginAndOrder}
                   </a>
@@ -84,7 +83,7 @@ const CartBox = () => {
               </div>
             ) : (
               <div onClick={onCloseCartBoxHandler}>
-                <Link href={"/cart"}>
+                <Link href={"/checkout"}>
                   <a className="py-2 px-10 bg-palette-primary text-[12px] text-palette-side rounded-lg">
                     {t.order}
                   </a>

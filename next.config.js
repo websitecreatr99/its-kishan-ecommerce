@@ -10,7 +10,16 @@ const nextConfig = {
   images: {
     domains: ["cdn.sanity.io"],
   },
-  webpack: function (config) {
+  webpack: function (config, { isServer }) {
+    if (!isServer) {
+      // lib/localDb.ts is server-only; stub Node built-ins in browser bundles.
+      config.resolve.fallback = {
+        ...config.resolve.fallback,
+        fs: false,
+        path: false,
+        crypto: false,
+      };
+    }
     config.module.rules.push({
       test: /\.(eot|woff|woff2|ttf|svg|png|jpg|gif)$/,
       use: {

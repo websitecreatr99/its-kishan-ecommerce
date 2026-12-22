@@ -8,13 +8,13 @@ const CartList = () => {
   return (
     <div>
       <div className="w-full xl:max-w-[2100px] mx-auto">
-        {/* {cartItems.length
+        {cartItems.length
           ? cartItems.map((cartItem: ICartProduct) => {
               return (
                 <CartItem key={cartItem.slug.current} product={cartItem} />
               );
             })
-          : null} */}
+          : null}
       </div>
     </div>
   );

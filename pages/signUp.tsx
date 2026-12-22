@@ -6,6 +6,7 @@ import EnteringBox from "../components/entering/EnteringBox";
 import { IUser } from "../lib/types/user";
 import axios from "axios";
 import { getError } from "../utilities/error";
+import { safeRedirect } from "../utilities/safeRedirect";
 import { useRouter } from "next/router";
 import { useEffect, useState } from "react";
 import { IUserInfoRootState } from "../lib/types/user";
@@ -13,15 +14,15 @@ const SignUp: NextPage = () => {
   const dispatch = useDispatch();
   const router = useRouter();
   const [errorMessage, setErrorMessage] = useState("");
-  const { redirect } = router.query;
+  const redirectTo = safeRedirect(router.query.redirect);
   const userInfo = useSelector(
     (state: IUserInfoRootState) => state.userInfo.userInformation
   );
   useEffect(() => {
     if (userInfo) {
-      router.push((redirect as string) || "/");
+      router.push(redirectTo);
     }
-  }, [userInfo, redirect, router]);
+  }, [userInfo, redirectTo, router]);
   async function signUpHandler(user: IUser) {
     const { name, email, password } = user;
     try {
@@ -32,16 +33,9 @@ const SignUp: NextPage = () => {
       });
       dispatch(userInfoActions.userLogin(data));
       jsCookie.set("userInfo", JSON.stringify(data));
-      router.push("/");
+      router.push(redirectTo);
     } catch (err: any) {
-      /* sanity.io is boycott for the people from Iran so I set cookies for whom don't use VPN in Iran*/
-      if (err.response.data.status == 500) {
-        dispatch(userInfoActions.userLogin(user));
-        jsCookie.set("userInfo", JSON.stringify(user));
-      }
       setErrorMessage(getError(err));
-      console.log(getError(err));
-      // router.push("/");
     }
   }
   return (

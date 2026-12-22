@@ -1,9 +1,11 @@
 import React from "react";
-import { useExchangeRateGBPToIRR } from "../../hooks/useExchangeRateGBPToIRR";
 import { useLanguage } from "../../hooks/useLanguage";
 import { calculateDiscountPercentage } from "../../utilities/calculateDiscountPercentage";
 import { changeNumbersFormatEnToFa } from "../../utilities/changeNumbersFormatEnToFa";
-import { gbpCurrencyFormat } from "../../utilities/currencyFormat";
+import {
+  inrCurrencyFormat,
+  CURRENCY_SYMBOL,
+} from "../../utilities/currencyFormat";
 
 interface Props {
   price: number;
@@ -18,11 +20,9 @@ const ProductPrice: React.FC<Props> = ({
   isInSlider,
 }) => {
   const { t, locale } = useLanguage();
-  const irPrice = useExchangeRateGBPToIRR(price);
   const discountPrice = discount
     ? calculateDiscountPercentage(price, discount)
     : 0;
-  const irDiscountPrice = useExchangeRateGBPToIRR(discountPrice);
 
   //style base on component position
   const textMainPriceSize = isLargeSize
@@ -46,22 +46,20 @@ const ProductPrice: React.FC<Props> = ({
               <del
                 className={`text-rose-800 dark:text-rose-200 md:text-sm ${textDiscountPriceSize}`}
               >
-                <sup className="mr-1">{locale === "en" ? "£" : ""}</sup>
+                <sup className="mr-1">{CURRENCY_SYMBOL}</sup>
                 <sub className="ml-1 text-[10px]">
-                  {locale === "fa" ? "تومان" : ""}
+                  
                 </sub>
-                {locale === "en" ? gbpCurrencyFormat(price) : irPrice}
+                {inrCurrencyFormat(price, locale)}
               </del>
               <ins
                 className={`font-bold self-end no-underline mt-1 ${textMainPriceSize}`}
               >
-                <sup className="mr-1">{locale === "en" ? "£" : ""}</sup>
+                <sup className="mr-1">{CURRENCY_SYMBOL}</sup>
                 <sub className="ml-1 text-[10px]">
-                  {locale === "fa" ? "تومان" : ""}
+                  
                 </sub>
-                {locale === "en"
-                  ? gbpCurrencyFormat(discountPrice)
-                  : irDiscountPrice}
+                {inrCurrencyFormat(discountPrice, locale)}
               </ins>
             </span>
             <span
@@ -79,12 +77,12 @@ const ProductPrice: React.FC<Props> = ({
               className={`flex items-center ${textMainPriceSize} font-bold no-underline`}
               style={{ flexDirection }}
             >
-              <sup className="mr-1 rtl:block">{locale === "en" ? "£" : ""}</sup>
+              <sup className="mr-1 rtl:block">{CURRENCY_SYMBOL}</sup>
               <span>
-                {locale === "en" ? gbpCurrencyFormat(price) : irPrice}
+                {inrCurrencyFormat(price, locale)}
               </span>
               <sub className="ml-1 text-[10px]">
-                {locale === "fa" ? "تومان" : ""}
+                
               </sub>
             </div>
           </div>
