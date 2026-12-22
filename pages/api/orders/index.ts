@@ -1,7 +1,6 @@
-import type { NextApiRequest, NextApiResponse } from "next";
-import nc from "next-connect";
 import { client } from "../../../lib/client";
-import { createOrder, listOrders, ShippingAddress } from "../../../lib/localDb";
+import { getStore, ShippingAddress } from "../../../lib/db";
+import { apiHandler } from "../../../lib/apiHandler";
 import { requireUser } from "../../../lib/apiAuth";
 import { getUpiConfig } from "../../../lib/upi";
 import { getBankConfig } from "../../../lib/bank";
@@ -34,14 +33,15 @@ function parseShipping(body: any): ShippingAddress | string {
   return { fullName, phone, address, city, state, pincode };
 }
 
-const handler = nc<NextApiRequest, NextApiResponse>();
+const handler = apiHandler();
 
 // GET /api/orders – the logged-in user's orders (admins: ?all=1 for every order)
-handler.get((req, res) => {
+handler.get(async (req, res) => {
   const user = requireUser(req, res);
   if (!user) return;
   const all = req.query.all === "1" && user.isAdmin;
-  res.send(listOrders(all ? undefined : { userId: user._id }));
+  const store = await getStore();
+  res.send(await store.listOrders(all ? undefined : { userId: user._id }));
 });
 
 // POST /api/orders  { items: [{ slug, quantity }], shipping: {...} }
@@ -113,7 +113,8 @@ handler.post(async (req, res) => {
     });
   }
 
-  const order = createOrder({
+  const store = await getStore();
+  const order = await store.createOrder({
     userId: user._id,
     email: user.email,
     items: orderItems,

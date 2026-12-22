@@ -3,6 +3,6 @@ export type {
   OrderItem,
   OrderStatus,
   ShippingAddress,
-} from "../localDb";
+} from "../db/types";
 export type { UpiPayment } from "../upi";
 export type { BankTransferDetails } from "../bank";

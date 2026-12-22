@@ -75,7 +75,7 @@ No external accounts are needed — the shop runs fully locally.
   npm run dev
   ```
 
-**Data:** products (prices in ₹) are in `data/products.json` (images load from the public Sanity CDN). Registered users are saved to `data/users.json` (git-ignored). Queries are GROQ, evaluated locally by `lib/localDb.ts` with groq-js.
+**Data:** products (prices in ₹) are in `data/products.json` (images load from the public Sanity CDN). Users and orders are stored in MongoDB when `MONGODB_URI` is set; otherwise (local development) in `data/users.json` and `data/orders.json` (git-ignored). Product queries are GROQ, evaluated locally by `lib/catalog.ts` with groq-js.
 
 ### 💳 UPI & bank transfer payments (no payment gateway, no fees)
 Prices are in Indian Rupees. Customers pay straight to you, so there is no payment gateway and no fees:
@@ -100,9 +100,18 @@ The server picks the method from the order total (`utilities/paymentLimits.ts`).
 
 Order statuses: *Awaiting payment* → *Verifying payment* (UTR submitted) → *Paid* (or *Cancelled*). Customers see their orders at `/orders`.
 
-Prices are looked up on the server from `data/products.json` (never trusted from the browser). Orders are saved in `data/orders.json` (git-ignored).
+Prices are looked up on the server from `data/products.json` (never trusted from the browser). Orders are saved in MongoDB (or `data/orders.json` locally).
 
 > Payments are confirmed manually: the shop cannot see your bank account, so always check that the money arrived before marking an order paid.
+
+## ▲ Deploying to Vercel
+Vercel can't keep files between requests, so production needs the database:
+
+1. Create a free MongoDB Atlas cluster: in the Vercel project open **Storage / Integrations → MongoDB Atlas** (this sets `MONGODB_URI` for you), or create it at [mongodb.com/cloud/atlas](https://www.mongodb.com/cloud/atlas), allow access from anywhere (`0.0.0.0/0`, Vercel has no fixed IPs) and copy the connection string.
+2. In **Project Settings → Environment Variables** add `MONGODB_URI`, `JWT_SECRET`, `UPI_ID`, `UPI_PAYEE_NAME`, the `BANK_*` values and `ADMIN_EMAILS` (see `.env.example`).
+3. Redeploy. Collections and indexes are created automatically on first use.
+
+Without `MONGODB_URI` the deployed site still shows products, but sign-up, login and orders answer with a "Database is not configured" error. `package.json` pins Node.js 22 (`engines`).
 
 ## 🤝Contributing
 

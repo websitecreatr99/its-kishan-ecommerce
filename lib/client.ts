@@ -2,14 +2,14 @@ import imageUrlBuilder from "@sanity/image-url";
 import config from "./config";
 
 // Data access: GROQ queries are evaluated against the local JSON data in
-// lib/localDb.ts. The dynamic import keeps fs/groq-js out of browser bundles
+// lib/catalog.ts. The dynamic import keeps fs/groq-js out of browser bundles
 // (client.fetch is only ever called from getStaticProps / API routes).
 export const client = {
   fetch: async <T = any>(
     query: string,
     params?: Record<string, unknown>
   ): Promise<T> => {
-    const db = await import("./localDb");
+    const db = await import("./catalog");
     return db.query<T>(query, params);
   },
 };
