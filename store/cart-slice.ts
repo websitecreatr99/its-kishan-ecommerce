@@ -41,11 +41,11 @@ const cartSlice = createSlice({
             ? calculateDiscountPercentage(newItem.price, newItem.discount)
             : newItem.price) * action.payload.quantity;
 
-        // state.items.push({
-        //   ...newItem,
-        //   quantity: action.payload.quantity,
-        //   totalPrice,
-        // });
+        state.items.push({
+          ...newItem,
+          quantity: action.payload.quantity,
+          totalPrice,
+        });
       } else {
         const totalPrice =
           existingItem.totalPrice +
@@ -98,8 +98,13 @@ const cartSlice = createSlice({
       }
     },
 
-    clearCart(state) {
-      state = initialState;
+    clearCart() {
+      return initialState;
+    },
+
+    // Restore a saved cart (e.g. from localStorage after a page reload).
+    replaceCart(_state, action: PayloadAction<ICart>) {
+      return action.payload;
     },
   },
 });

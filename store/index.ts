@@ -32,4 +32,22 @@ const store = configureStore({
     }),
 });
 
+export const CART_STORAGE_KEY = "cart";
+
+// Persist the cart so it survives reloads and the checkout flow.
+if (typeof window !== "undefined") {
+  let lastCart = store.getState().cart;
+  store.subscribe(() => {
+    const cart = store.getState().cart;
+    if (cart !== lastCart) {
+      lastCart = cart;
+      try {
+        localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cart));
+      } catch {
+        // storage unavailable (private mode / quota) – ignore
+      }
+    }
+  });
+}
+
 export default store;

@@ -7,20 +7,22 @@ import EnteringBox from "../components/entering/EnteringBox";
 import { IUser, IUserInfoRootState } from "../lib/types/user";
 import { userInfoActions } from "../store/user-slice";
 import { getError } from "../utilities/error";
+import { safeRedirect } from "../utilities/safeRedirect";
 import { useEffect, useState } from "react";
 import { useSelector } from "react-redux";
 const Login: NextPage = () => {
   const dispatch = useDispatch();
   const router = useRouter();
+  const redirectTo = safeRedirect(router.query.redirect);
   const [errorMessage, setErrorMessage] = useState("");
   const userInfo = useSelector((state: IUserInfoRootState) => {
     return state.userInfo.userInformation;
   });
   useEffect(() => {
     if (userInfo) {
-      router.push("/");
+      router.push(redirectTo);
     }
-  }, [userInfo, router]);
+  }, [userInfo, router, redirectTo]);
   async function LoginHandler(user: IUser) {
     const { email, password } = user;
     try {
@@ -30,7 +32,7 @@ const Login: NextPage = () => {
       });
       dispatch(userInfoActions.userLogin(data));
       jsCookie.set("userInfo", JSON.stringify(data));
-      router.push("/");
+      router.push(redirectTo);
     } catch (err: any) {
       setErrorMessage(getError(err));
       console.log(getError(err));

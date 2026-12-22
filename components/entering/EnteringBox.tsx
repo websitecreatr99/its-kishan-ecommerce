@@ -1,5 +1,7 @@
 import React, { useEffect, useRef } from "react";
 import Link from "next/link";
+import { useRouter } from "next/router";
+import { safeRedirect } from "../../utilities/safeRedirect";
 import Input from "../UI/Input";
 import { useLanguage } from "../../hooks/useLanguage";
 import { IUser } from "../../lib/types/user";
@@ -19,6 +21,8 @@ const EnteringBox: React.FC<Props> = ({
   const emailRef = useRef<HTMLInputElement | null>(null);
   const errorMessageRef = useRef<HTMLSpanElement | null>(null);
   const { t } = useLanguage();
+  const router = useRouter();
+  const redirect = safeRedirect(router.query.redirect, "");
 
   if (errorMessage) {
     title === "signUp" ? userNameRef.current?.focus() : null;
@@ -112,7 +116,13 @@ const EnteringBox: React.FC<Props> = ({
             {t[`${title}`]}
           </button>
         </form>
-        <Link href={`/${linkHref}`}>
+        <Link
+          href={
+            redirect
+              ? `/${linkHref}?redirect=${encodeURIComponent(redirect)}`
+              : `/${linkHref}`
+          }
+        >
           <a className="block my-4">
             <span className="text-sm text-palette-mute">
               {title === "login" ? t.doHaveAnAccount : t.alreadyHaveAnAccount}
