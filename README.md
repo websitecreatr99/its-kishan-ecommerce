@@ -44,9 +44,11 @@ You can visit and explore in the ZiShop template at [ZiShop.vercel.app](https://
 
 ## 🔥Features
 * Using Redux toolkit as state manager
-* Using [Sanity.io](https://www.sanity.io/) as database
-* Fully responsive
-* Multi-language (EN-FA)
+* 177 products in 7 categories (electronics, fashion, beauty, home & kitchen, toys, sports, stationery), prices in ₹
+* Payments: Razorpay (India), PayPal (international), UPI QR and bank transfer
+* Admin order management at `/admin/orders`
+* Fully responsive, consistent product cards
+* Multi-language: English and Hindi (हिन्दी)
 * Multi-theme (Dark/Light)
 
 ## 📃Pages
@@ -62,7 +64,7 @@ You can visit and explore in the ZiShop template at [ZiShop.vercel.app](https://
 ## 🚀Getting Started
 No external accounts are needed — the shop runs fully locally.
 
-1. Install dependencies (an `.npmrc` enables `legacy-peer-deps`):
+1. Install dependencies (Node.js 26, see `.nvmrc`):
   ```bash
   npm install
   ```
@@ -75,15 +77,34 @@ No external accounts are needed — the shop runs fully locally.
   npm run dev
   ```
 
-**Data:** products (prices in ₹) are in `data/products.json` (images load from the public Sanity CDN). Users and orders are stored in MongoDB when `MONGODB_URI` is set; otherwise (local development) in `data/users.json` and `data/orders.json` (git-ignored). Product queries are GROQ, evaluated locally by `lib/catalog.ts` with groq-js.
+**Data:** products (prices in ₹) are in `data/products.json`. Electronics images load from the public Sanity CDN; the other categories use photos in `public/images/products/` (from [Unsplash](https://unsplash.com/license), free for commercial use). Product and brand names outside electronics are placeholders: replace them with your own stock. Users and orders are stored in MongoDB when `MONGODB_URI` is set; otherwise (local development) in `data/users.json` and `data/orders.json` (git-ignored). Product queries are GROQ, evaluated locally by `lib/catalog.ts` with groq-js.
 
-### 💳 UPI & bank transfer payments (no payment gateway, no fees)
-Prices are in Indian Rupees. Customers pay straight to you, so there is no payment gateway and no fees:
+### 💳 Payments
+Customers choose how to pay at checkout. Only the methods you configure are shown (`/api/payments/options`):
 
-* **Orders up to ₹1,00,000:** UPI. The customer scans a QR code for your UPI ID.
-* **Orders above ₹1,00,000:** bank transfer (NEFT / RTGS / IMPS) to your account, because UPI apps cap a single payment at ₹1 lakh.
+| Method | For | Fees | Confirmed |
+|---|---|---|---|
+| **Razorpay** | India: UPI, cards, netbanking, wallets | ~2% per payment, no monthly fee | Automatically |
+| **PayPal** | International buyers (charged in USD) | PayPal's cross-border fee | Automatically |
+| **UPI QR** | Orders up to ₹1,00,000 | Free | By an admin |
+| **Bank transfer** | Orders above ₹1,00,000 | Free | By an admin |
 
-The server picks the method from the order total (`utilities/paymentLimits.ts`).
+An unpaid order can switch method from its order page (**Pay another way**).
+
+#### Razorpay
+1. Sign up at [razorpay.com](https://razorpay.com) and copy the test keys (Dashboard → Account & Settings → API Keys) into `RAZORPAY_KEY_ID` / `RAZORPAY_KEY_SECRET`. Switch to live keys after Razorpay approves your KYC.
+2. Add a webhook (Dashboard → Webhooks): URL `https://<your-domain>/api/webhooks/razorpay`, event **order.paid**, and put its secret in `RAZORPAY_WEBHOOK_SECRET`. It confirms payments whose browser closed before returning to the shop.
+
+The server creates the Razorpay order with the amount from the catalogue, then checks the payment's signature, order and amount with Razorpay before marking the order paid. The browser can't change the price.
+
+#### PayPal
+1. Create an app at [developer.paypal.com](https://developer.paypal.com) → Apps & Credentials and set `PAYPAL_CLIENT_ID` / `PAYPAL_CLIENT_SECRET` (`PAYPAL_ENV=sandbox` for testing, `live` for real money).
+2. PayPal doesn't settle INR for Indian sellers, so orders are charged in `PAYPAL_CURRENCY` (USD by default) at `PAYPAL_INR_PER_UNIT` rupees per unit. Keep this rate up to date. Customers see the converted amount before paying.
+
+The server creates and captures the PayPal order itself and checks the captured amount.
+
+#### UPI QR & bank transfer (manual, free)
+Customers pay straight to you: UPI for orders up to ₹1,00,000, bank transfer (NEFT / RTGS / IMPS) above that, because UPI apps cap a single payment at ₹1 lakh (`utilities/paymentLimits.ts`).
 
 1. In `.env.local` set your UPI ID, bank account and the admin emails (see `.env.example`), then restart the server:
    ```bash
@@ -102,13 +123,16 @@ Order statuses: *Awaiting payment* → *Verifying payment* (UTR submitted) → *
 
 Prices are looked up on the server from `data/products.json` (never trusted from the browser). Orders are saved in MongoDB (or `data/orders.json` locally).
 
-> Payments are confirmed manually: the shop cannot see your bank account, so always check that the money arrived before marking an order paid.
+> UPI QR and bank transfers are confirmed manually: the shop cannot see your bank account, so always check that the money arrived before marking an order paid.
+
+### 🌐 Languages
+English (`/`) and Hindi (`/hi`), both left to right. Strings live in `locales/en.ts` and `locales/hi.ts` (same keys); API error codes are translated there too.
 
 ## ▲ Deploying to Vercel
 Vercel can't keep files between requests, so production needs the database:
 
 1. Create a free MongoDB Atlas cluster: in the Vercel project open **Storage / Integrations → MongoDB Atlas** (this sets `MONGODB_URI` for you), or create it at [mongodb.com/cloud/atlas](https://www.mongodb.com/cloud/atlas), allow access from anywhere (`0.0.0.0/0`, Vercel has no fixed IPs) and copy the connection string.
-2. In **Project Settings → Environment Variables** add `MONGODB_URI`, `JWT_SECRET`, `UPI_ID`, `UPI_PAYEE_NAME`, the `BANK_*` values and `ADMIN_EMAILS` (see `.env.example`).
+2. In **Project Settings → Environment Variables** add `MONGODB_URI`, `JWT_SECRET`, the Razorpay / PayPal keys, `UPI_ID`, `UPI_PAYEE_NAME`, the `BANK_*` values and `ADMIN_EMAILS` (see `.env.example`).
 3. Redeploy. Collections and indexes are created automatically on first use.
 
 Without `MONGODB_URI` the deployed site still shows products, but sign-up, login and orders answer with a "Database is not configured" error. `package.json` pins Node.js 26 (`engines`, also in `.nvmrc`). Set `SITE_URL` (e.g. `https://yourshop.com`) for the generated sitemap; on Vercel it falls back to the production domain.

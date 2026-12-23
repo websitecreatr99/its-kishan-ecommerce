@@ -36,8 +36,8 @@ const MyOrders: NextPage = () => {
     authedApi(userInfo.token)
       .get("/api/orders")
       .then(({ data }) => setOrders(data))
-      .catch((err) => setError(getError(err)));
-  }, [userInfo?.token]);
+      .catch((err) => setError(getError(err, t)));
+  }, [userInfo?.token, t]);
 
   if (!mounted || !userInfo) return null;
 
@@ -66,7 +66,7 @@ const MyOrders: NextPage = () => {
                     <p className="font-mono font-bold">{order.ref}</p>
                     <p className="text-xs text-palette-mute mt-1">
                       {new Date(order.createdAt).toLocaleDateString(
-                        locale === "fa" ? "fa-IR" : "en-IN"
+                        locale === "hi" ? "hi-IN" : "en-IN"
                       )}{" "}
                       · {order.items.reduce((n, i) => n + i.quantity, 0)} ×
                     </p>

@@ -34,11 +34,11 @@ const LanguageItem: React.FC<Props> = ({ language, onCloseBox }) => {
         />
         <label
           htmlFor={language}
-          className={`font-farsi mx-3 grow ${
+          className={`mx-3 grow ${
             locale === language && "font-bold"
           }`}
         >
-          {t[`${language}`]}
+          {language === "hi" ? "हिन्दी - Hindi" : "English - En"}
         </label>
       </div>
 

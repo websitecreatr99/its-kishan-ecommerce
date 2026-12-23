@@ -4,7 +4,6 @@ import { useSelector } from "react-redux";
 import { useLanguage } from "../../hooks/useLanguage";
 import { ICartRootState } from "../../lib/types/cart";
 import ProductPrice from "../UI/ProductPrice";
-import { changeNumbersFormatEnToFa } from "../../utilities/changeNumbersFormatEnToFa";
 
 const OrderSummaryBox = () => {
   const { t, locale } = useLanguage();
@@ -26,9 +25,7 @@ const OrderSummaryBox = () => {
                 {t.totalQuantity}
               </p>
               <p className="rtl:ml-1 ltr:mr-1 font-bold">
-                {locale === "en"
-                  ? totalQuantity
-                  : changeNumbersFormatEnToFa(totalQuantity)}
+                {totalQuantity}
               </p>
             </div>
             <div className="flex flex-wrap items-baseline justify-between flex-grow md:my-4">

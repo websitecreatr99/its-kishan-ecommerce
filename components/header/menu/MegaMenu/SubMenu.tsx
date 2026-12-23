@@ -12,7 +12,7 @@ interface Props {
 }
 const SubMenu: React.FC<Props> = ({ subMenuItems }) => {
   const { t, locale } = useLanguage();
-  const ArrowDirection = locale === "en" ? HiChevronRight : HiChevronLeft;
+  const ArrowDirection = HiChevronRight;
   const dispatch = useDispatch();
 
   const activeMenuItemText = useSelector(

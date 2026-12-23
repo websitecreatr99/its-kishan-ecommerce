@@ -60,7 +60,7 @@ const EnteringBox: React.FC<Props> = ({
       <div className="w-full md:w-[50%] max-w-[500px] border-2 bg-palette-card shadow-lg py-4 px-8 rounded-lg">
         <h2 className="text-lg md:text-2xl font-bold">{t[`${title}`]}</h2>
         <p className="mt-4 mb-2">
-          {t.hi}
+          {t.greeting}
           {title === "login" ? (
             <>
               <br />

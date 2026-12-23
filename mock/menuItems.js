@@ -1,14 +1,26 @@
 import { BsLaptop, BsBook } from "react-icons/bs";
 import { IoShirtOutline, IoShirtSharp } from "react-icons/io5";
-import { MdOutlineToys } from "react-icons/md";
-import { RiHeartPulseLine, RiFireLine } from "react-icons/ri";
+import { MdOutlineToys, MdOutlineKitchen, MdOutlineChair, MdOutlineSportsCricket } from "react-icons/md";
+import { RiHeartPulseLine, RiFireLine, RiPaletteLine } from "react-icons/ri";
 import { AiOutlineHome, AiOutlinePercentage } from "react-icons/ai";
-import { BiFootball } from "react-icons/bi";
+import { BiFootball, BiDumbbell, BiPen } from "react-icons/bi";
 
 import { ImMobile } from "react-icons/im";
 import { FiMonitor, FiHeadphones } from "react-icons/fi";
 
-import { GiLargeDress } from "react-icons/gi";
+import {
+  GiLargeDress,
+  GiLipstick,
+  GiPerfumeBottle,
+  GiDroplets,
+  GiPuzzle,
+  GiCardRandom,
+  GiRaceCar,
+  GiMountainRoad,
+  GiNotebook,
+  GiCalculator,
+  GiSofa,
+} from "react-icons/gi";
 import { FaBaby, FaRedhat } from "react-icons/fa";
 
 const menuItems = [
@@ -63,25 +75,17 @@ const menuItems = [
       {
         title: "women",
         icon: GiLargeDress,
-        subtitles: [
-          "dress",
-          "skirt",
-          "jeans",
-          "pants",
-          "tShirt",
-          "shoes",
-          "scarf",
-        ],
+        subtitles: ["dress", "jeans", "tShirt", "shoes", "scarf", "skirt"],
       },
       {
         title: "men",
         icon: IoShirtSharp,
-        subtitles: ["shirt", "pants", "tie", "tShirt", "shoes", "jeans"],
+        subtitles: ["shirt", "jeans", "tShirt", "shoes", "pants"],
       },
       {
         title: "child",
         icon: FaBaby,
-        subtitles: ["overalls", "mittens", "babyApron", "shoes", "tShirt"],
+        subtitles: ["tShirt", "shoes", "overalls"],
       },
       {
         title: "other",
@@ -90,11 +94,54 @@ const menuItems = [
       },
     ],
   },
-  { category: "toys", icon: MdOutlineToys },
-  { category: "cosmetic", icon: RiHeartPulseLine },
-  { category: "home", icon: AiOutlineHome },
-  { category: "sport", icon: BiFootball },
-  { category: "stationery", icon: BsBook },
+  {
+    category: "beauty",
+    icon: RiHeartPulseLine,
+    productsGroup: [
+      { title: "skincare", icon: GiDroplets, subtitles: ["faceCream", "serum", "sunscreen"] },
+      { title: "makeup", icon: GiLipstick, subtitles: ["lipstick", "foundation", "eyeliner"] },
+      { title: "haircare", icon: GiPerfumeBottle, subtitles: ["shampoo", "hairOil"] },
+      { title: "fragrance", icon: GiPerfumeBottle, subtitles: ["perfume"] },
+    ],
+  },
+  {
+    category: "home",
+    icon: AiOutlineHome,
+    productsGroup: [
+      { title: "kitchen", icon: MdOutlineKitchen, subtitles: ["cookware", "dinnerware", "kettle"] },
+      { title: "furniture", icon: MdOutlineChair, subtitles: ["chair", "table", "sofa"] },
+      { title: "decor", icon: GiSofa, subtitles: ["lamp", "vase", "wallClock"] },
+    ],
+  },
+  {
+    category: "toys",
+    icon: MdOutlineToys,
+    productsGroup: [
+      { title: "soft", icon: MdOutlineToys, subtitles: ["teddy", "plush"] },
+      { title: "educational", icon: GiPuzzle, subtitles: ["puzzle", "blocks"] },
+      { title: "games", icon: GiCardRandom, subtitles: ["boardGame", "cards"] },
+      { title: "vehicles", icon: GiRaceCar, subtitles: ["rcCar", "toyTrain"] },
+    ],
+  },
+  {
+    category: "sport",
+    icon: BiFootball,
+    productsGroup: [
+      { title: "fitness", icon: BiDumbbell, subtitles: ["dumbbell", "yogaMat", "resistanceBand"] },
+      { title: "teamSports", icon: MdOutlineSportsCricket, subtitles: ["football", "cricketBat", "badminton"] },
+      { title: "outdoor", icon: GiMountainRoad, subtitles: ["waterBottle", "backpack", "cycling"] },
+    ],
+  },
+  {
+    category: "stationery",
+    icon: BsBook,
+    productsGroup: [
+      { title: "writing", icon: BiPen, subtitles: ["pen", "pencil"] },
+      { title: "paper", icon: GiNotebook, subtitles: ["notebook", "diary"] },
+      { title: "art", icon: RiPaletteLine, subtitles: ["colourPencils", "paints"] },
+      { title: "office", icon: GiCalculator, subtitles: ["deskOrganizer", "calculator"] },
+    ],
+  },
 ];
 
 export default menuItems;

@@ -19,11 +19,7 @@ const CategorySmBox: React.FC<Props> = ({
   return (
     <Link href={`${href}`}>
         <div
-          className={`flex flex-col items-center text-center  ${
-            locale === "en"
-              ? "w-[10rem] sm:w-[13rem]"
-              : "min-w-[7rem] w-[9.3rem] sm:w-[10rem]"
-          } my-2`}
+          className={`flex flex-col items-center text-center  w-[10rem] sm:w-[13rem] my-2`}
         >
           <div
             className={`flex items-center justify-center w-[60px] h-[60px] rounded-full bg-palette-${bgc}`}

@@ -41,7 +41,7 @@ const SideNavSide = () => {
   const { t, locale } = useLanguage();
 
   const BackArrow =
-    locale === "en" ? HiOutlineArrowSmLeft : HiOutlineArrowSmRight;
+    HiOutlineArrowSmLeft;
 
   return (
     <>

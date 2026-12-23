@@ -6,11 +6,13 @@ import EnteringBox from "../components/entering/EnteringBox";
 import { IUser } from "../lib/types/user";
 import axios from "axios";
 import { getError } from "../utilities/error";
+import { useLanguage } from "../hooks/useLanguage";
 import { safeRedirect } from "../utilities/safeRedirect";
 import { useRouter } from "next/router";
 import { useEffect, useState } from "react";
 import { IUserInfoRootState } from "../lib/types/user";
 const SignUp: NextPage = () => {
+  const { t } = useLanguage();
   const dispatch = useDispatch();
   const router = useRouter();
   const [errorMessage, setErrorMessage] = useState("");
@@ -35,7 +37,7 @@ const SignUp: NextPage = () => {
       jsCookie.set("userInfo", JSON.stringify(data));
       router.push(redirectTo);
     } catch (err: any) {
-      setErrorMessage(getError(err));
+      setErrorMessage(getError(err, t));
     }
   }
   return (

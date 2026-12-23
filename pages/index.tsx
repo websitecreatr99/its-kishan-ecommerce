@@ -47,13 +47,19 @@ const Home: NextPage<{ products: IProduct[] }> = ({ products }) => {
 
 export default Home;
 
-export const getStaticProps = async () => {
-  const productQuery = `*[_type=='product']`;
-  const products = await client.fetch(productQuery);
+// The home page shows at most 10 offers and a handful of new arrivals, so
+// only those are sent to the browser (not the whole catalogue).
+const HOME_OFFERS = 10;
+const HOME_NEWEST = 12;
 
+export const getStaticProps = async () => {
+  const products: IProduct[] = await client.fetch(`*[_type=='product']`);
+  const offers = products.filter((p) => p.discount).slice(0, HOME_OFFERS);
+  const newest = newestProductsFn(products).slice(0, HOME_NEWEST);
+  const bySlug = new Map([...offers, ...newest].map((p) => [p.slug.current, p]));
   return {
     props: {
-      products,
+      products: Array.from(bySlug.values()).map(({ details, ...card }) => card),
     },
   };
 };

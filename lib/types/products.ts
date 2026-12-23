@@ -29,10 +29,12 @@ export type TSlug = {
 export type TImage = {
   _key: string;
   _type: "image";
-  asset: {
+  // Sanity CDN image (original catalogue) or a local file in public/
+  asset?: {
     _ref: string;
     _type: "reference";
   };
+  url?: string;
 };
 
 export interface IProduct {

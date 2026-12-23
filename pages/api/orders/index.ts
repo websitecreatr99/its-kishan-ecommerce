@@ -2,9 +2,8 @@ import { client } from "../../../lib/client";
 import { getStore, ShippingAddress } from "../../../lib/db";
 import { apiHandler } from "../../../lib/apiHandler";
 import { requireUser } from "../../../lib/apiAuth";
-import { getUpiConfig } from "../../../lib/upi";
-import { getBankConfig } from "../../../lib/bank";
-import { paymentMethodFor } from "../../../utilities/paymentLimits";
+import { paymentOptions } from "../../../lib/payments";
+import { methodsFor } from "../../../utilities/paymentLimits";
 import { calculateDiscountPercentage } from "../../../utilities/calculateDiscountPercentage";
 
 const MAX_QUANTITY = 99;
@@ -44,9 +43,10 @@ handler.get(async (req, res) => {
   res.send(await store.listOrders(all ? undefined : { userId: user._id }));
 });
 
-// POST /api/orders  { items: [{ slug, quantity }], shipping: {...} }
-// Creates an order awaiting payment (UPI, or bank transfer above ₹1 lakh). Prices come from the catalog on the
-// server; the browser only sends slugs and quantities.
+// POST /api/orders  { items: [{ slug, quantity }], shipping: {...}, paymentMethod }
+// Creates an order awaiting payment by the chosen method (Razorpay, PayPal,
+// UPI QR up to ₹1 lakh, or bank transfer above). Prices come from the catalog
+// on the server; the browser only sends slugs and quantities.
 handler.post(async (req, res) => {
   const user = await requireUser(req, res);
   if (!user) return;
@@ -98,20 +98,18 @@ handler.post(async (req, res) => {
     0
   );
 
-  // UPI up to ₹1 lakh, bank transfer above (UPI apps cap single payments).
-  const paymentMethod = paymentMethodFor(amountTotal);
-  if (paymentMethod === "upi" && !getUpiConfig()) {
+  const available = methodsFor(paymentOptions(), amountTotal);
+  if (!available.length) {
     return res.status(500).send({
       message:
-        "UPI is not configured: set UPI_ID in .env.local and restart the server.",
+        "No payment method is configured: set Razorpay, PayPal, UPI or bank details in the environment variables.",
     });
   }
-  if (paymentMethod === "bank_transfer" && !getBankConfig()) {
-    return res.status(500).send({
-      message:
-        "Bank transfer is not configured: set BANK_ACCOUNT_NAME, BANK_ACCOUNT_NUMBER and BANK_IFSC in .env.local and restart the server.",
-    });
+  const requested = req.body?.paymentMethod;
+  if (requested !== undefined && !available.includes(requested)) {
+    return res.status(400).send({ message: "Payment_method_unavailable" });
   }
+  const paymentMethod = requested ?? available[0];
 
   const store = await getStore();
   const order = await store.createOrder({

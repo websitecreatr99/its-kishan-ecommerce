@@ -3176,5 +3176,4113 @@
     },
     "starRating": 5,
     "timeStamp": 1654438933597
+  },
+  {
+    "_id": "e671e0f9-7644-47ee-b605-1575d6313658",
+    "brand": "Urbanvastra",
+    "category": [
+      "fashion",
+      "women",
+      "dress"
+    ],
+    "details": {
+      "material": "Cotton",
+      "color": [
+        "Blue",
+        "White"
+      ],
+      "size": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "fit": "Regular"
+    },
+    "image": [
+      {
+        "_key": "8a6dc43c6049",
+        "_type": "image",
+        "url": "/images/products/floral-print-cotton-midi-dress-1.jpg"
+      },
+      {
+        "_key": "f746c7d4512d",
+        "_type": "image",
+        "url": "/images/products/floral-print-cotton-midi-dress-2.jpg"
+      }
+    ],
+    "name": "Floral Print Cotton Midi Dress",
+    "price": 1899,
+    "registerDate": "2026-11-13T07:10:02.915Z",
+    "slug": {
+      "_type": "slug",
+      "current": "floral-print-cotton-midi-dress"
+    },
+    "starRating": 3,
+    "timeStamp": 1794553802915
+  },
+  {
+    "_id": "300089de-d27f-409e-8af6-0f8dc2fa89b4",
+    "brand": "Kavya Threads",
+    "category": [
+      "fashion",
+      "women",
+      "dress"
+    ],
+    "details": {
+      "material": "Rayon",
+      "color": "Maroon",
+      "size": [
+        "S",
+        "M",
+        "L"
+      ],
+      "fit": "A-Line"
+    },
+    "image": [
+      {
+        "_key": "48d9e8232a2f",
+        "_type": "image",
+        "url": "/images/products/solid-rayon-a-line-maxi-dress-1.jpg"
+      }
+    ],
+    "name": "Solid Rayon A-Line Maxi Dress",
+    "price": 2299,
+    "registerDate": "2025-05-10T15:05:17.275Z",
+    "slug": {
+      "_type": "slug",
+      "current": "solid-rayon-a-line-maxi-dress"
+    },
+    "starRating": 4,
+    "timeStamp": 1746889517275
+  },
+  {
+    "_id": "3c35f534-7615-4036-a080-4c12d6258353",
+    "brand": "Desi Loom",
+    "category": [
+      "fashion",
+      "women",
+      "dress"
+    ],
+    "details": {
+      "material": "Linen",
+      "color": "Beige",
+      "size": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    "discount": 40,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "2167da290b66",
+        "_type": "image",
+        "url": "/images/products/linen-wrap-summer-dress-1.jpg"
+      }
+    ],
+    "name": "Linen Wrap Summer Dress",
+    "price": 2599,
+    "registerDate": "2025-07-20T01:21:27.110Z",
+    "slug": {
+      "_type": "slug",
+      "current": "linen-wrap-summer-dress"
+    },
+    "starRating": 5,
+    "timeStamp": 1752974487110
+  },
+  {
+    "_id": "06f90368-4220-4900-80d5-0ac1194d4ceb",
+    "brand": "Urbanvastra",
+    "category": [
+      "fashion",
+      "women",
+      "jeans"
+    ],
+    "details": {
+      "material": "Denim (98% cotton)",
+      "color": "Dark Blue",
+      "size": [
+        "26",
+        "28",
+        "30",
+        "32"
+      ],
+      "fit": "Skinny"
+    },
+    "image": [
+      {
+        "_key": "e60366465ac0",
+        "_type": "image",
+        "url": "/images/products/high-rise-skinny-stretch-jeans-1.jpg"
+      },
+      {
+        "_key": "00c737c142ab",
+        "_type": "image",
+        "url": "/images/products/high-rise-skinny-stretch-jeans-2.jpg"
+      }
+    ],
+    "name": "High-Rise Skinny Stretch Jeans",
+    "price": 1599,
+    "registerDate": "2025-10-23T02:49:30.580Z",
+    "slug": {
+      "_type": "slug",
+      "current": "high-rise-skinny-stretch-jeans"
+    },
+    "starRating": 4,
+    "timeStamp": 1761187770580
+  },
+  {
+    "_id": "0b84e540-fa33-4bb2-92b0-0e640f21b806",
+    "brand": "Kavya Threads",
+    "category": [
+      "fashion",
+      "women",
+      "jeans"
+    ],
+    "details": {
+      "material": "Denim",
+      "color": "Light Blue",
+      "size": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "fit": "Wide-Leg"
+    },
+    "image": [
+      {
+        "_key": "0b7e84c2c0bd",
+        "_type": "image",
+        "url": "/images/products/wide-leg-light-wash-jeans-1.jpg"
+      }
+    ],
+    "name": "Wide-Leg Light Wash Jeans",
+    "price": 1799,
+    "registerDate": "2025-04-06T05:03:59.928Z",
+    "slug": {
+      "_type": "slug",
+      "current": "wide-leg-light-wash-jeans"
+    },
+    "starRating": 4,
+    "timeStamp": 1743915839928
+  },
+  {
+    "_id": "0fbe4ad9-b28e-48c9-be4a-4344d04ae2b7",
+    "brand": "Desi Loom",
+    "category": [
+      "fashion",
+      "women",
+      "tShirt"
+    ],
+    "details": {
+      "material": "Organic Cotton",
+      "color": [
+        "White",
+        "Black"
+      ],
+      "size": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "fit": "Regular"
+    },
+    "image": [
+      {
+        "_key": "e7454480ced8",
+        "_type": "image",
+        "url": "/images/products/organic-cotton-crew-neck-t-shirt-1.jpg"
+      }
+    ],
+    "name": "Organic Cotton Crew Neck T-Shirt",
+    "price": 599,
+    "registerDate": "2025-11-11T23:58:00.651Z",
+    "slug": {
+      "_type": "slug",
+      "current": "organic-cotton-crew-neck-t-shirt"
+    },
+    "starRating": 5,
+    "timeStamp": 1762905480651
+  },
+  {
+    "_id": "c3327a61-208d-4808-9875-38707eb73657",
+    "brand": "Urbanvastra",
+    "category": [
+      "fashion",
+      "women",
+      "tShirt"
+    ],
+    "details": {
+      "material": "Cotton Blend",
+      "color": "Black/White",
+      "size": [
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    "image": [
+      {
+        "_key": "f123a8e9c9c5",
+        "_type": "image",
+        "url": "/images/products/striped-boat-neck-top-1.jpg"
+      }
+    ],
+    "name": "Striped Boat Neck Top",
+    "price": 749,
+    "registerDate": "2025-02-05T08:37:03.309Z",
+    "slug": {
+      "_type": "slug",
+      "current": "striped-boat-neck-top"
+    },
+    "starRating": 4,
+    "timeStamp": 1738744623309
+  },
+  {
+    "_id": "6ba58b6f-5357-4b45-aa62-0b29380f2b83",
+    "brand": "Kavya Threads",
+    "category": [
+      "fashion",
+      "women",
+      "shoes"
+    ],
+    "details": {
+      "material": "Synthetic Leather",
+      "color": "Tan",
+      "size": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ]
+    },
+    "image": [
+      {
+        "_key": "5fca6ce26a5b",
+        "_type": "image",
+        "url": "/images/products/block-heel-ankle-strap-sandals-1.jpg"
+      },
+      {
+        "_key": "14ce3332e803",
+        "_type": "image",
+        "url": "/images/products/block-heel-ankle-strap-sandals-2.jpg"
+      }
+    ],
+    "name": "Block Heel Ankle Strap Sandals",
+    "price": 1499,
+    "registerDate": "2026-12-05T03:50:30.057Z",
+    "slug": {
+      "_type": "slug",
+      "current": "block-heel-ankle-strap-sandals"
+    },
+    "starRating": 4,
+    "timeStamp": 1796442630057
+  },
+  {
+    "_id": "7f4098f1-82a0-41cf-897a-f45ef4fc9a1b",
+    "brand": "Desi Loom",
+    "category": [
+      "fashion",
+      "women",
+      "shoes"
+    ],
+    "details": {
+      "material": "Canvas",
+      "color": "White",
+      "size": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41"
+      ]
+    },
+    "discount": 40,
+    "image": [
+      {
+        "_key": "0a468844d8de",
+        "_type": "image",
+        "url": "/images/products/everyday-white-canvas-sneakers-1.jpg"
+      }
+    ],
+    "name": "Everyday White Canvas Sneakers",
+    "price": 1299,
+    "registerDate": "2025-07-15T05:07:49.899Z",
+    "slug": {
+      "_type": "slug",
+      "current": "everyday-white-canvas-sneakers"
+    },
+    "starRating": 3,
+    "timeStamp": 1752556069899
+  },
+  {
+    "_id": "c05fc74a-049a-4b3a-b126-4336ebc2ebe5",
+    "brand": "Urbanvastra",
+    "category": [
+      "fashion",
+      "women",
+      "scarf"
+    ],
+    "details": {
+      "material": "Silk",
+      "color": "Multicolour",
+      "dimensions": "90 × 90 cm"
+    },
+    "discount": 30,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "322b237be999",
+        "_type": "image",
+        "url": "/images/products/printed-silk-square-scarf-1.jpg"
+      }
+    ],
+    "name": "Printed Silk Square Scarf",
+    "price": 899,
+    "registerDate": "2026-04-07T07:11:29.574Z",
+    "slug": {
+      "_type": "slug",
+      "current": "printed-silk-square-scarf"
+    },
+    "starRating": 4,
+    "timeStamp": 1775545889574
+  },
+  {
+    "_id": "16509654-e8f1-4b64-bac9-d02063a2b1a8",
+    "brand": "Kavya Threads",
+    "category": [
+      "fashion",
+      "women",
+      "scarf"
+    ],
+    "details": {
+      "material": "Wool Blend",
+      "color": "Grey",
+      "dimensions": "180 × 70 cm"
+    },
+    "image": [
+      {
+        "_key": "4ff7ce3aa84b",
+        "_type": "image",
+        "url": "/images/products/soft-wool-winter-stole-1.jpg"
+      }
+    ],
+    "name": "Soft Wool Winter Stole",
+    "price": 1199,
+    "registerDate": "2025-10-04T07:36:04.231Z",
+    "slug": {
+      "_type": "slug",
+      "current": "soft-wool-winter-stole"
+    },
+    "starRating": 5,
+    "timeStamp": 1759563364231
+  },
+  {
+    "_id": "414f14a7-71e3-4ae1-9d6a-4274e7fbe731",
+    "brand": "Desi Loom",
+    "category": [
+      "fashion",
+      "women",
+      "skirt"
+    ],
+    "details": {
+      "material": "Satin",
+      "color": "Olive",
+      "size": [
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    "image": [
+      {
+        "_key": "8cdae42ad1e1",
+        "_type": "image",
+        "url": "/images/products/pleated-satin-midi-skirt-1.jpg"
+      }
+    ],
+    "name": "Pleated Satin Midi Skirt",
+    "price": 1399,
+    "registerDate": "2025-10-27T17:43:46.096Z",
+    "slug": {
+      "_type": "slug",
+      "current": "pleated-satin-midi-skirt"
+    },
+    "starRating": 5,
+    "timeStamp": 1761587026096
+  },
+  {
+    "_id": "fa7fbfca-7c0c-48ec-9760-1ee4082718ab",
+    "brand": "Urbanvastra",
+    "category": [
+      "fashion",
+      "women",
+      "skirt"
+    ],
+    "details": {
+      "material": "Denim",
+      "color": "Blue",
+      "size": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    "image": [
+      {
+        "_key": "0d3ad9d3599b",
+        "_type": "image",
+        "url": "/images/products/denim-a-line-mini-skirt-1.jpg"
+      }
+    ],
+    "name": "Denim A-Line Mini Skirt",
+    "price": 999,
+    "registerDate": "2025-08-05T19:21:02.391Z",
+    "slug": {
+      "_type": "slug",
+      "current": "denim-a-line-mini-skirt"
+    },
+    "starRating": 4,
+    "timeStamp": 1754421662391
+  },
+  {
+    "_id": "3c6c4d4f-7159-46f1-80f0-fcdeb5dfd0fd",
+    "brand": "Kavya Threads",
+    "category": [
+      "fashion",
+      "men",
+      "shirt"
+    ],
+    "details": {
+      "material": "Cotton",
+      "color": "Light Blue",
+      "size": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "fit": "Slim"
+    },
+    "image": [
+      {
+        "_key": "4fdb063b6605",
+        "_type": "image",
+        "url": "/images/products/slim-fit-oxford-cotton-shirt-1.jpg"
+      },
+      {
+        "_key": "438fdb921b3f",
+        "_type": "image",
+        "url": "/images/products/slim-fit-oxford-cotton-shirt-2.jpg"
+      }
+    ],
+    "name": "Slim Fit Oxford Cotton Shirt",
+    "price": 1299,
+    "registerDate": "2026-10-14T11:01:02.299Z",
+    "slug": {
+      "_type": "slug",
+      "current": "slim-fit-oxford-cotton-shirt"
+    },
+    "starRating": 5,
+    "timeStamp": 1791975662299
+  },
+  {
+    "_id": "88f1cce4-4119-4617-ba14-405367a97a57",
+    "brand": "Desi Loom",
+    "category": [
+      "fashion",
+      "men",
+      "shirt"
+    ],
+    "details": {
+      "material": "Cotton Flannel",
+      "color": "Red/Black",
+      "size": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "fit": "Regular"
+    },
+    "image": [
+      {
+        "_key": "92da8bfd3767",
+        "_type": "image",
+        "url": "/images/products/checked-flannel-casual-shirt-1.jpg"
+      }
+    ],
+    "name": "Checked Flannel Casual Shirt",
+    "price": 1199,
+    "registerDate": "2025-09-17T02:46:04.524Z",
+    "slug": {
+      "_type": "slug",
+      "current": "checked-flannel-casual-shirt"
+    },
+    "starRating": 5,
+    "timeStamp": 1758077164524
+  },
+  {
+    "_id": "90ca04be-79c3-45ee-ba27-4987f703e2ea",
+    "brand": "Urbanvastra",
+    "category": [
+      "fashion",
+      "men",
+      "shirt"
+    ],
+    "details": {
+      "material": "Linen",
+      "color": "White",
+      "size": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    "image": [
+      {
+        "_key": "c28a5410eb1f",
+        "_type": "image",
+        "url": "/images/products/linen-mandarin-collar-shirt-1.jpg"
+      }
+    ],
+    "name": "Linen Mandarin Collar Shirt",
+    "price": 1599,
+    "registerDate": "2026-05-24T07:26:46.483Z",
+    "slug": {
+      "_type": "slug",
+      "current": "linen-mandarin-collar-shirt"
+    },
+    "starRating": 5,
+    "timeStamp": 1779607606483
+  },
+  {
+    "_id": "9c0e1b25-1af3-45ac-ab38-fa35180334f2",
+    "brand": "Kavya Threads",
+    "category": [
+      "fashion",
+      "men",
+      "jeans"
+    ],
+    "details": {
+      "material": "Denim",
+      "color": "Mid Blue",
+      "size": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "fit": "Straight"
+    },
+    "image": [
+      {
+        "_key": "826052324ea5",
+        "_type": "image",
+        "url": "/images/products/straight-fit-mid-wash-jeans-1.jpg"
+      }
+    ],
+    "name": "Straight Fit Mid Wash Jeans",
+    "price": 1699,
+    "registerDate": "2026-05-19T02:09:07.208Z",
+    "slug": {
+      "_type": "slug",
+      "current": "straight-fit-mid-wash-jeans"
+    },
+    "starRating": 5,
+    "timeStamp": 1779156547208
+  },
+  {
+    "_id": "918b7b3f-489b-48a0-93c1-2f6961a50950",
+    "brand": "Desi Loom",
+    "category": [
+      "fashion",
+      "men",
+      "jeans"
+    ],
+    "details": {
+      "material": "Stretch Denim",
+      "color": "Black",
+      "size": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "fit": "Tapered"
+    },
+    "discount": 30,
+    "image": [
+      {
+        "_key": "7055e58506ed",
+        "_type": "image",
+        "url": "/images/products/tapered-black-stretch-jeans-1.jpg"
+      }
+    ],
+    "name": "Tapered Black Stretch Jeans",
+    "price": 1799,
+    "registerDate": "2026-11-24T20:13:07.727Z",
+    "slug": {
+      "_type": "slug",
+      "current": "tapered-black-stretch-jeans"
+    },
+    "starRating": 5,
+    "timeStamp": 1795551187727
+  },
+  {
+    "_id": "d4932bf3-af2c-4563-89e6-853c1f655aed",
+    "brand": "Urbanvastra",
+    "category": [
+      "fashion",
+      "men",
+      "tShirt"
+    ],
+    "details": {
+      "material": "Cotton",
+      "color": [
+        "Black",
+        "Grey",
+        "Navy"
+      ],
+      "size": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    "image": [
+      {
+        "_key": "be08a7e35165",
+        "_type": "image",
+        "url": "/images/products/essential-round-neck-t-shirt-1.jpg"
+      }
+    ],
+    "name": "Essential Round Neck T-Shirt",
+    "price": 499,
+    "registerDate": "2025-11-15T14:35:49.047Z",
+    "slug": {
+      "_type": "slug",
+      "current": "essential-round-neck-t-shirt"
+    },
+    "starRating": 3,
+    "timeStamp": 1763217349047
+  },
+  {
+    "_id": "7c3d80ab-785a-48a3-9c18-7c3edf77b0e7",
+    "brand": "Kavya Threads",
+    "category": [
+      "fashion",
+      "men",
+      "tShirt"
+    ],
+    "details": {
+      "material": "Cotton",
+      "color": "White",
+      "size": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "fit": "Oversized"
+    },
+    "image": [
+      {
+        "_key": "75d8263ff293",
+        "_type": "image",
+        "url": "/images/products/graphic-print-oversized-t-shirt-1.jpg"
+      }
+    ],
+    "name": "Graphic Print Oversized T-Shirt",
+    "price": 799,
+    "registerDate": "2025-01-20T18:11:34.140Z",
+    "slug": {
+      "_type": "slug",
+      "current": "graphic-print-oversized-t-shirt"
+    },
+    "starRating": 3,
+    "timeStamp": 1737396694140
+  },
+  {
+    "_id": "ccda0f7c-3c8e-4dc6-89e9-4b924d84e379",
+    "brand": "Desi Loom",
+    "category": [
+      "fashion",
+      "men",
+      "shoes"
+    ],
+    "details": {
+      "material": "Genuine Leather",
+      "color": "Brown",
+      "size": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ]
+    },
+    "discount": 40,
+    "image": [
+      {
+        "_key": "e4aa5ec84c64",
+        "_type": "image",
+        "url": "/images/products/leather-derby-formal-shoes-1.jpg"
+      },
+      {
+        "_key": "a2e40b37f32a",
+        "_type": "image",
+        "url": "/images/products/leather-derby-formal-shoes-2.jpg"
+      }
+    ],
+    "name": "Leather Derby Formal Shoes",
+    "price": 2999,
+    "registerDate": "2025-03-10T00:51:00.544Z",
+    "slug": {
+      "_type": "slug",
+      "current": "leather-derby-formal-shoes"
+    },
+    "starRating": 4,
+    "timeStamp": 1741567860544
+  },
+  {
+    "_id": "518ef73e-702f-46ca-91ab-9ba4615ef6d9",
+    "brand": "Urbanvastra",
+    "category": [
+      "fashion",
+      "men",
+      "shoes"
+    ],
+    "details": {
+      "material": "Mesh",
+      "color": "Grey/Orange",
+      "size": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ]
+    },
+    "image": [
+      {
+        "_key": "bafce12db587",
+        "_type": "image",
+        "url": "/images/products/lightweight-running-shoes-1.jpg"
+      }
+    ],
+    "name": "Lightweight Running Shoes",
+    "price": 2499,
+    "registerDate": "2026-07-10T07:40:21.157Z",
+    "slug": {
+      "_type": "slug",
+      "current": "lightweight-running-shoes"
+    },
+    "starRating": 3,
+    "timeStamp": 1783669221157
+  },
+  {
+    "_id": "fa845291-f049-46f6-8cef-dcfca90bd4fa",
+    "brand": "Kavya Threads",
+    "category": [
+      "fashion",
+      "men",
+      "pants"
+    ],
+    "details": {
+      "material": "Cotton Twill",
+      "color": "Khaki",
+      "size": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "fit": "Slim"
+    },
+    "image": [
+      {
+        "_key": "0dfa3a97d48f",
+        "_type": "image",
+        "url": "/images/products/stretch-cotton-chinos-1.jpg"
+      }
+    ],
+    "name": "Stretch Cotton Chinos",
+    "price": 1399,
+    "registerDate": "2026-02-24T04:31:22.535Z",
+    "slug": {
+      "_type": "slug",
+      "current": "stretch-cotton-chinos"
+    },
+    "starRating": 3,
+    "timeStamp": 1771907482535
+  },
+  {
+    "_id": "2b1c6772-fd71-4a5d-964c-de6699e59aae",
+    "brand": "Desi Loom",
+    "category": [
+      "fashion",
+      "men",
+      "pants"
+    ],
+    "details": {
+      "material": "Cotton",
+      "color": "Olive",
+      "size": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "fit": "Relaxed"
+    },
+    "discount": 5,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "d8f21b92800d",
+        "_type": "image",
+        "url": "/images/products/relaxed-cargo-trousers-1.jpg"
+      }
+    ],
+    "name": "Relaxed Cargo Trousers",
+    "price": 1599,
+    "registerDate": "2025-12-07T21:51:20.731Z",
+    "slug": {
+      "_type": "slug",
+      "current": "relaxed-cargo-trousers"
+    },
+    "starRating": 4,
+    "timeStamp": 1765144280731
+  },
+  {
+    "_id": "0d331609-9411-42b0-8dda-86b9541946ec",
+    "brand": "Urbanvastra",
+    "category": [
+      "fashion",
+      "child",
+      "tShirt"
+    ],
+    "details": {
+      "material": "Cotton",
+      "color": "White",
+      "ageGroup": "3–8 years",
+      "size": [
+        "3-4Y",
+        "5-6Y",
+        "7-8Y"
+      ]
+    },
+    "discount": 40,
+    "image": [
+      {
+        "_key": "770ea1bdfb80",
+        "_type": "image",
+        "url": "/images/products/kids-essential-cotton-t-shirt-1.jpg"
+      }
+    ],
+    "name": "Kids Essential Cotton T-Shirt",
+    "price": 399,
+    "registerDate": "2026-07-23T20:44:10.074Z",
+    "slug": {
+      "_type": "slug",
+      "current": "kids-essential-cotton-t-shirt"
+    },
+    "starRating": 4,
+    "timeStamp": 1784839450074
+  },
+  {
+    "_id": "106a759c-5fa1-4201-9939-956e603f6726",
+    "brand": "Kavya Threads",
+    "category": [
+      "fashion",
+      "child",
+      "tShirt"
+    ],
+    "details": {
+      "material": "Cotton Pique",
+      "ageGroup": "4–10 years",
+      "color": "White"
+    },
+    "image": [
+      {
+        "_key": "9821a8e6648d",
+        "_type": "image",
+        "url": "/images/products/kids-cotton-polo-t-shirt-1.jpg"
+      }
+    ],
+    "name": "Kids Cotton Polo T-Shirt",
+    "price": 449,
+    "registerDate": "2026-08-20T13:07:53.518Z",
+    "slug": {
+      "_type": "slug",
+      "current": "kids-cotton-polo-t-shirt"
+    },
+    "starRating": 4,
+    "timeStamp": 1787231273518
+  },
+  {
+    "_id": "5e4ba9b1-5289-4534-aa7f-19979f5e439d",
+    "brand": "Desi Loom",
+    "category": [
+      "fashion",
+      "child",
+      "shoes"
+    ],
+    "details": {
+      "material": "Synthetic",
+      "ageGroup": "3–7 years",
+      "size": [
+        "8C",
+        "9C",
+        "10C",
+        "11C"
+      ]
+    },
+    "discount": 10,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "e7f64139bcd1",
+        "_type": "image",
+        "url": "/images/products/kids-velcro-sports-shoes-1.jpg"
+      }
+    ],
+    "name": "Kids Velcro Sports Shoes",
+    "price": 899,
+    "registerDate": "2025-08-27T11:10:23.838Z",
+    "slug": {
+      "_type": "slug",
+      "current": "kids-velcro-sports-shoes"
+    },
+    "starRating": 4,
+    "timeStamp": 1756293023838
+  },
+  {
+    "_id": "39dc1b50-fa25-43d6-a285-82dad732ca87",
+    "brand": "Urbanvastra",
+    "category": [
+      "fashion",
+      "child",
+      "shoes"
+    ],
+    "details": {
+      "material": "Soft Leather",
+      "ageGroup": "9–24 months",
+      "color": "Pink"
+    },
+    "image": [
+      {
+        "_key": "4a7523798700",
+        "_type": "image",
+        "url": "/images/products/toddler-first-walker-shoes-1.jpg"
+      }
+    ],
+    "name": "Toddler First Walker Shoes",
+    "price": 699,
+    "registerDate": "2026-12-12T06:19:19.264Z",
+    "slug": {
+      "_type": "slug",
+      "current": "toddler-first-walker-shoes"
+    },
+    "starRating": 5,
+    "timeStamp": 1797056359264
+  },
+  {
+    "_id": "f05b48a4-60c7-4a56-b36f-4a7cca8d5510",
+    "brand": "Kavya Threads",
+    "category": [
+      "fashion",
+      "child",
+      "overalls"
+    ],
+    "details": {
+      "material": "Soft Denim",
+      "ageGroup": "6–24 months",
+      "size": [
+        "6-12M",
+        "12-18M",
+        "18-24M"
+      ]
+    },
+    "image": [
+      {
+        "_key": "b32f70e3e9f4",
+        "_type": "image",
+        "url": "/images/products/baby-denim-dungarees-1.jpg"
+      }
+    ],
+    "name": "Baby Denim Dungarees",
+    "price": 799,
+    "registerDate": "2025-06-05T10:26:16.254Z",
+    "slug": {
+      "_type": "slug",
+      "current": "baby-denim-dungarees"
+    },
+    "starRating": 4,
+    "timeStamp": 1749119176254
+  },
+  {
+    "_id": "a915ffd6-a89f-4269-b925-fc77f47ac133",
+    "brand": "Desi Loom",
+    "category": [
+      "fashion",
+      "child",
+      "overalls"
+    ],
+    "details": {
+      "material": "Cotton",
+      "ageGroup": "0–12 months",
+      "color": "Mustard"
+    },
+    "image": [
+      {
+        "_key": "9ecfafed7f19",
+        "_type": "image",
+        "url": "/images/products/cotton-romper-overall-1.jpg"
+      }
+    ],
+    "name": "Cotton Romper Overall",
+    "price": 649,
+    "registerDate": "2026-06-01T05:49:34.795Z",
+    "slug": {
+      "_type": "slug",
+      "current": "cotton-romper-overall"
+    },
+    "starRating": 4,
+    "timeStamp": 1780292974795
+  },
+  {
+    "_id": "c5325bc3-caa5-4724-8630-bd707f9df1bc",
+    "brand": "Urbanvastra",
+    "category": [
+      "fashion",
+      "other",
+      "watch"
+    ],
+    "details": {
+      "material": "Stainless Steel, Leather",
+      "color": "Brown/Silver",
+      "warranty": "1 year"
+    },
+    "image": [
+      {
+        "_key": "7f8009f0d0e8",
+        "_type": "image",
+        "url": "/images/products/minimal-analog-watch-with-leather-strap-1.jpg"
+      },
+      {
+        "_key": "f66a056c206a",
+        "_type": "image",
+        "url": "/images/products/minimal-analog-watch-with-leather-strap-2.jpg"
+      }
+    ],
+    "name": "Minimal Analog Watch with Leather Strap",
+    "price": 2499,
+    "registerDate": "2025-01-24T16:28:49.608Z",
+    "slug": {
+      "_type": "slug",
+      "current": "minimal-analog-watch-with-leather-strap"
+    },
+    "starRating": 5,
+    "timeStamp": 1737736129608
+  },
+  {
+    "_id": "86a8fcaf-e7e6-46b1-b50b-0c4c8943b0e1",
+    "brand": "Kavya Threads",
+    "category": [
+      "fashion",
+      "other",
+      "watch"
+    ],
+    "details": {
+      "material": "Stainless Steel",
+      "color": "Silver",
+      "warranty": "2 years"
+    },
+    "discount": 20,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "ede8ebe0755f",
+        "_type": "image",
+        "url": "/images/products/classic-steel-chronograph-watch-1.jpg"
+      }
+    ],
+    "name": "Classic Steel Chronograph Watch",
+    "price": 3999,
+    "registerDate": "2025-03-18T13:22:07.106Z",
+    "slug": {
+      "_type": "slug",
+      "current": "classic-steel-chronograph-watch"
+    },
+    "starRating": 3,
+    "timeStamp": 1742304127106
+  },
+  {
+    "_id": "6b52aea7-ed4a-4b37-b611-4298cdefa14a",
+    "brand": "Desi Loom",
+    "category": [
+      "fashion",
+      "other",
+      "wallet"
+    ],
+    "details": {
+      "material": "Genuine Leather",
+      "color": "Black",
+      "dimensions": "11 × 9 cm"
+    },
+    "discount": 40,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "24483b7262f0",
+        "_type": "image",
+        "url": "/images/products/slim-bifold-leather-wallet-1.jpg"
+      }
+    ],
+    "name": "Slim Bifold Leather Wallet",
+    "price": 799,
+    "registerDate": "2026-10-13T20:44:22.004Z",
+    "slug": {
+      "_type": "slug",
+      "current": "slim-bifold-leather-wallet"
+    },
+    "starRating": 3,
+    "timeStamp": 1791924262004
+  },
+  {
+    "_id": "b80790d2-2b0d-4f48-a6ae-01c6f85dd6b8",
+    "brand": "Urbanvastra",
+    "category": [
+      "fashion",
+      "other",
+      "wallet"
+    ],
+    "details": {
+      "material": "PU Leather",
+      "color": "Tan",
+      "dimensions": "10 × 7 cm"
+    },
+    "image": [
+      {
+        "_key": "f11540b2a8ac",
+        "_type": "image",
+        "url": "/images/products/rfid-card-holder-wallet-1.jpg"
+      }
+    ],
+    "name": "RFID Card Holder Wallet",
+    "price": 599,
+    "registerDate": "2025-03-06T15:25:09.988Z",
+    "slug": {
+      "_type": "slug",
+      "current": "rfid-card-holder-wallet"
+    },
+    "starRating": 3,
+    "timeStamp": 1741274709988
+  },
+  {
+    "_id": "0151d087-0030-4fee-9ebb-10aaef697fff",
+    "brand": "Kavya Threads",
+    "category": [
+      "fashion",
+      "other",
+      "belt"
+    ],
+    "details": {
+      "material": "Genuine Leather",
+      "color": "Black/Brown",
+      "size": [
+        "32",
+        "34",
+        "36",
+        "38"
+      ]
+    },
+    "image": [
+      {
+        "_key": "40e5004e4b8a",
+        "_type": "image",
+        "url": "/images/products/reversible-leather-belt-1.jpg"
+      }
+    ],
+    "name": "Reversible Leather Belt",
+    "price": 899,
+    "registerDate": "2026-04-05T20:34:03.629Z",
+    "slug": {
+      "_type": "slug",
+      "current": "reversible-leather-belt"
+    },
+    "starRating": 3,
+    "timeStamp": 1775421243629
+  },
+  {
+    "_id": "dcb3f5d4-c936-471a-96c9-4a58550bd2ac",
+    "brand": "Desi Loom",
+    "category": [
+      "fashion",
+      "other",
+      "belt"
+    ],
+    "details": {
+      "material": "Canvas",
+      "color": "Navy",
+      "size": [
+        "S/M",
+        "L/XL"
+      ]
+    },
+    "image": [
+      {
+        "_key": "fae2d0ae82d4",
+        "_type": "image",
+        "url": "/images/products/woven-canvas-belt-1.jpg"
+      }
+    ],
+    "name": "Woven Canvas Belt",
+    "price": 549,
+    "registerDate": "2025-05-09T03:42:07.196Z",
+    "slug": {
+      "_type": "slug",
+      "current": "woven-canvas-belt"
+    },
+    "starRating": 4,
+    "timeStamp": 1746762127196
+  },
+  {
+    "_id": "3c1caca2-c03c-4212-bf04-b4e3194621e5",
+    "brand": "Urbanvastra",
+    "category": [
+      "fashion",
+      "other",
+      "hat"
+    ],
+    "details": {
+      "material": "Cotton",
+      "color": "Black",
+      "size": "Adjustable"
+    },
+    "image": [
+      {
+        "_key": "405a1fe6cf98",
+        "_type": "image",
+        "url": "/images/products/classic-cotton-baseball-cap-1.jpg"
+      }
+    ],
+    "name": "Classic Cotton Baseball Cap",
+    "price": 449,
+    "registerDate": "2026-12-03T03:08:17.633Z",
+    "slug": {
+      "_type": "slug",
+      "current": "classic-cotton-baseball-cap"
+    },
+    "starRating": 3,
+    "timeStamp": 1796267297633
+  },
+  {
+    "_id": "0ae0a3d3-8092-4f09-9a31-6ec09af58f19",
+    "brand": "Kavya Threads",
+    "category": [
+      "fashion",
+      "other",
+      "hat"
+    ],
+    "details": {
+      "material": "Natural Straw",
+      "color": "Beige",
+      "size": "Free size"
+    },
+    "image": [
+      {
+        "_key": "8f8e1101882d",
+        "_type": "image",
+        "url": "/images/products/straw-sun-hat-1.jpg"
+      }
+    ],
+    "name": "Straw Sun Hat",
+    "price": 699,
+    "registerDate": "2025-06-09T22:38:15.974Z",
+    "slug": {
+      "_type": "slug",
+      "current": "straw-sun-hat"
+    },
+    "starRating": 5,
+    "timeStamp": 1749508695974
+  },
+  {
+    "_id": "91a51ce1-0eb1-409f-9202-c93ec41829e6",
+    "brand": "Aaravi Naturals",
+    "category": [
+      "beauty",
+      "skincare",
+      "faceCream"
+    ],
+    "details": {
+      "volume": "50 ml",
+      "skinType": "All skin types"
+    },
+    "discount": 25,
+    "image": [
+      {
+        "_key": "926349c18242",
+        "_type": "image",
+        "url": "/images/products/hydrating-daily-face-moisturiser-1.jpg"
+      },
+      {
+        "_key": "abf84e464f9b",
+        "_type": "image",
+        "url": "/images/products/hydrating-daily-face-moisturiser-2.jpg"
+      }
+    ],
+    "name": "Hydrating Daily Face Moisturiser",
+    "price": 549,
+    "registerDate": "2025-01-30T05:29:25.671Z",
+    "slug": {
+      "_type": "slug",
+      "current": "hydrating-daily-face-moisturiser"
+    },
+    "starRating": 4,
+    "timeStamp": 1738214965671
+  },
+  {
+    "_id": "f20f7c43-4d73-428d-8e33-fbf8483af6d0",
+    "brand": "Glowveda",
+    "category": [
+      "beauty",
+      "skincare",
+      "faceCream"
+    ],
+    "details": {
+      "volume": "50 g",
+      "skinType": "Dry"
+    },
+    "discount": 30,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "43e6a13f871c",
+        "_type": "image",
+        "url": "/images/products/night-repair-cream-with-ceramides-1.jpg"
+      }
+    ],
+    "name": "Night Repair Cream with Ceramides",
+    "price": 799,
+    "registerDate": "2025-01-23T23:41:25.197Z",
+    "slug": {
+      "_type": "slug",
+      "current": "night-repair-cream-with-ceramides"
+    },
+    "starRating": 5,
+    "timeStamp": 1737675685197
+  },
+  {
+    "_id": "422c38e4-80c1-41eb-9cf7-ee23d771eed9",
+    "brand": "Aaravi Naturals",
+    "category": [
+      "beauty",
+      "skincare",
+      "faceCream"
+    ],
+    "details": {
+      "volume": "100 ml",
+      "skinType": "Oily / Combination"
+    },
+    "image": [
+      {
+        "_key": "79f32e1da9c4",
+        "_type": "image",
+        "url": "/images/products/aloe-vera-soothing-gel-cream-1.jpg"
+      }
+    ],
+    "name": "Aloe Vera Soothing Gel Cream",
+    "price": 349,
+    "registerDate": "2025-01-05T21:00:17.752Z",
+    "slug": {
+      "_type": "slug",
+      "current": "aloe-vera-soothing-gel-cream"
+    },
+    "starRating": 4,
+    "timeStamp": 1736110817752
+  },
+  {
+    "_id": "c43ab9c1-782a-437c-8b01-ca63fba4caca",
+    "brand": "Glowveda",
+    "category": [
+      "beauty",
+      "skincare",
+      "serum"
+    ],
+    "details": {
+      "volume": "30 ml",
+      "skinType": "All skin types"
+    },
+    "image": [
+      {
+        "_key": "b80e62180ca4",
+        "_type": "image",
+        "url": "/images/products/vitamin-c-brightening-serum-1.jpg"
+      }
+    ],
+    "name": "Vitamin C Brightening Serum",
+    "price": 699,
+    "registerDate": "2026-07-29T06:00:53.235Z",
+    "slug": {
+      "_type": "slug",
+      "current": "vitamin-c-brightening-serum"
+    },
+    "starRating": 3,
+    "timeStamp": 1785304853235
+  },
+  {
+    "_id": "3a38f1cb-010c-40cc-b56b-1f18dec5af34",
+    "brand": "Aaravi Naturals",
+    "category": [
+      "beauty",
+      "skincare",
+      "serum"
+    ],
+    "details": {
+      "volume": "30 ml",
+      "skinType": "Dry / Normal"
+    },
+    "discount": 30,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "68494a34677e",
+        "_type": "image",
+        "url": "/images/products/hyaluronic-acid-hydration-serum-1.jpg"
+      }
+    ],
+    "name": "Hyaluronic Acid Hydration Serum",
+    "price": 649,
+    "registerDate": "2025-12-15T10:22:22.584Z",
+    "slug": {
+      "_type": "slug",
+      "current": "hyaluronic-acid-hydration-serum"
+    },
+    "starRating": 3,
+    "timeStamp": 1765794142584
+  },
+  {
+    "_id": "11f8b829-3674-4866-8e6b-143ca3627ca0",
+    "brand": "Glowveda",
+    "category": [
+      "beauty",
+      "skincare",
+      "sunscreen"
+    ],
+    "details": {
+      "volume": "50 ml",
+      "skinType": "Oily"
+    },
+    "image": [
+      {
+        "_key": "29b41e57f839",
+        "_type": "image",
+        "url": "/images/products/spf-50-pa-matte-sunscreen-1.jpg"
+      }
+    ],
+    "name": "SPF 50 PA++++ Matte Sunscreen",
+    "price": 499,
+    "registerDate": "2025-05-21T05:33:40.063Z",
+    "slug": {
+      "_type": "slug",
+      "current": "spf-50-pa-matte-sunscreen"
+    },
+    "starRating": 5,
+    "timeStamp": 1747805620063
+  },
+  {
+    "_id": "8b355b76-89ef-4b4b-a939-6ad17995cdff",
+    "brand": "Aaravi Naturals",
+    "category": [
+      "beauty",
+      "skincare",
+      "sunscreen"
+    ],
+    "details": {
+      "volume": "80 ml",
+      "skinType": "Sensitive"
+    },
+    "image": [
+      {
+        "_key": "ff3d961a6ba2",
+        "_type": "image",
+        "url": "/images/products/mineral-sunscreen-lotion-spf-30-1.jpg"
+      }
+    ],
+    "name": "Mineral Sunscreen Lotion SPF 30",
+    "price": 449,
+    "registerDate": "2026-04-27T18:47:53.594Z",
+    "slug": {
+      "_type": "slug",
+      "current": "mineral-sunscreen-lotion-spf-30"
+    },
+    "starRating": 3,
+    "timeStamp": 1777315673594
+  },
+  {
+    "_id": "54e86d41-963f-483a-a970-6d6aec7f35aa",
+    "brand": "Glowveda",
+    "category": [
+      "beauty",
+      "makeup",
+      "lipstick"
+    ],
+    "details": {
+      "color": "Rosewood",
+      "volume": "5 ml"
+    },
+    "image": [
+      {
+        "_key": "8fc717494db3",
+        "_type": "image",
+        "url": "/images/products/matte-liquid-lipstick-rosewood-1.jpg"
+      },
+      {
+        "_key": "3b6f302708bb",
+        "_type": "image",
+        "url": "/images/products/matte-liquid-lipstick-rosewood-2.jpg"
+      }
+    ],
+    "name": "Matte Liquid Lipstick – Rosewood",
+    "price": 399,
+    "registerDate": "2025-02-05T11:11:13.719Z",
+    "slug": {
+      "_type": "slug",
+      "current": "matte-liquid-lipstick-rosewood"
+    },
+    "starRating": 3,
+    "timeStamp": 1738753873719
+  },
+  {
+    "_id": "36097723-7ae5-4d29-b4a7-d95827a62d00",
+    "brand": "Aaravi Naturals",
+    "category": [
+      "beauty",
+      "makeup",
+      "lipstick"
+    ],
+    "details": {
+      "color": "Classic Red",
+      "weight": "4 g"
+    },
+    "image": [
+      {
+        "_key": "dfe59aef3d3e",
+        "_type": "image",
+        "url": "/images/products/creamy-satin-lipstick-classic-red-1.jpg"
+      }
+    ],
+    "name": "Creamy Satin Lipstick – Classic Red",
+    "price": 349,
+    "registerDate": "2026-09-03T09:16:07.991Z",
+    "slug": {
+      "_type": "slug",
+      "current": "creamy-satin-lipstick-classic-red"
+    },
+    "starRating": 5,
+    "timeStamp": 1788426967991
+  },
+  {
+    "_id": "2ed8bdf0-9dfc-4d90-85cb-98b5b93a9139",
+    "brand": "Glowveda",
+    "category": [
+      "beauty",
+      "makeup",
+      "foundation"
+    ],
+    "details": {
+      "volume": "30 ml",
+      "skinType": "All skin types",
+      "color": [
+        "Ivory",
+        "Beige",
+        "Honey"
+      ]
+    },
+    "image": [
+      {
+        "_key": "71ede7079fe7",
+        "_type": "image",
+        "url": "/images/products/long-wear-liquid-foundation-1.jpg"
+      }
+    ],
+    "name": "Long-Wear Liquid Foundation",
+    "price": 799,
+    "registerDate": "2026-07-28T02:27:41.892Z",
+    "slug": {
+      "_type": "slug",
+      "current": "long-wear-liquid-foundation"
+    },
+    "starRating": 3,
+    "timeStamp": 1785205661892
+  },
+  {
+    "_id": "68fa78ca-ba42-4378-a3d4-5e3fe1a118fd",
+    "brand": "Aaravi Naturals",
+    "category": [
+      "beauty",
+      "makeup",
+      "foundation"
+    ],
+    "details": {
+      "volume": "40 ml",
+      "skinType": "Normal"
+    },
+    "image": [
+      {
+        "_key": "68bac26e6ed1",
+        "_type": "image",
+        "url": "/images/products/lightweight-bb-cream-spf-20-1.jpg"
+      }
+    ],
+    "name": "Lightweight BB Cream SPF 20",
+    "price": 449,
+    "registerDate": "2026-07-26T05:50:25.698Z",
+    "slug": {
+      "_type": "slug",
+      "current": "lightweight-bb-cream-spf-20"
+    },
+    "starRating": 3,
+    "timeStamp": 1785045025698
+  },
+  {
+    "_id": "32d9359a-8765-4af1-863a-3273f7ecb56f",
+    "brand": "Glowveda",
+    "category": [
+      "beauty",
+      "makeup",
+      "eyeliner"
+    ],
+    "details": {
+      "color": "Jet Black",
+      "weight": "0.35 g"
+    },
+    "image": [
+      {
+        "_key": "efb86d70e0f9",
+        "_type": "image",
+        "url": "/images/products/waterproof-gel-eyeliner-pencil-1.jpg"
+      }
+    ],
+    "name": "Waterproof Gel Eyeliner Pencil",
+    "price": 299,
+    "registerDate": "2026-12-03T10:15:29.320Z",
+    "slug": {
+      "_type": "slug",
+      "current": "waterproof-gel-eyeliner-pencil"
+    },
+    "starRating": 5,
+    "timeStamp": 1796292929320
+  },
+  {
+    "_id": "03067f9d-4702-4886-859c-6d3e0d6e8f40",
+    "brand": "Aaravi Naturals",
+    "category": [
+      "beauty",
+      "makeup",
+      "eyeliner"
+    ],
+    "details": {
+      "color": "Black",
+      "volume": "4 ml"
+    },
+    "image": [
+      {
+        "_key": "0d7bc65fc05c",
+        "_type": "image",
+        "url": "/images/products/precision-liquid-eyeliner-1.jpg"
+      }
+    ],
+    "name": "Precision Liquid Eyeliner",
+    "price": 349,
+    "registerDate": "2025-12-04T00:21:35.055Z",
+    "slug": {
+      "_type": "slug",
+      "current": "precision-liquid-eyeliner"
+    },
+    "starRating": 5,
+    "timeStamp": 1764807695055
+  },
+  {
+    "_id": "c47669e7-05ed-489f-98ae-13e31ed36f5a",
+    "brand": "Glowveda",
+    "category": [
+      "beauty",
+      "haircare",
+      "shampoo"
+    ],
+    "details": {
+      "volume": "340 ml"
+    },
+    "discount": 15,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "59973331832e",
+        "_type": "image",
+        "url": "/images/products/argan-oil-nourishing-shampoo-1.jpg"
+      }
+    ],
+    "name": "Argan Oil Nourishing Shampoo",
+    "price": 399,
+    "registerDate": "2026-05-12T05:59:17.909Z",
+    "slug": {
+      "_type": "slug",
+      "current": "argan-oil-nourishing-shampoo"
+    },
+    "starRating": 5,
+    "timeStamp": 1778565557909
+  },
+  {
+    "_id": "4f321040-7dd0-4244-a3fe-3e300827bc35",
+    "brand": "Aaravi Naturals",
+    "category": [
+      "beauty",
+      "haircare",
+      "shampoo"
+    ],
+    "details": {
+      "volume": "250 ml"
+    },
+    "discount": 15,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "772d08477daf",
+        "_type": "image",
+        "url": "/images/products/anti-dandruff-tea-tree-shampoo-1.jpg"
+      }
+    ],
+    "name": "Anti-Dandruff Tea Tree Shampoo",
+    "price": 349,
+    "registerDate": "2025-03-31T22:45:58.626Z",
+    "slug": {
+      "_type": "slug",
+      "current": "anti-dandruff-tea-tree-shampoo"
+    },
+    "starRating": 3,
+    "timeStamp": 1743461158626
+  },
+  {
+    "_id": "36adb15c-9d63-4a5a-93f2-fd3935598782",
+    "brand": "Glowveda",
+    "category": [
+      "beauty",
+      "haircare",
+      "hairOil"
+    ],
+    "details": {
+      "volume": "200 ml"
+    },
+    "image": [
+      {
+        "_key": "70e65e1f7ace",
+        "_type": "image",
+        "url": "/images/products/cold-pressed-coconut-hair-oil-1.jpg"
+      }
+    ],
+    "name": "Cold-Pressed Coconut Hair Oil",
+    "price": 249,
+    "registerDate": "2026-01-14T07:17:32.664Z",
+    "slug": {
+      "_type": "slug",
+      "current": "cold-pressed-coconut-hair-oil"
+    },
+    "starRating": 3,
+    "timeStamp": 1768375052664
+  },
+  {
+    "_id": "2c45f790-d08e-4d7c-825a-6a24ceb43876",
+    "brand": "Aaravi Naturals",
+    "category": [
+      "beauty",
+      "haircare",
+      "hairOil"
+    ],
+    "details": {
+      "volume": "150 ml"
+    },
+    "discount": 25,
+    "image": [
+      {
+        "_key": "94765aaf8d98",
+        "_type": "image",
+        "url": "/images/products/ayurvedic-herbal-hair-oil-1.jpg"
+      }
+    ],
+    "name": "Ayurvedic Herbal Hair Oil",
+    "price": 399,
+    "registerDate": "2025-06-22T20:47:53.608Z",
+    "slug": {
+      "_type": "slug",
+      "current": "ayurvedic-herbal-hair-oil"
+    },
+    "starRating": 4,
+    "timeStamp": 1750625273608
+  },
+  {
+    "_id": "96b59030-5860-4ba0-af9a-2e4cd575519d",
+    "brand": "Glowveda",
+    "category": [
+      "beauty",
+      "fragrance",
+      "perfume"
+    ],
+    "details": {
+      "volume": "100 ml"
+    },
+    "image": [
+      {
+        "_key": "746804ea710a",
+        "_type": "image",
+        "url": "/images/products/oud-amber-eau-de-parfum-1.jpg"
+      },
+      {
+        "_key": "3a57db230819",
+        "_type": "image",
+        "url": "/images/products/oud-amber-eau-de-parfum-2.jpg"
+      }
+    ],
+    "name": "Oud & Amber Eau de Parfum",
+    "price": 1999,
+    "registerDate": "2026-06-04T09:18:25.365Z",
+    "slug": {
+      "_type": "slug",
+      "current": "oud-amber-eau-de-parfum"
+    },
+    "starRating": 5,
+    "timeStamp": 1780564705365
+  },
+  {
+    "_id": "35560c93-e744-4aec-b90a-ac8c274b4cd1",
+    "brand": "Aaravi Naturals",
+    "category": [
+      "beauty",
+      "fragrance",
+      "perfume"
+    ],
+    "details": {
+      "volume": "50 ml"
+    },
+    "image": [
+      {
+        "_key": "b42857ddfd60",
+        "_type": "image",
+        "url": "/images/products/fresh-citrus-eau-de-toilette-1.jpg"
+      }
+    ],
+    "name": "Fresh Citrus Eau de Toilette",
+    "price": 1299,
+    "registerDate": "2026-08-21T09:22:39.520Z",
+    "slug": {
+      "_type": "slug",
+      "current": "fresh-citrus-eau-de-toilette"
+    },
+    "starRating": 5,
+    "timeStamp": 1787304159520
+  },
+  {
+    "_id": "6345d251-2ea2-4462-9564-1f0b7e0b25ce",
+    "brand": "Glowveda",
+    "category": [
+      "beauty",
+      "fragrance",
+      "perfume"
+    ],
+    "details": {
+      "volume": "200 ml"
+    },
+    "discount": 40,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "4c329aa8298d",
+        "_type": "image",
+        "url": "/images/products/floral-musk-body-mist-1.jpg"
+      }
+    ],
+    "name": "Floral Musk Body Mist",
+    "price": 599,
+    "registerDate": "2025-12-17T12:29:17.531Z",
+    "slug": {
+      "_type": "slug",
+      "current": "floral-musk-body-mist"
+    },
+    "starRating": 3,
+    "timeStamp": 1765974557531
+  },
+  {
+    "_id": "3455ecb1-bdb5-4b02-8419-4902467b16c7",
+    "brand": "Woodnest India",
+    "category": [
+      "home",
+      "kitchen",
+      "cookware"
+    ],
+    "details": {
+      "material": "Aluminium, non-stick coating",
+      "dimensions": "26 cm",
+      "warranty": "1 year"
+    },
+    "image": [
+      {
+        "_key": "57503544efdd",
+        "_type": "image",
+        "url": "/images/products/non-stick-frying-pan-26-cm-1.jpg"
+      },
+      {
+        "_key": "8a1e8a860a94",
+        "_type": "image",
+        "url": "/images/products/non-stick-frying-pan-26-cm-2.jpg"
+      }
+    ],
+    "name": "Non-Stick Frying Pan 26 cm",
+    "price": 1199,
+    "registerDate": "2025-09-05T02:33:26.972Z",
+    "slug": {
+      "_type": "slug",
+      "current": "non-stick-frying-pan-26-cm"
+    },
+    "starRating": 4,
+    "timeStamp": 1757039606972
+  },
+  {
+    "_id": "f98c0437-0832-44e7-b796-41c9cee189c8",
+    "brand": "Ghar Kala",
+    "category": [
+      "home",
+      "kitchen",
+      "cookware"
+    ],
+    "details": {
+      "material": "Stainless Steel",
+      "capacity": "5 L",
+      "warranty": "5 years"
+    },
+    "discount": 10,
+    "image": [
+      {
+        "_key": "91b70e2ef236",
+        "_type": "image",
+        "url": "/images/products/stainless-steel-pressure-cooker-5-l-1.jpg"
+      }
+    ],
+    "name": "Stainless Steel Pressure Cooker 5 L",
+    "price": 2499,
+    "registerDate": "2026-04-02T17:54:43.340Z",
+    "slug": {
+      "_type": "slug",
+      "current": "stainless-steel-pressure-cooker-5-l"
+    },
+    "starRating": 4,
+    "timeStamp": 1775152483340
+  },
+  {
+    "_id": "af78a585-b098-44ba-b332-ec19eccb6b43",
+    "brand": "Woodnest India",
+    "category": [
+      "home",
+      "kitchen",
+      "cookware"
+    ],
+    "details": {
+      "material": "Cast Iron",
+      "capacity": "2.5 L"
+    },
+    "image": [
+      {
+        "_key": "7fc5d855cf91",
+        "_type": "image",
+        "url": "/images/products/cast-iron-kadai-1.jpg"
+      }
+    ],
+    "name": "Cast Iron Kadai",
+    "price": 1599,
+    "registerDate": "2025-01-29T04:09:46.969Z",
+    "slug": {
+      "_type": "slug",
+      "current": "cast-iron-kadai"
+    },
+    "starRating": 4,
+    "timeStamp": 1738123786969
+  },
+  {
+    "_id": "dbcc1416-1b39-4121-9481-ba3b0a0e3eeb",
+    "brand": "Ghar Kala",
+    "category": [
+      "home",
+      "kitchen",
+      "dinnerware"
+    ],
+    "details": {
+      "material": "Ceramic",
+      "color": "White",
+      "dimensions": "Plates 27 cm"
+    },
+    "image": [
+      {
+        "_key": "40dbbca4d797",
+        "_type": "image",
+        "url": "/images/products/ceramic-dinner-set-18-pieces-1.jpg"
+      }
+    ],
+    "name": "Ceramic Dinner Set – 18 Pieces",
+    "price": 3499,
+    "registerDate": "2026-01-26T13:23:05.567Z",
+    "slug": {
+      "_type": "slug",
+      "current": "ceramic-dinner-set-18-pieces"
+    },
+    "starRating": 4,
+    "timeStamp": 1769433785567
+  },
+  {
+    "_id": "05b31c6d-da87-4b2b-abc3-e3e0b66f3761",
+    "brand": "Woodnest India",
+    "category": [
+      "home",
+      "kitchen",
+      "dinnerware"
+    ],
+    "details": {
+      "material": "Stoneware",
+      "color": "Speckled Grey",
+      "capacity": "500 ml each"
+    },
+    "image": [
+      {
+        "_key": "3143147536d7",
+        "_type": "image",
+        "url": "/images/products/handmade-stoneware-bowls-set-of-4-1.jpg"
+      }
+    ],
+    "name": "Handmade Stoneware Bowls (Set of 4)",
+    "price": 1299,
+    "registerDate": "2025-07-01T01:16:45.939Z",
+    "slug": {
+      "_type": "slug",
+      "current": "handmade-stoneware-bowls-set-of-4"
+    },
+    "starRating": 5,
+    "timeStamp": 1751332605939
+  },
+  {
+    "_id": "fcbb339d-bc94-4f35-8987-4cb88086b662",
+    "brand": "Ghar Kala",
+    "category": [
+      "home",
+      "kitchen",
+      "kettle"
+    ],
+    "details": {
+      "material": "Stainless Steel",
+      "capacity": "1.5 L",
+      "warranty": "1 year"
+    },
+    "image": [
+      {
+        "_key": "0355df228148",
+        "_type": "image",
+        "url": "/images/products/electric-kettle-1-5-l-1.jpg"
+      }
+    ],
+    "name": "Electric Kettle 1.5 L",
+    "price": 1299,
+    "registerDate": "2025-04-30T23:24:39.700Z",
+    "slug": {
+      "_type": "slug",
+      "current": "electric-kettle-1-5-l"
+    },
+    "starRating": 3,
+    "timeStamp": 1746055479700
+  },
+  {
+    "_id": "945dc230-f96d-4eb7-b93d-a36765085c66",
+    "brand": "Woodnest India",
+    "category": [
+      "home",
+      "kitchen",
+      "kettle"
+    ],
+    "details": {
+      "material": "Stainless Steel",
+      "capacity": "1 L"
+    },
+    "discount": 5,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "ccdb73cdd2c7",
+        "_type": "image",
+        "url": "/images/products/gooseneck-pour-over-kettle-1.jpg"
+      }
+    ],
+    "name": "Gooseneck Pour-Over Kettle",
+    "price": 1899,
+    "registerDate": "2026-10-28T11:10:01.068Z",
+    "slug": {
+      "_type": "slug",
+      "current": "gooseneck-pour-over-kettle"
+    },
+    "starRating": 5,
+    "timeStamp": 1793185801068
+  },
+  {
+    "_id": "299e2b20-b988-4880-9a6a-c90865c8a9cb",
+    "brand": "Ghar Kala",
+    "category": [
+      "home",
+      "furniture",
+      "chair"
+    ],
+    "details": {
+      "material": "Solid Wood",
+      "color": "Natural",
+      "dimensions": "45 × 50 × 80 cm"
+    },
+    "discount": 25,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "f1187ab20977",
+        "_type": "image",
+        "url": "/images/products/scandinavian-wooden-dining-chair-1.jpg"
+      },
+      {
+        "_key": "a6a590e99f91",
+        "_type": "image",
+        "url": "/images/products/scandinavian-wooden-dining-chair-2.jpg"
+      }
+    ],
+    "name": "Scandinavian Wooden Dining Chair",
+    "price": 4499,
+    "registerDate": "2026-10-02T18:57:06.010Z",
+    "slug": {
+      "_type": "slug",
+      "current": "scandinavian-wooden-dining-chair"
+    },
+    "starRating": 5,
+    "timeStamp": 1790967426010
+  },
+  {
+    "_id": "cf0eb53b-50ed-4039-981c-c5bfb497285d",
+    "brand": "Woodnest India",
+    "category": [
+      "home",
+      "furniture",
+      "chair"
+    ],
+    "details": {
+      "material": "Mesh, Steel",
+      "color": "Black",
+      "warranty": "2 years"
+    },
+    "image": [
+      {
+        "_key": "d6917ee4faea",
+        "_type": "image",
+        "url": "/images/products/ergonomic-mesh-office-chair-1.jpg"
+      }
+    ],
+    "name": "Ergonomic Mesh Office Chair",
+    "price": 7999,
+    "registerDate": "2025-12-10T18:18:44.657Z",
+    "slug": {
+      "_type": "slug",
+      "current": "ergonomic-mesh-office-chair"
+    },
+    "starRating": 4,
+    "timeStamp": 1765390724657
+  },
+  {
+    "_id": "65243f4b-78ae-4f28-ba75-aedd99ec9ead",
+    "brand": "Ghar Kala",
+    "category": [
+      "home",
+      "furniture",
+      "chair"
+    ],
+    "details": {
+      "material": "Fabric, Wood",
+      "color": "Beige"
+    },
+    "discount": 30,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "daedc9b4c488",
+        "_type": "image",
+        "url": "/images/products/upholstered-accent-armchair-1.jpg"
+      }
+    ],
+    "name": "Upholstered Accent Armchair",
+    "price": 12999,
+    "registerDate": "2025-10-03T05:26:38.816Z",
+    "slug": {
+      "_type": "slug",
+      "current": "upholstered-accent-armchair"
+    },
+    "starRating": 5,
+    "timeStamp": 1759469198816
+  },
+  {
+    "_id": "67609c7f-838c-4b27-a794-3c3b9d59e230",
+    "brand": "Woodnest India",
+    "category": [
+      "home",
+      "furniture",
+      "table"
+    ],
+    "details": {
+      "material": "Engineered Wood",
+      "dimensions": "80 cm diameter"
+    },
+    "discount": 10,
+    "image": [
+      {
+        "_key": "b1d4c4c57bff",
+        "_type": "image",
+        "url": "/images/products/round-wooden-coffee-table-1.jpg"
+      }
+    ],
+    "name": "Round Wooden Coffee Table",
+    "price": 5999,
+    "registerDate": "2025-09-05T03:59:44.427Z",
+    "slug": {
+      "_type": "slug",
+      "current": "round-wooden-coffee-table"
+    },
+    "starRating": 4,
+    "timeStamp": 1757044784427
+  },
+  {
+    "_id": "b3f5f35a-ab2c-44ad-a9cb-49ae2006c954",
+    "brand": "Ghar Kala",
+    "category": [
+      "home",
+      "furniture",
+      "table"
+    ],
+    "details": {
+      "material": "Engineered Wood, Steel",
+      "dimensions": "100 × 50 × 75 cm"
+    },
+    "image": [
+      {
+        "_key": "5468919ebe05",
+        "_type": "image",
+        "url": "/images/products/folding-study-table-1.jpg"
+      }
+    ],
+    "name": "Folding Study Table",
+    "price": 3499,
+    "registerDate": "2026-10-09T17:12:51.546Z",
+    "slug": {
+      "_type": "slug",
+      "current": "folding-study-table"
+    },
+    "starRating": 4,
+    "timeStamp": 1791565971546
+  },
+  {
+    "_id": "5a01d384-e3bf-4a5c-8455-435d3f0b1cf6",
+    "brand": "Woodnest India",
+    "category": [
+      "home",
+      "furniture",
+      "sofa"
+    ],
+    "details": {
+      "material": "Fabric, Solid Wood",
+      "color": "Grey",
+      "dimensions": "190 × 85 × 80 cm",
+      "warranty": "3 years"
+    },
+    "image": [
+      {
+        "_key": "821880e363ca",
+        "_type": "image",
+        "url": "/images/products/3-seater-fabric-sofa-1.jpg"
+      }
+    ],
+    "name": "3-Seater Fabric Sofa",
+    "price": 24999,
+    "registerDate": "2026-03-23T09:33:54.026Z",
+    "slug": {
+      "_type": "slug",
+      "current": "3-seater-fabric-sofa"
+    },
+    "starRating": 4,
+    "timeStamp": 1774258434026
+  },
+  {
+    "_id": "6011167e-db4f-4c97-9840-bb65e2be7b91",
+    "brand": "Ghar Kala",
+    "category": [
+      "home",
+      "furniture",
+      "sofa"
+    ],
+    "details": {
+      "material": "Fabric",
+      "color": "Mustard",
+      "dimensions": "140 × 80 × 78 cm"
+    },
+    "image": [
+      {
+        "_key": "0d9bbe375acf",
+        "_type": "image",
+        "url": "/images/products/2-seater-loveseat-1.jpg"
+      }
+    ],
+    "name": "2-Seater Loveseat",
+    "price": 17999,
+    "registerDate": "2025-08-22T13:36:19.691Z",
+    "slug": {
+      "_type": "slug",
+      "current": "2-seater-loveseat"
+    },
+    "starRating": 5,
+    "timeStamp": 1755869779691
+  },
+  {
+    "_id": "a3bdff39-2aa9-411d-8051-e82039e44533",
+    "brand": "Woodnest India",
+    "category": [
+      "home",
+      "decor",
+      "lamp"
+    ],
+    "details": {
+      "material": "Ceramic, Linen",
+      "color": "White",
+      "warranty": "6 months"
+    },
+    "image": [
+      {
+        "_key": "e7aaa1a004f6",
+        "_type": "image",
+        "url": "/images/products/ceramic-table-lamp-with-linen-shade-1.jpg"
+      },
+      {
+        "_key": "2de3b1368740",
+        "_type": "image",
+        "url": "/images/products/ceramic-table-lamp-with-linen-shade-2.jpg"
+      }
+    ],
+    "name": "Ceramic Table Lamp with Linen Shade",
+    "price": 1899,
+    "registerDate": "2026-10-13T00:19:53.400Z",
+    "slug": {
+      "_type": "slug",
+      "current": "ceramic-table-lamp-with-linen-shade"
+    },
+    "starRating": 3,
+    "timeStamp": 1791850793400
+  },
+  {
+    "_id": "980534db-3757-413f-8f61-c81fb2899918",
+    "brand": "Ghar Kala",
+    "category": [
+      "home",
+      "decor",
+      "lamp"
+    ],
+    "details": {
+      "material": "Metal",
+      "color": "Black",
+      "dimensions": "150 cm height"
+    },
+    "image": [
+      {
+        "_key": "5e09f61325eb",
+        "_type": "image",
+        "url": "/images/products/industrial-metal-floor-lamp-1.jpg"
+      }
+    ],
+    "name": "Industrial Metal Floor Lamp",
+    "price": 3299,
+    "registerDate": "2025-06-16T11:40:17.075Z",
+    "slug": {
+      "_type": "slug",
+      "current": "industrial-metal-floor-lamp"
+    },
+    "starRating": 3,
+    "timeStamp": 1750074017075
+  },
+  {
+    "_id": "48457f13-d36c-4395-b05b-5b844fcc1294",
+    "brand": "Woodnest India",
+    "category": [
+      "home",
+      "decor",
+      "vase"
+    ],
+    "details": {
+      "material": "Ceramic",
+      "color": "Terracotta",
+      "dimensions": "25 cm height"
+    },
+    "discount": 5,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "81d78fb38090",
+        "_type": "image",
+        "url": "/images/products/matte-ceramic-flower-vase-1.jpg"
+      }
+    ],
+    "name": "Matte Ceramic Flower Vase",
+    "price": 799,
+    "registerDate": "2026-05-11T18:11:15.760Z",
+    "slug": {
+      "_type": "slug",
+      "current": "matte-ceramic-flower-vase"
+    },
+    "starRating": 5,
+    "timeStamp": 1778523075760
+  },
+  {
+    "_id": "617806fb-9bed-4776-8f9f-2ad35bbe0ec7",
+    "brand": "Ghar Kala",
+    "category": [
+      "home",
+      "decor",
+      "vase"
+    ],
+    "details": {
+      "material": "Glass",
+      "dimensions": "15 cm height"
+    },
+    "image": [
+      {
+        "_key": "005f1156865a",
+        "_type": "image",
+        "url": "/images/products/clear-glass-bud-vase-set-1.jpg"
+      }
+    ],
+    "name": "Clear Glass Bud Vase Set",
+    "price": 599,
+    "registerDate": "2026-06-22T08:03:27.834Z",
+    "slug": {
+      "_type": "slug",
+      "current": "clear-glass-bud-vase-set"
+    },
+    "starRating": 4,
+    "timeStamp": 1782115407834
+  },
+  {
+    "_id": "eb66342b-33e4-42f0-b12b-884e2adb6eb0",
+    "brand": "Woodnest India",
+    "category": [
+      "home",
+      "decor",
+      "wallClock"
+    ],
+    "details": {
+      "material": "Wood",
+      "dimensions": "30 cm diameter"
+    },
+    "image": [
+      {
+        "_key": "858f64415a4f",
+        "_type": "image",
+        "url": "/images/products/minimal-wooden-wall-clock-1.jpg"
+      }
+    ],
+    "name": "Minimal Wooden Wall Clock",
+    "price": 1199,
+    "registerDate": "2025-04-30T11:31:34.500Z",
+    "slug": {
+      "_type": "slug",
+      "current": "minimal-wooden-wall-clock"
+    },
+    "starRating": 3,
+    "timeStamp": 1746012694500
+  },
+  {
+    "_id": "2f2c865d-464c-4671-8ab1-3841592218af",
+    "brand": "Ghar Kala",
+    "category": [
+      "home",
+      "decor",
+      "wallClock"
+    ],
+    "details": {
+      "material": "Metal",
+      "color": "Black",
+      "dimensions": "35 cm diameter"
+    },
+    "image": [
+      {
+        "_key": "46087a836671",
+        "_type": "image",
+        "url": "/images/products/vintage-metal-wall-clock-1.jpg"
+      }
+    ],
+    "name": "Vintage Metal Wall Clock",
+    "price": 1499,
+    "registerDate": "2026-01-02T03:58:24.069Z",
+    "slug": {
+      "_type": "slug",
+      "current": "vintage-metal-wall-clock"
+    },
+    "starRating": 4,
+    "timeStamp": 1767326304069
+  },
+  {
+    "_id": "fab1606e-1d4b-4208-9937-4ce29673239b",
+    "brand": "Tiny Tales Toys",
+    "category": [
+      "toys",
+      "soft",
+      "teddy"
+    ],
+    "details": {
+      "material": "Plush polyester",
+      "ageGroup": "3+ years",
+      "dimensions": "40 cm"
+    },
+    "image": [
+      {
+        "_key": "d7305a49921f",
+        "_type": "image",
+        "url": "/images/products/classic-brown-teddy-bear-40-cm-1.jpg"
+      },
+      {
+        "_key": "2351e881c121",
+        "_type": "image",
+        "url": "/images/products/classic-brown-teddy-bear-40-cm-2.jpg"
+      }
+    ],
+    "name": "Classic Brown Teddy Bear 40 cm",
+    "price": 799,
+    "registerDate": "2025-06-28T21:41:07.488Z",
+    "slug": {
+      "_type": "slug",
+      "current": "classic-brown-teddy-bear-40-cm"
+    },
+    "starRating": 4,
+    "timeStamp": 1751146867488
+  },
+  {
+    "_id": "fd54fd34-d533-4579-bf0c-416fae65a932",
+    "brand": "Khilona Lane",
+    "category": [
+      "toys",
+      "soft",
+      "teddy"
+    ],
+    "details": {
+      "material": "Plush polyester",
+      "ageGroup": "3+ years",
+      "dimensions": "90 cm"
+    },
+    "image": [
+      {
+        "_key": "9a495af74db9",
+        "_type": "image",
+        "url": "/images/products/giant-cuddly-teddy-bear-90-cm-1.jpg"
+      }
+    ],
+    "name": "Giant Cuddly Teddy Bear 90 cm",
+    "price": 1999,
+    "registerDate": "2026-05-17T21:12:50.100Z",
+    "slug": {
+      "_type": "slug",
+      "current": "giant-cuddly-teddy-bear-90-cm"
+    },
+    "starRating": 5,
+    "timeStamp": 1779052370100
+  },
+  {
+    "_id": "fe1225a2-31bd-4f43-b482-bd48bb20c7c3",
+    "brand": "Tiny Tales Toys",
+    "category": [
+      "toys",
+      "soft",
+      "plush"
+    ],
+    "details": {
+      "material": "Plush",
+      "ageGroup": "0+ years",
+      "dimensions": "30 cm"
+    },
+    "discount": 20,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "bc7d18bb5413",
+        "_type": "image",
+        "url": "/images/products/bunny-soft-toy-1.jpg"
+      }
+    ],
+    "name": "Bunny Soft Toy",
+    "price": 549,
+    "registerDate": "2026-02-12T01:49:39.451Z",
+    "slug": {
+      "_type": "slug",
+      "current": "bunny-soft-toy"
+    },
+    "starRating": 3,
+    "timeStamp": 1770860979451
+  },
+  {
+    "_id": "ebb8b9d8-f664-40df-8332-6e5b246a20ae",
+    "brand": "Khilona Lane",
+    "category": [
+      "toys",
+      "soft",
+      "plush"
+    ],
+    "details": {
+      "material": "Plush",
+      "ageGroup": "0+ years",
+      "dimensions": "28 cm"
+    },
+    "discount": 20,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "c590832dee17",
+        "_type": "image",
+        "url": "/images/products/elephant-plush-toy-1.jpg"
+      }
+    ],
+    "name": "Elephant Plush Toy",
+    "price": 599,
+    "registerDate": "2026-12-14T12:12:14.906Z",
+    "slug": {
+      "_type": "slug",
+      "current": "elephant-plush-toy"
+    },
+    "starRating": 4,
+    "timeStamp": 1797250334906
+  },
+  {
+    "_id": "cd14fb1a-ee52-4363-9cc3-a0e2eca95486",
+    "brand": "Tiny Tales Toys",
+    "category": [
+      "toys",
+      "educational",
+      "puzzle"
+    ],
+    "details": {
+      "ageGroup": "12+ years",
+      "dimensions": "68 × 48 cm"
+    },
+    "image": [
+      {
+        "_key": "fe6369074ae3",
+        "_type": "image",
+        "url": "/images/products/1000-piece-jigsaw-puzzle-1.jpg"
+      },
+      {
+        "_key": "3531dd2dfb5e",
+        "_type": "image",
+        "url": "/images/products/1000-piece-jigsaw-puzzle-2.jpg"
+      }
+    ],
+    "name": "1000-Piece Jigsaw Puzzle",
+    "price": 699,
+    "registerDate": "2025-01-31T23:32:05.896Z",
+    "slug": {
+      "_type": "slug",
+      "current": "1000-piece-jigsaw-puzzle"
+    },
+    "starRating": 4,
+    "timeStamp": 1738366325896
+  },
+  {
+    "_id": "5cdaa5a2-df92-4bc6-868a-f3c78b7863c9",
+    "brand": "Khilona Lane",
+    "category": [
+      "toys",
+      "educational",
+      "puzzle"
+    ],
+    "details": {
+      "material": "Wood",
+      "ageGroup": "2+ years"
+    },
+    "image": [
+      {
+        "_key": "726d9e788e66",
+        "_type": "image",
+        "url": "/images/products/wooden-shape-puzzle-board-1.jpg"
+      }
+    ],
+    "name": "Wooden Shape Puzzle Board",
+    "price": 449,
+    "registerDate": "2025-02-04T08:41:06.884Z",
+    "slug": {
+      "_type": "slug",
+      "current": "wooden-shape-puzzle-board"
+    },
+    "starRating": 3,
+    "timeStamp": 1738658466884
+  },
+  {
+    "_id": "84d7d630-8204-430f-b996-8925dfeeb6a6",
+    "brand": "Tiny Tales Toys",
+    "category": [
+      "toys",
+      "educational",
+      "blocks"
+    ],
+    "details": {
+      "material": "Natural Wood",
+      "ageGroup": "2+ years"
+    },
+    "image": [
+      {
+        "_key": "d85880d7cb5f",
+        "_type": "image",
+        "url": "/images/products/wooden-building-blocks-50-pieces-1.jpg"
+      }
+    ],
+    "name": "Wooden Building Blocks (50 Pieces)",
+    "price": 899,
+    "registerDate": "2026-03-20T13:48:18.501Z",
+    "slug": {
+      "_type": "slug",
+      "current": "wooden-building-blocks-50-pieces"
+    },
+    "starRating": 5,
+    "timeStamp": 1774014498501
+  },
+  {
+    "_id": "9340ae21-afb9-4dc4-abc1-b0119d9f52c4",
+    "brand": "Khilona Lane",
+    "category": [
+      "toys",
+      "educational",
+      "blocks"
+    ],
+    "details": {
+      "material": "ABS Plastic",
+      "ageGroup": "6+ years"
+    },
+    "image": [
+      {
+        "_key": "f6be12ce388b",
+        "_type": "image",
+        "url": "/images/products/interlocking-brick-set-500-pieces-1.jpg"
+      }
+    ],
+    "name": "Interlocking Brick Set (500 Pieces)",
+    "price": 1499,
+    "registerDate": "2025-02-16T00:50:26.308Z",
+    "slug": {
+      "_type": "slug",
+      "current": "interlocking-brick-set-500-pieces"
+    },
+    "starRating": 4,
+    "timeStamp": 1739667026308
+  },
+  {
+    "_id": "cfe3914f-a423-4fb8-81af-99f9e5fcdeae",
+    "brand": "Tiny Tales Toys",
+    "category": [
+      "toys",
+      "games",
+      "boardGame"
+    ],
+    "details": {
+      "material": "Wood",
+      "ageGroup": "6+ years",
+      "dimensions": "30 × 30 cm"
+    },
+    "image": [
+      {
+        "_key": "c0efd562a6cb",
+        "_type": "image",
+        "url": "/images/products/classic-chess-set-1.jpg"
+      }
+    ],
+    "name": "Classic Chess Set",
+    "price": 999,
+    "registerDate": "2025-05-30T20:56:46.081Z",
+    "slug": {
+      "_type": "slug",
+      "current": "classic-chess-set"
+    },
+    "starRating": 3,
+    "timeStamp": 1748638606081
+  },
+  {
+    "_id": "053ed447-6d98-4502-bec2-03977d7da86d",
+    "brand": "Khilona Lane",
+    "category": [
+      "toys",
+      "games",
+      "boardGame"
+    ],
+    "details": {
+      "ageGroup": "8+ years"
+    },
+    "discount": 5,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "90626735f2db",
+        "_type": "image",
+        "url": "/images/products/family-strategy-board-game-1.jpg"
+      }
+    ],
+    "name": "Family Strategy Board Game",
+    "price": 1299,
+    "registerDate": "2025-11-16T05:58:12.907Z",
+    "slug": {
+      "_type": "slug",
+      "current": "family-strategy-board-game"
+    },
+    "starRating": 5,
+    "timeStamp": 1763272692907
+  },
+  {
+    "_id": "3e606176-75ff-4e44-b664-301689b28cfd",
+    "brand": "Tiny Tales Toys",
+    "category": [
+      "toys",
+      "games",
+      "cards"
+    ],
+    "details": {
+      "material": "Plastic-coated card",
+      "ageGroup": "8+ years"
+    },
+    "image": [
+      {
+        "_key": "0370bbd580bf",
+        "_type": "image",
+        "url": "/images/products/playing-cards-deck-twin-pack-1.jpg"
+      }
+    ],
+    "name": "Playing Cards Deck (Twin Pack)",
+    "price": 249,
+    "registerDate": "2025-04-12T17:08:26.957Z",
+    "slug": {
+      "_type": "slug",
+      "current": "playing-cards-deck-twin-pack"
+    },
+    "starRating": 3,
+    "timeStamp": 1744477706957
+  },
+  {
+    "_id": "d54d46f3-0d2a-4146-87c8-c368bc388a24",
+    "brand": "Khilona Lane",
+    "category": [
+      "toys",
+      "games",
+      "cards"
+    ],
+    "details": {
+      "ageGroup": "6+ years"
+    },
+    "discount": 15,
+    "image": [
+      {
+        "_key": "7f6eb5468cc3",
+        "_type": "image",
+        "url": "/images/products/uno-style-colour-matching-card-game-1.jpg"
+      }
+    ],
+    "name": "UNO-Style Colour Matching Card Game",
+    "price": 299,
+    "registerDate": "2026-05-04T09:00:52.037Z",
+    "slug": {
+      "_type": "slug",
+      "current": "uno-style-colour-matching-card-game"
+    },
+    "starRating": 4,
+    "timeStamp": 1777885252037
+  },
+  {
+    "_id": "7b4e1181-0beb-4497-9d83-e3acc6d6df85",
+    "brand": "Tiny Tales Toys",
+    "category": [
+      "toys",
+      "vehicles",
+      "rcCar"
+    ],
+    "details": {
+      "material": "ABS Plastic",
+      "ageGroup": "6+ years",
+      "warranty": "6 months"
+    },
+    "image": [
+      {
+        "_key": "17071cf2c384",
+        "_type": "image",
+        "url": "/images/products/remote-control-off-road-car-1.jpg"
+      },
+      {
+        "_key": "880d3c09568e",
+        "_type": "image",
+        "url": "/images/products/remote-control-off-road-car-2.jpg"
+      }
+    ],
+    "name": "Remote Control Off-Road Car",
+    "price": 1999,
+    "registerDate": "2026-03-29T11:46:07.212Z",
+    "slug": {
+      "_type": "slug",
+      "current": "remote-control-off-road-car"
+    },
+    "starRating": 4,
+    "timeStamp": 1774784767212
+  },
+  {
+    "_id": "95b8b485-a456-465e-91fa-73f2649b3ec1",
+    "brand": "Khilona Lane",
+    "category": [
+      "toys",
+      "vehicles",
+      "rcCar"
+    ],
+    "details": {
+      "ageGroup": "5+ years"
+    },
+    "discount": 15,
+    "image": [
+      {
+        "_key": "9463f5f986e5",
+        "_type": "image",
+        "url": "/images/products/mini-rc-racing-car-1.jpg"
+      }
+    ],
+    "name": "Mini RC Racing Car",
+    "price": 999,
+    "registerDate": "2025-08-14T01:11:34.683Z",
+    "slug": {
+      "_type": "slug",
+      "current": "mini-rc-racing-car"
+    },
+    "starRating": 5,
+    "timeStamp": 1755133894683
+  },
+  {
+    "_id": "0c4ea922-21a2-4df0-bd84-d549bf96018c",
+    "brand": "Tiny Tales Toys",
+    "category": [
+      "toys",
+      "vehicles",
+      "toyTrain"
+    ],
+    "details": {
+      "material": "Wood",
+      "ageGroup": "3+ years"
+    },
+    "image": [
+      {
+        "_key": "059b57875e62",
+        "_type": "image",
+        "url": "/images/products/wooden-toy-train-set-1.jpg"
+      }
+    ],
+    "name": "Wooden Toy Train Set",
+    "price": 1199,
+    "registerDate": "2026-03-09T22:46:45.788Z",
+    "slug": {
+      "_type": "slug",
+      "current": "wooden-toy-train-set"
+    },
+    "starRating": 5,
+    "timeStamp": 1773096405788
+  },
+  {
+    "_id": "bafd7632-0c03-4434-9f53-83c13f281b2e",
+    "brand": "Khilona Lane",
+    "category": [
+      "toys",
+      "vehicles",
+      "toyTrain"
+    ],
+    "details": {
+      "ageGroup": "3+ years"
+    },
+    "image": [
+      {
+        "_key": "834656d615fc",
+        "_type": "image",
+        "url": "/images/products/battery-operated-train-with-track-1.jpg"
+      }
+    ],
+    "name": "Battery-Operated Train with Track",
+    "price": 1599,
+    "registerDate": "2025-08-28T20:36:15.928Z",
+    "slug": {
+      "_type": "slug",
+      "current": "battery-operated-train-with-track"
+    },
+    "starRating": 5,
+    "timeStamp": 1756413375928
+  },
+  {
+    "_id": "6431b9fc-a582-4373-8905-67d001b40c91",
+    "brand": "Khel Kraft",
+    "category": [
+      "sport",
+      "fitness",
+      "dumbbell"
+    ],
+    "details": {
+      "material": "Cast Iron, Rubber",
+      "weight": "2 × 5 kg"
+    },
+    "discount": 30,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "35b73d49b5dd",
+        "_type": "image",
+        "url": "/images/products/hex-dumbbells-pair-5-kg-1.jpg"
+      },
+      {
+        "_key": "f9d053f1277f",
+        "_type": "image",
+        "url": "/images/products/hex-dumbbells-pair-5-kg-2.jpg"
+      }
+    ],
+    "name": "Hex Dumbbells Pair 5 kg",
+    "price": 1999,
+    "registerDate": "2025-10-09T04:18:39.431Z",
+    "slug": {
+      "_type": "slug",
+      "current": "hex-dumbbells-pair-5-kg"
+    },
+    "starRating": 5,
+    "timeStamp": 1759983519431
+  },
+  {
+    "_id": "6e363a31-7b4b-46c9-873f-a92db6e2693f",
+    "brand": "Peakpulse",
+    "category": [
+      "sport",
+      "fitness",
+      "dumbbell"
+    ],
+    "details": {
+      "material": "Steel",
+      "weight": "20 kg"
+    },
+    "discount": 30,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "0dc14f2ca1b4",
+        "_type": "image",
+        "url": "/images/products/adjustable-dumbbell-set-20-kg-1.jpg"
+      }
+    ],
+    "name": "Adjustable Dumbbell Set 20 kg",
+    "price": 3999,
+    "registerDate": "2025-09-28T06:28:01.275Z",
+    "slug": {
+      "_type": "slug",
+      "current": "adjustable-dumbbell-set-20-kg"
+    },
+    "starRating": 3,
+    "timeStamp": 1759040881275
+  },
+  {
+    "_id": "932d0a1d-991e-408c-bd8f-ac972bfa0e66",
+    "brand": "Khel Kraft",
+    "category": [
+      "sport",
+      "fitness",
+      "yogaMat"
+    ],
+    "details": {
+      "material": "TPE",
+      "dimensions": "183 × 61 cm",
+      "color": "Purple"
+    },
+    "image": [
+      {
+        "_key": "5fa925b88082",
+        "_type": "image",
+        "url": "/images/products/anti-slip-yoga-mat-6-mm-1.jpg"
+      }
+    ],
+    "name": "Anti-Slip Yoga Mat 6 mm",
+    "price": 899,
+    "registerDate": "2026-11-29T16:03:08.258Z",
+    "slug": {
+      "_type": "slug",
+      "current": "anti-slip-yoga-mat-6-mm"
+    },
+    "starRating": 3,
+    "timeStamp": 1795968188258
+  },
+  {
+    "_id": "079964e2-836d-4821-8dbc-8f2557c7ed68",
+    "brand": "Peakpulse",
+    "category": [
+      "sport",
+      "fitness",
+      "yogaMat"
+    ],
+    "details": {
+      "material": "Cork, Rubber",
+      "dimensions": "183 × 61 cm"
+    },
+    "image": [
+      {
+        "_key": "6d3d6dbee0b4",
+        "_type": "image",
+        "url": "/images/products/natural-cork-yoga-mat-1.jpg"
+      }
+    ],
+    "name": "Natural Cork Yoga Mat",
+    "price": 1799,
+    "registerDate": "2026-08-30T17:10:34.282Z",
+    "slug": {
+      "_type": "slug",
+      "current": "natural-cork-yoga-mat"
+    },
+    "starRating": 4,
+    "timeStamp": 1788109834282
+  },
+  {
+    "_id": "f430f57a-7f53-4e7a-9bb5-ce405c6f772b",
+    "brand": "Khel Kraft",
+    "category": [
+      "sport",
+      "fitness",
+      "resistanceBand"
+    ],
+    "details": {
+      "material": "Latex"
+    },
+    "image": [
+      {
+        "_key": "b8e5f64c428b",
+        "_type": "image",
+        "url": "/images/products/resistance-band-set-5-levels-1.jpg"
+      }
+    ],
+    "name": "Resistance Band Set (5 Levels)",
+    "price": 699,
+    "registerDate": "2026-12-01T03:38:08.274Z",
+    "slug": {
+      "_type": "slug",
+      "current": "resistance-band-set-5-levels"
+    },
+    "starRating": 3,
+    "timeStamp": 1796096288274
+  },
+  {
+    "_id": "b8ee45b2-25a9-47f4-a584-28999286a8b8",
+    "brand": "Peakpulse",
+    "category": [
+      "sport",
+      "fitness",
+      "resistanceBand"
+    ],
+    "details": {
+      "material": "Fabric, Latex",
+      "size": [
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    "image": [
+      {
+        "_key": "b650a1de9522",
+        "_type": "image",
+        "url": "/images/products/fabric-hip-bands-set-of-3-1.jpg"
+      }
+    ],
+    "name": "Fabric Hip Bands (Set of 3)",
+    "price": 549,
+    "registerDate": "2025-04-14T22:41:10.389Z",
+    "slug": {
+      "_type": "slug",
+      "current": "fabric-hip-bands-set-of-3"
+    },
+    "starRating": 4,
+    "timeStamp": 1744670470389
+  },
+  {
+    "_id": "9ce0f907-979d-4b02-abec-874dfe114c7a",
+    "brand": "Khel Kraft",
+    "category": [
+      "sport",
+      "teamSports",
+      "football"
+    ],
+    "details": {
+      "material": "PU",
+      "size": "5"
+    },
+    "discount": 25,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "93bfa1232e79",
+        "_type": "image",
+        "url": "/images/products/match-football-size-5-1.jpg"
+      },
+      {
+        "_key": "106eaf630bb2",
+        "_type": "image",
+        "url": "/images/products/match-football-size-5-2.jpg"
+      }
+    ],
+    "name": "Match Football Size 5",
+    "price": 899,
+    "registerDate": "2026-12-14T15:43:41.131Z",
+    "slug": {
+      "_type": "slug",
+      "current": "match-football-size-5"
+    },
+    "starRating": 3,
+    "timeStamp": 1797263021131
+  },
+  {
+    "_id": "835c300d-497a-44a6-9365-ed23ff27ada8",
+    "brand": "Peakpulse",
+    "category": [
+      "sport",
+      "teamSports",
+      "football"
+    ],
+    "details": {
+      "material": "PVC",
+      "size": "4"
+    },
+    "discount": 10,
+    "image": [
+      {
+        "_key": "f7b526dcdc89",
+        "_type": "image",
+        "url": "/images/products/training-football-size-4-1.jpg"
+      }
+    ],
+    "name": "Training Football Size 4",
+    "price": 599,
+    "registerDate": "2026-12-11T10:11:44.107Z",
+    "slug": {
+      "_type": "slug",
+      "current": "training-football-size-4"
+    },
+    "starRating": 5,
+    "timeStamp": 1796983904107
+  },
+  {
+    "_id": "0da1fba2-6a5f-4187-99a2-879109304a00",
+    "brand": "Khel Kraft",
+    "category": [
+      "sport",
+      "teamSports",
+      "cricketBat"
+    ],
+    "details": {
+      "material": "English Willow",
+      "weight": "1.2 kg",
+      "size": "Full size"
+    },
+    "discount": 30,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "f4c848bddd24",
+        "_type": "image",
+        "url": "/images/products/english-willow-cricket-bat-1.jpg"
+      }
+    ],
+    "name": "English Willow Cricket Bat",
+    "price": 4999,
+    "registerDate": "2025-06-28T09:01:12.660Z",
+    "slug": {
+      "_type": "slug",
+      "current": "english-willow-cricket-bat"
+    },
+    "starRating": 3,
+    "timeStamp": 1751101272660
+  },
+  {
+    "_id": "1e805766-a9f7-44ab-8899-511edaf2a68d",
+    "brand": "Peakpulse",
+    "category": [
+      "sport",
+      "teamSports",
+      "cricketBat"
+    ],
+    "details": {
+      "material": "Kashmir Willow",
+      "size": "Size 6"
+    },
+    "image": [
+      {
+        "_key": "9700bbe0fcde",
+        "_type": "image",
+        "url": "/images/products/kashmir-willow-cricket-bat-1.jpg"
+      }
+    ],
+    "name": "Kashmir Willow Cricket Bat",
+    "price": 1799,
+    "registerDate": "2026-10-20T06:59:22.283Z",
+    "slug": {
+      "_type": "slug",
+      "current": "kashmir-willow-cricket-bat"
+    },
+    "starRating": 5,
+    "timeStamp": 1792479562283
+  },
+  {
+    "_id": "7d9a83f5-5080-4c27-b869-b84b0914214e",
+    "brand": "Khel Kraft",
+    "category": [
+      "sport",
+      "teamSports",
+      "badminton"
+    ],
+    "details": {
+      "material": "Aluminium",
+      "weight": "95 g each"
+    },
+    "image": [
+      {
+        "_key": "5838f913093f",
+        "_type": "image",
+        "url": "/images/products/badminton-racquet-pair-with-shuttles-1.jpg"
+      }
+    ],
+    "name": "Badminton Racquet Pair with Shuttles",
+    "price": 1299,
+    "registerDate": "2025-12-27T23:01:04.308Z",
+    "slug": {
+      "_type": "slug",
+      "current": "badminton-racquet-pair-with-shuttles"
+    },
+    "starRating": 4,
+    "timeStamp": 1766876464308
+  },
+  {
+    "_id": "2bfa0607-8984-44c7-97a9-2421df55222d",
+    "brand": "Peakpulse",
+    "category": [
+      "sport",
+      "teamSports",
+      "badminton"
+    ],
+    "details": {
+      "material": "Goose feather"
+    },
+    "image": [
+      {
+        "_key": "c2f37d404b4d",
+        "_type": "image",
+        "url": "/images/products/feather-shuttlecocks-pack-of-6-1.jpg"
+      }
+    ],
+    "name": "Feather Shuttlecocks (Pack of 6)",
+    "price": 499,
+    "registerDate": "2026-06-14T07:38:51.570Z",
+    "slug": {
+      "_type": "slug",
+      "current": "feather-shuttlecocks-pack-of-6"
+    },
+    "starRating": 4,
+    "timeStamp": 1781422731570
+  },
+  {
+    "_id": "72d70859-3aae-4560-a579-b24c29ad563c",
+    "brand": "Khel Kraft",
+    "category": [
+      "sport",
+      "outdoor",
+      "waterBottle"
+    ],
+    "details": {
+      "material": "Stainless Steel",
+      "capacity": "1 L"
+    },
+    "discount": 25,
+    "image": [
+      {
+        "_key": "5eee09874520",
+        "_type": "image",
+        "url": "/images/products/insulated-steel-water-bottle-1-l-1.jpg"
+      }
+    ],
+    "name": "Insulated Steel Water Bottle 1 L",
+    "price": 799,
+    "registerDate": "2025-08-19T00:41:54.519Z",
+    "slug": {
+      "_type": "slug",
+      "current": "insulated-steel-water-bottle-1-l"
+    },
+    "starRating": 5,
+    "timeStamp": 1755564114519
+  },
+  {
+    "_id": "69c481e4-0edb-4ac0-a473-d4f2d85e89c2",
+    "brand": "Peakpulse",
+    "category": [
+      "sport",
+      "outdoor",
+      "waterBottle"
+    ],
+    "details": {
+      "material": "BPA-free plastic",
+      "capacity": "750 ml"
+    },
+    "image": [
+      {
+        "_key": "0ddbca997c32",
+        "_type": "image",
+        "url": "/images/products/sports-sipper-bottle-750-ml-1.jpg"
+      }
+    ],
+    "name": "Sports Sipper Bottle 750 ml",
+    "price": 349,
+    "registerDate": "2025-03-11T07:25:45.354Z",
+    "slug": {
+      "_type": "slug",
+      "current": "sports-sipper-bottle-750-ml"
+    },
+    "starRating": 3,
+    "timeStamp": 1741677945354
+  },
+  {
+    "_id": "db5642e4-02b0-480f-8a8c-093463c621cd",
+    "brand": "Khel Kraft",
+    "category": [
+      "sport",
+      "outdoor",
+      "backpack"
+    ],
+    "details": {
+      "material": "Nylon",
+      "capacity": "40 L",
+      "warranty": "1 year"
+    },
+    "image": [
+      {
+        "_key": "a2eb7e6e2afc",
+        "_type": "image",
+        "url": "/images/products/trekking-backpack-40-l-1.jpg"
+      },
+      {
+        "_key": "7f7701cb08c7",
+        "_type": "image",
+        "url": "/images/products/trekking-backpack-40-l-2.jpg"
+      }
+    ],
+    "name": "Trekking Backpack 40 L",
+    "price": 2499,
+    "registerDate": "2025-09-24T14:17:22.688Z",
+    "slug": {
+      "_type": "slug",
+      "current": "trekking-backpack-40-l"
+    },
+    "starRating": 3,
+    "timeStamp": 1758723442688
+  },
+  {
+    "_id": "ad42c5db-e58d-43f0-999d-063aeba8b3da",
+    "brand": "Peakpulse",
+    "category": [
+      "sport",
+      "outdoor",
+      "backpack"
+    ],
+    "details": {
+      "material": "Polyester",
+      "capacity": "20 L"
+    },
+    "discount": 5,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "75589611ef83",
+        "_type": "image",
+        "url": "/images/products/everyday-daypack-20-l-1.jpg"
+      }
+    ],
+    "name": "Everyday Daypack 20 L",
+    "price": 1299,
+    "registerDate": "2025-07-23T12:59:15.374Z",
+    "slug": {
+      "_type": "slug",
+      "current": "everyday-daypack-20-l"
+    },
+    "starRating": 4,
+    "timeStamp": 1753275555374
+  },
+  {
+    "_id": "a308f1d2-2f24-475e-b493-f5bdc74f2ea2",
+    "brand": "Khel Kraft",
+    "category": [
+      "sport",
+      "outdoor",
+      "cycling"
+    ],
+    "details": {
+      "material": "EPS, Polycarbonate",
+      "size": [
+        "M",
+        "L"
+      ]
+    },
+    "discount": 15,
+    "image": [
+      {
+        "_key": "99266fe00925",
+        "_type": "image",
+        "url": "/images/products/cycling-helmet-with-vents-1.jpg"
+      }
+    ],
+    "name": "Cycling Helmet with Vents",
+    "price": 1499,
+    "registerDate": "2025-08-20T21:49:54.587Z",
+    "slug": {
+      "_type": "slug",
+      "current": "cycling-helmet-with-vents"
+    },
+    "starRating": 5,
+    "timeStamp": 1755726594587
+  },
+  {
+    "_id": "9389ecd7-f113-4030-a86b-7b0b44d1f881",
+    "brand": "Peakpulse",
+    "category": [
+      "sport",
+      "outdoor",
+      "cycling"
+    ],
+    "details": {
+      "material": "Lycra, Gel padding",
+      "size": [
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    "discount": 20,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "f4f54c647caf",
+        "_type": "image",
+        "url": "/images/products/padded-cycling-gloves-1.jpg"
+      }
+    ],
+    "name": "Padded Cycling Gloves",
+    "price": 499,
+    "registerDate": "2025-06-29T09:02:55.953Z",
+    "slug": {
+      "_type": "slug",
+      "current": "padded-cycling-gloves"
+    },
+    "starRating": 5,
+    "timeStamp": 1751187775953
+  },
+  {
+    "_id": "2d81620e-4c1d-4ba4-8648-d5b689644539",
+    "brand": "Paperleaf",
+    "category": [
+      "stationery",
+      "writing",
+      "pen"
+    ],
+    "details": {
+      "material": "Brass",
+      "color": "Black"
+    },
+    "discount": 30,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "add5c9ed615b",
+        "_type": "image",
+        "url": "/images/products/fountain-pen-with-converter-1.jpg"
+      },
+      {
+        "_key": "636eb2cdddb4",
+        "_type": "image",
+        "url": "/images/products/fountain-pen-with-converter-2.jpg"
+      }
+    ],
+    "name": "Fountain Pen with Converter",
+    "price": 899,
+    "registerDate": "2025-12-03T10:29:13.428Z",
+    "slug": {
+      "_type": "slug",
+      "current": "fountain-pen-with-converter"
+    },
+    "starRating": 5,
+    "timeStamp": 1764757753428
+  },
+  {
+    "_id": "ea66e168-00d2-4396-ba54-fb607505f60e",
+    "brand": "Likhit",
+    "category": [
+      "stationery",
+      "writing",
+      "pen"
+    ],
+    "details": {
+      "color": "Assorted"
+    },
+    "image": [
+      {
+        "_key": "3f39c4d240b2",
+        "_type": "image",
+        "url": "/images/products/gel-pens-pack-of-10-1.jpg"
+      }
+    ],
+    "name": "Gel Pens (Pack of 10)",
+    "price": 199,
+    "registerDate": "2025-11-28T09:43:20.581Z",
+    "slug": {
+      "_type": "slug",
+      "current": "gel-pens-pack-of-10"
+    },
+    "starRating": 4,
+    "timeStamp": 1764323000581
+  },
+  {
+    "_id": "6b603e5a-6557-40ca-8cf3-b579173769dc",
+    "brand": "Paperleaf",
+    "category": [
+      "stationery",
+      "writing",
+      "pencil"
+    ],
+    "details": {
+      "material": "Wood, Graphite"
+    },
+    "discount": 25,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "738f68f6614d",
+        "_type": "image",
+        "url": "/images/products/hb-graphite-pencils-pack-of-12-1.jpg"
+      }
+    ],
+    "name": "HB Graphite Pencils (Pack of 12)",
+    "price": 120,
+    "registerDate": "2025-08-22T07:46:39.680Z",
+    "slug": {
+      "_type": "slug",
+      "current": "hb-graphite-pencils-pack-of-12"
+    },
+    "starRating": 3,
+    "timeStamp": 1755848799680
+  },
+  {
+    "_id": "cd58b4ca-85a6-4a46-b90a-838e200e3cfb",
+    "brand": "Likhit",
+    "category": [
+      "stationery",
+      "writing",
+      "pencil"
+    ],
+    "details": {
+      "material": "Metal"
+    },
+    "discount": 30,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "e8b53aba93ba",
+        "_type": "image",
+        "url": "/images/products/mechanical-pencil-0-5-mm-1.jpg"
+      }
+    ],
+    "name": "Mechanical Pencil 0.5 mm",
+    "price": 249,
+    "registerDate": "2025-07-13T17:35:08.630Z",
+    "slug": {
+      "_type": "slug",
+      "current": "mechanical-pencil-0-5-mm"
+    },
+    "starRating": 3,
+    "timeStamp": 1752428108630
+  },
+  {
+    "_id": "cfe54021-09eb-4bcb-becf-bfd47bfed640",
+    "brand": "Paperleaf",
+    "category": [
+      "stationery",
+      "paper",
+      "notebook"
+    ],
+    "details": {
+      "pages": "192",
+      "dimensions": "A5"
+    },
+    "discount": 15,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "179da31f15ba",
+        "_type": "image",
+        "url": "/images/products/a5-dotted-hardcover-notebook-1.jpg"
+      },
+      {
+        "_key": "86e07cc0f28e",
+        "_type": "image",
+        "url": "/images/products/a5-dotted-hardcover-notebook-2.jpg"
+      }
+    ],
+    "name": "A5 Dotted Hardcover Notebook",
+    "price": 349,
+    "registerDate": "2025-04-25T09:15:03.134Z",
+    "slug": {
+      "_type": "slug",
+      "current": "a5-dotted-hardcover-notebook"
+    },
+    "starRating": 5,
+    "timeStamp": 1745572503134
+  },
+  {
+    "_id": "447aaf58-641f-4194-8e44-f4f32184ca3f",
+    "brand": "Likhit",
+    "category": [
+      "stationery",
+      "paper",
+      "notebook"
+    ],
+    "details": {
+      "pages": "160 each",
+      "dimensions": "A4"
+    },
+    "image": [
+      {
+        "_key": "c3f8ca6ece65",
+        "_type": "image",
+        "url": "/images/products/spiral-notebooks-pack-of-3-1.jpg"
+      }
+    ],
+    "name": "Spiral Notebooks (Pack of 3)",
+    "price": 299,
+    "registerDate": "2026-08-03T23:27:54.416Z",
+    "slug": {
+      "_type": "slug",
+      "current": "spiral-notebooks-pack-of-3"
+    },
+    "starRating": 3,
+    "timeStamp": 1785799674416
+  },
+  {
+    "_id": "2da86699-9dc7-483d-8ab2-7eeeea105872",
+    "brand": "Paperleaf",
+    "category": [
+      "stationery",
+      "paper",
+      "diary"
+    ],
+    "details": {
+      "material": "PU Leather",
+      "pages": "368"
+    },
+    "image": [
+      {
+        "_key": "748426b797c1",
+        "_type": "image",
+        "url": "/images/products/2027-leather-bound-planner-diary-1.jpg"
+      }
+    ],
+    "name": "2027 Leather-Bound Planner Diary",
+    "price": 599,
+    "registerDate": "2026-08-02T17:48:34.057Z",
+    "slug": {
+      "_type": "slug",
+      "current": "2027-leather-bound-planner-diary"
+    },
+    "starRating": 5,
+    "timeStamp": 1785692914057
+  },
+  {
+    "_id": "ead10315-b115-4b16-8739-8953f81edbe8",
+    "brand": "Likhit",
+    "category": [
+      "stationery",
+      "paper",
+      "diary"
+    ],
+    "details": {
+      "material": "Kraft paper",
+      "pages": "200"
+    },
+    "image": [
+      {
+        "_key": "d9abbf037b9e",
+        "_type": "image",
+        "url": "/images/products/kraft-paper-travel-journal-1.jpg"
+      }
+    ],
+    "name": "Kraft Paper Travel Journal",
+    "price": 449,
+    "registerDate": "2025-05-01T04:21:37.739Z",
+    "slug": {
+      "_type": "slug",
+      "current": "kraft-paper-travel-journal"
+    },
+    "starRating": 4,
+    "timeStamp": 1746073297739
+  },
+  {
+    "_id": "e926850c-772d-4139-9ee0-fa9a593e40e7",
+    "brand": "Paperleaf",
+    "category": [
+      "stationery",
+      "art",
+      "colourPencils"
+    ],
+    "details": {
+      "ageGroup": "5+ years"
+    },
+    "discount": 15,
+    "image": [
+      {
+        "_key": "4c47dcc73beb",
+        "_type": "image",
+        "url": "/images/products/colour-pencils-set-of-48-1.jpg"
+      }
+    ],
+    "name": "Colour Pencils (Set of 48)",
+    "price": 499,
+    "registerDate": "2026-09-23T07:21:08.236Z",
+    "slug": {
+      "_type": "slug",
+      "current": "colour-pencils-set-of-48"
+    },
+    "starRating": 4,
+    "timeStamp": 1790148068236
+  },
+  {
+    "_id": "95cb1fef-7873-4ade-8bd3-4d72ef4a32c0",
+    "brand": "Likhit",
+    "category": [
+      "stationery",
+      "art",
+      "colourPencils"
+    ],
+    "details": {
+      "ageGroup": "8+ years"
+    },
+    "discount": 10,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "0ccfeaae22e3",
+        "_type": "image",
+        "url": "/images/products/watercolour-pencils-set-of-24-1.jpg"
+      }
+    ],
+    "name": "Watercolour Pencils (Set of 24)",
+    "price": 699,
+    "registerDate": "2025-06-14T13:10:58.953Z",
+    "slug": {
+      "_type": "slug",
+      "current": "watercolour-pencils-set-of-24"
+    },
+    "starRating": 4,
+    "timeStamp": 1749906658953
+  },
+  {
+    "_id": "1ec951fd-1d2b-4fd2-90d5-bda72d602028",
+    "brand": "Paperleaf",
+    "category": [
+      "stationery",
+      "art",
+      "paints"
+    ],
+    "details": {
+      "volume": "12 ml each"
+    },
+    "discount": 40,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "2b50812184a1",
+        "_type": "image",
+        "url": "/images/products/acrylic-paint-set-24-colours-1.jpg"
+      },
+      {
+        "_key": "a851a4035fdd",
+        "_type": "image",
+        "url": "/images/products/acrylic-paint-set-24-colours-2.jpg"
+      }
+    ],
+    "name": "Acrylic Paint Set (24 Colours)",
+    "price": 799,
+    "registerDate": "2026-06-27T18:22:06.129Z",
+    "slug": {
+      "_type": "slug",
+      "current": "acrylic-paint-set-24-colours"
+    },
+    "starRating": 4,
+    "timeStamp": 1782584526129
+  },
+  {
+    "_id": "d9fe7a41-6ddf-469f-93e7-f4e979e26075",
+    "brand": "Likhit",
+    "category": [
+      "stationery",
+      "art",
+      "paints"
+    ],
+    "details": {
+      "ageGroup": "8+ years"
+    },
+    "discount": 15,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "24f7c2aad80b",
+        "_type": "image",
+        "url": "/images/products/watercolour-paint-palette-36-colours-1.jpg"
+      }
+    ],
+    "name": "Watercolour Paint Palette (36 Colours)",
+    "price": 649,
+    "registerDate": "2026-04-18T04:16:53.036Z",
+    "slug": {
+      "_type": "slug",
+      "current": "watercolour-paint-palette-36-colours"
+    },
+    "starRating": 3,
+    "timeStamp": 1776485813036
+  },
+  {
+    "_id": "7b5b34cc-4ff8-4e1f-8a12-1aee4cc9daa2",
+    "brand": "Paperleaf",
+    "category": [
+      "stationery",
+      "office",
+      "deskOrganizer"
+    ],
+    "details": {
+      "material": "Bamboo",
+      "dimensions": "30 × 15 × 12 cm"
+    },
+    "image": [
+      {
+        "_key": "bfc53810a9e9",
+        "_type": "image",
+        "url": "/images/products/bamboo-desk-organiser-1.jpg"
+      }
+    ],
+    "name": "Bamboo Desk Organiser",
+    "price": 899,
+    "registerDate": "2025-05-17T07:38:13.564Z",
+    "slug": {
+      "_type": "slug",
+      "current": "bamboo-desk-organiser"
+    },
+    "starRating": 3,
+    "timeStamp": 1747467493564
+  },
+  {
+    "_id": "cb31603d-aadc-4d77-8a3b-3c7526df21e7",
+    "brand": "Likhit",
+    "category": [
+      "stationery",
+      "office",
+      "deskOrganizer"
+    ],
+    "details": {
+      "material": "Metal mesh",
+      "color": "Black"
+    },
+    "discount": 5,
+    "isOffer": true,
+    "image": [
+      {
+        "_key": "3ee484eafafb",
+        "_type": "image",
+        "url": "/images/products/metal-mesh-pen-stand-1.jpg"
+      }
+    ],
+    "name": "Metal Mesh Pen Stand",
+    "price": 299,
+    "registerDate": "2025-12-13T18:52:28.792Z",
+    "slug": {
+      "_type": "slug",
+      "current": "metal-mesh-pen-stand"
+    },
+    "starRating": 5,
+    "timeStamp": 1765651948792
+  },
+  {
+    "_id": "aa02450d-2b01-4e97-95da-5af1e136886c",
+    "brand": "Paperleaf",
+    "category": [
+      "stationery",
+      "office",
+      "calculator"
+    ],
+    "details": {
+      "warranty": "1 year"
+    },
+    "discount": 5,
+    "image": [
+      {
+        "_key": "b7de07564576",
+        "_type": "image",
+        "url": "/images/products/scientific-calculator-240-functions-1.jpg"
+      }
+    ],
+    "name": "Scientific Calculator 240 Functions",
+    "price": 899,
+    "registerDate": "2026-10-31T23:30:36.152Z",
+    "slug": {
+      "_type": "slug",
+      "current": "scientific-calculator-240-functions"
+    },
+    "starRating": 4,
+    "timeStamp": 1793489436152
+  },
+  {
+    "_id": "6deb96ff-aeff-4eaf-91f6-e571da8cdb27",
+    "brand": "Likhit",
+    "category": [
+      "stationery",
+      "office",
+      "calculator"
+    ],
+    "details": {
+      "warranty": "1 year"
+    },
+    "image": [
+      {
+        "_key": "780caa08f009",
+        "_type": "image",
+        "url": "/images/products/12-digit-desktop-calculator-1.jpg"
+      }
+    ],
+    "name": "12-Digit Desktop Calculator",
+    "price": 449,
+    "registerDate": "2026-09-23T01:47:50.408Z",
+    "slug": {
+      "_type": "slug",
+      "current": "12-digit-desktop-calculator"
+    },
+    "starRating": 4,
+    "timeStamp": 1790128070408
   }
 ]

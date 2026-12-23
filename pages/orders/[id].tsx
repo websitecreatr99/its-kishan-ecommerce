@@ -6,6 +6,9 @@ import { useSelector } from "react-redux";
 import QRCode from "qrcode";
 import Breadcrumb from "../../components/UI/Breadcrumb";
 import OrderStatusBadge from "../../components/orders/OrderStatusBadge";
+import PaymentMethodPicker from "../../components/payments/PaymentMethodPicker";
+import RazorpayPay from "../../components/payments/RazorpayPay";
+import PaypalPay from "../../components/payments/PaypalPay";
 import { useLanguage } from "../../hooks/useLanguage";
 import { IUserInfoRootState } from "../../lib/types/user";
 import type {
@@ -20,6 +23,12 @@ import {
   normalizeReference,
   PaymentMethod,
 } from "../../utilities/paymentLimits";
+
+interface PaypalInfo {
+  clientId: string;
+  currency: string;
+  estimate: string | null;
+}
 import {
   CURRENCY_SYMBOL,
   inrCurrencyFormat,
@@ -39,6 +48,11 @@ const OrderPage: NextPage = () => {
   const [utrError, setUtrError] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [copied, setCopied] = useState("");
+  const [methods, setMethods] = useState<PaymentMethod[]>([]);
+  const [paypal, setPaypal] = useState<PaypalInfo | null>(null);
+  const [switching, setSwitching] = useState<PaymentMethod | null>(null);
+  const [showMethods, setShowMethods] = useState(false);
+  const [methodError, setMethodError] = useState("");
 
   const userInfo = useSelector(
     (state: IUserInfoRootState) => state.userInfo.userInformation
@@ -61,13 +75,15 @@ const OrderPage: NextPage = () => {
       setOrder(data.order);
       setUpi(data.upi);
       setBank(data.bank);
+      setMethods(data.methods || []);
+      setPaypal(data.paypal);
       setLoadError("");
     } catch (err: any) {
       setLoadError(
-        err?.response?.status === 404 ? t.orderNotFound : getError(err)
+        err?.response?.status === 404 ? t.orderNotFound : getError(err, t)
       );
     }
-  }, [userInfo?.token, orderId, t.orderNotFound]);
+  }, [userInfo?.token, orderId, t]);
 
   useEffect(() => {
     loadOrder();
@@ -84,7 +100,32 @@ const OrderPage: NextPage = () => {
   }, [upi?.link]);
 
   const isBank = order?.paymentMethod === "bank_transfer"; // old orders: UPI
-  const method: PaymentMethod = isBank ? "bank_transfer" : "upi";
+  const method = isBank ? "bank_transfer" : "upi";
+
+  const onPaid = useCallback(() => {
+    loadOrder();
+  }, [loadOrder]);
+
+  async function switchMethod(m: PaymentMethod) {
+    if (!userInfo?.token || !order || m === order.paymentMethod) return;
+    setSwitching(m); // select the new option right away
+    setMethodError("");
+    try {
+      await authedApi(userInfo.token).post(`/api/orders/${order._id}/method`, { method: m });
+      await loadOrder();
+      setShowMethods(false);
+    } catch (err) {
+      setMethodError(getError(err, t));
+    }
+    setSwitching(null);
+  }
+
+  const methodName: Record<PaymentMethod, string> = {
+    razorpay: t.methodRazorpay,
+    paypal: t.methodPaypal,
+    upi: t.methodUpi,
+    bank_transfer: t.methodBank,
+  };
 
   async function submitUtrHandler(e: React.FormEvent) {
     e.preventDefault();
@@ -102,7 +143,7 @@ const OrderPage: NextPage = () => {
       });
       await loadOrder();
     } catch (err: any) {
-      setUtrError(getError(err));
+      setUtrError(getError(err, t));
     }
     setIsSubmitting(false);
   }
@@ -196,6 +237,40 @@ const OrderPage: NextPage = () => {
               </p>
             ) : null}
 
+            {/* ---- payment: Razorpay (India: UPI, cards, netbanking, wallets) ---- */}
+            {order.status === "awaiting_payment" && order.paymentMethod === "razorpay" ? (
+              <section className="bg-palette-card rounded-lg shadow-lg p-4 md:p-6 mb-6">
+                <h3 className="text-md md:text-xl mb-2">{t.methodRazorpay}</h3>
+                <p className="text-sm text-palette-mute mb-4">{t.methodRazorpayHint}</p>
+                <RazorpayPay
+                  key={order.gatewayOrderId || "new"}
+                  orderId={order._id}
+                  token={userInfo.token!}
+                  amountLabel={money(order.amountTotal)}
+                  autoOpen={!!router.query.placed}
+                  onPaid={onPaid}
+                />
+              </section>
+            ) : null}
+
+            {/* ---- payment: PayPal (international) ---- */}
+            {order.status === "awaiting_payment" && order.paymentMethod === "paypal" && paypal ? (
+              <section className="bg-palette-card rounded-lg shadow-lg p-4 md:p-6 mb-6">
+                <h3 className="text-md md:text-xl mb-2">{t.methodPaypal}</h3>
+                <p className="text-sm text-palette-mute mb-4">
+                  {t.paypalChargeNote} <span className="font-bold">{paypal.currency} {paypal.estimate}</span>{" "}
+                  ({money(order.amountTotal)})
+                </p>
+                <PaypalPay
+                  orderId={order._id}
+                  token={userInfo.token!}
+                  clientId={paypal.clientId}
+                  currency={paypal.currency}
+                  onPaid={onPaid}
+                />
+              </section>
+            ) : null}
+
             {/* ---- payment: UPI (up to ₹1 lakh) ---- */}
             {order.status === "awaiting_payment" && upi ? (
               <section className="bg-palette-card rounded-lg shadow-lg p-4 md:p-6 mb-6">
@@ -262,6 +337,32 @@ const OrderPage: NextPage = () => {
               </section>
             ) : null}
 
+            {order.status === "awaiting_payment" && methods.length > 1 ? (
+              <section className="mb-6">
+                {showMethods ? (
+                  <div className="bg-palette-card rounded-lg shadow-lg p-4 md:p-6">
+                    <h3 className="text-md md:text-lg mb-3">{t.payAnotherWay}</h3>
+                    <PaymentMethodPicker
+                      methods={methods}
+                      value={switching ?? order.paymentMethod}
+                      onChange={switchMethod}
+                      paypalEstimate={paypal?.estimate ? `${paypal.currency} ${paypal.estimate}` : null}
+                      disabled={!!switching}
+                    />
+                    {methodError ? <p className="text-rose-600 text-sm mt-2">{methodError}</p> : null}
+                  </div>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={() => setShowMethods(true)}
+                    className="text-sm underline text-palette-mute"
+                  >
+                    {t.payAnotherWay}
+                  </button>
+                )}
+              </section>
+            ) : null}
+
             {order.status === "payment_submitted" ? (
               <section className="p-4 rounded-lg bg-sky-100 text-sky-900 dark:bg-sky-900/40 dark:text-sky-100 mb-6 flex flex-wrap items-center justify-between gap-2">
                 <div>
@@ -281,9 +382,15 @@ const OrderPage: NextPage = () => {
             ) : null}
 
             {order.status === "paid" ? (
-              <p className="p-4 rounded-lg bg-green-100 text-green-900 dark:bg-green-900/40 dark:text-green-100 mb-6">
-                ✓ {t.paidMsg}
-              </p>
+              <div className="p-4 rounded-lg bg-green-100 text-green-900 dark:bg-green-900/40 dark:text-green-100 mb-6">
+                <p>✓ {t.paidMsg}</p>
+                {order.gatewayPaymentId ? (
+                  <p className="text-sm mt-1">
+                    {t.paymentId}: <span className="font-mono">{order.gatewayPaymentId}</span>
+                    {order.chargedAmount ? ` · ${order.chargedAmount.currency} ${order.chargedAmount.value}` : ""}
+                  </p>
+                ) : null}
+              </div>
             ) : null}
 
             {order.status === "cancelled" ? (
@@ -320,10 +427,10 @@ const OrderPage: NextPage = () => {
                 </p>
                 <p className="mt-2">
                   {t.paymentMethod}:{" "}
-                  {order.paymentMethod === "bank_transfer" ? t.methodBank : t.methodUpi}
+                  {methodName[order.paymentMethod] || t.methodUpi}
                 </p>
                 <p>
-                  {t.placedOn}: {new Date(order.createdAt).toLocaleString(locale === "fa" ? "fa-IR" : "en-IN")}
+                  {t.placedOn}: {new Date(order.createdAt).toLocaleString(locale === "hi" ? "hi-IN" : "en-IN")}
                 </p>
               </div>
             </section>

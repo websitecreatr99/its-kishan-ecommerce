@@ -7,8 +7,8 @@ import { RiDoubleQuotesL, RiDoubleQuotesR } from "react-icons/ri";
 
 const Footer = () => {
   const { t, locale } = useLanguage();
-  const StartQuot = locale === "en" ? RiDoubleQuotesL : RiDoubleQuotesR;
-  const EndQuot = locale === "en" ? RiDoubleQuotesR : RiDoubleQuotesL;
+  const StartQuot = RiDoubleQuotesL;
+  const EndQuot = RiDoubleQuotesR;
   return (
     <footer className="mt-12">
       <div className="border-t-[1px] border-slate-500/30">
@@ -28,7 +28,7 @@ const Footer = () => {
               display: "inline",
             }}
           />
-          {locale === "en" ? "by Zahra Mirzaei" : "توسط زهرا میرزایی"}
+          {t.byAuthor}
         </div>
         <div className="py-1">
           <StartQuot

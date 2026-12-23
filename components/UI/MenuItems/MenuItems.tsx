@@ -28,7 +28,7 @@ const MenuItems: React.FC<Props> = (props) => {
   const route = useRouter();
   const dispatch = useDispatch();
   const { width } = useWindowDimensions();
-  const ArrowDirection = locale === "en" ? HiChevronRight : HiChevronLeft;
+  const ArrowDirection = HiChevronRight;
 
   function onMenuItemClickHandler(
     productsGroup: IDropDown[] | undefined,
