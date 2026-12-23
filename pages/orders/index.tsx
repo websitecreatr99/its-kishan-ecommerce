@@ -50,18 +50,18 @@ const MyOrders: NextPage = () => {
         {orders && orders.length === 0 ? (
           <div className="text-center mt-12">
             <p className="text-palette-mute text-lg">{t.noOrders}</p>
-            <Link href="/">
-              <a className="inline-block mt-6 py-2 px-6 bg-palette-primary text-palette-side rounded-lg">
+            <Link href="/" className="inline-block mt-6 py-2 px-6 bg-palette-primary text-palette-side rounded-lg">
                 {t.continueShopping}
-              </a>
-            </Link>
+              </Link>
           </div>
         ) : null}
         <ul className="flex flex-col gap-3">
           {orders?.map((order) => (
             <li key={order._id}>
-              <Link href={`/orders/${order._id}`}>
-                <a className="flex flex-wrap items-center justify-between gap-3 bg-palette-card rounded-lg shadow-lg p-4 hover:shadow-xl">
+              <Link
+                href={`/orders/${order._id}`}
+                className="flex flex-wrap items-center justify-between gap-3 bg-palette-card rounded-lg shadow-lg p-4 hover:shadow-xl"
+              >
                   <div>
                     <p className="font-mono font-bold">{order.ref}</p>
                     <p className="text-xs text-palette-mute mt-1">
@@ -75,7 +75,6 @@ const MyOrders: NextPage = () => {
                     {CURRENCY_SYMBOL} {inrCurrencyFormat(order.amountTotal, locale)}
                   </p>
                   <OrderStatusBadge status={order.status} />
-                </a>
               </Link>
             </li>
           ))}

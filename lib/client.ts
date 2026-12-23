@@ -1,23 +1,9 @@
-import imageUrlBuilder from "@sanity/image-url";
-import config from "./config";
+// Server-only data access (getStaticProps / API routes). GROQ queries are
+// evaluated against the bundled product catalog in lib/catalog.ts.
+// For product image URLs in components, use lib/imageUrl.ts.
+import { query } from "./catalog";
 
-// Data access: GROQ queries are evaluated against the local JSON data in
-// lib/catalog.ts. The dynamic import keeps fs/groq-js out of browser bundles
-// (client.fetch is only ever called from getStaticProps / API routes).
 export const client = {
-  fetch: async <T = any>(
-    query: string,
-    params?: Record<string, unknown>
-  ): Promise<T> => {
-    const db = await import("./catalog");
-    return db.query<T>(query, params);
-  },
+  fetch: <T = any>(groq: string, params?: Record<string, unknown>): Promise<T> =>
+    query<T>(groq, params),
 };
-
-// Product images are served from Sanity's public image CDN.
-const builder = imageUrlBuilder({
-  projectId: config.projectId,
-  dataset: config.dataset,
-});
-
-export const urlFor = (source: any) => builder.image(source);

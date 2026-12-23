@@ -143,8 +143,11 @@ const AdminOrders: NextPage = () => {
               {visible.map((order) => (
                 <tr key={order._id} className="align-top">
                   <td className="p-3">
-                    <Link href={`/orders/${order._id}`}>
-                      <a className="font-mono font-bold underline">{order.ref}</a>
+                    <Link
+                      href={`/orders/${order._id}`}
+                      className="font-mono font-bold underline"
+                    >
+                      {order.ref}
                     </Link>
                     <p className="text-xs text-palette-mute mt-1">
                       {new Date(order.createdAt).toLocaleString("en-IN")}

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import React, { useState } from "react";
-import { urlFor } from "../../lib/client";
+import { urlFor } from "../../lib/imageUrl";
 import { IProduct, TImage } from "../../lib/types/products";
 import ProductPageActions from "./ProductPageActions";
 

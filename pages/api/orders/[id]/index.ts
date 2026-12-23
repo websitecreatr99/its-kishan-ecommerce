@@ -9,7 +9,7 @@ const handler = apiHandler();
 // GET /api/orders/:id – order details (+ UPI or bank details while unpaid).
 // Visible to the customer who placed it and to admins.
 handler.get(async (req, res) => {
-  const user = requireUser(req, res);
+  const user = await requireUser(req, res);
   if (!user) return;
   const order = await (await getStore()).getOrder(String(req.query.id));
   if (!order || (order.userId !== user._id && !user.isAdmin)) {

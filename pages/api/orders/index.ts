@@ -37,7 +37,7 @@ const handler = apiHandler();
 
 // GET /api/orders – the logged-in user's orders (admins: ?all=1 for every order)
 handler.get(async (req, res) => {
-  const user = requireUser(req, res);
+  const user = await requireUser(req, res);
   if (!user) return;
   const all = req.query.all === "1" && user.isAdmin;
   const store = await getStore();
@@ -48,7 +48,7 @@ handler.get(async (req, res) => {
 // Creates an order awaiting payment (UPI, or bank transfer above ₹1 lakh). Prices come from the catalog on the
 // server; the browser only sends slugs and quantities.
 handler.post(async (req, res) => {
-  const user = requireUser(req, res);
+  const user = await requireUser(req, res);
   if (!user) return;
 
   const rawItems: any[] = Array.isArray(req.body?.items) ? req.body.items : [];

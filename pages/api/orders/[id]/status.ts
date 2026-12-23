@@ -39,7 +39,7 @@ const actions: Record<
 
 // POST /api/orders/:id/status  { action, note? }   (admins only)
 handler.post(async (req, res) => {
-  const admin = requireAdmin(req, res);
+  const admin = await requireAdmin(req, res);
   if (!admin) return;
   const action = actions[req.body?.action];
   if (!action) return res.status(400).send({ message: "Unknown_action" });
