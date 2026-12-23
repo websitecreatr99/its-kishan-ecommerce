@@ -111,7 +111,7 @@ Vercel can't keep files between requests, so production needs the database:
 2. In **Project Settings → Environment Variables** add `MONGODB_URI`, `JWT_SECRET`, `UPI_ID`, `UPI_PAYEE_NAME`, the `BANK_*` values and `ADMIN_EMAILS` (see `.env.example`).
 3. Redeploy. Collections and indexes are created automatically on first use.
 
-Without `MONGODB_URI` the deployed site still shows products, but sign-up, login and orders answer with a "Database is not configured" error. `package.json` pins Node.js 22 (`engines`).
+Without `MONGODB_URI` the deployed site still shows products, but sign-up, login and orders answer with a "Database is not configured" error. `package.json` pins Node.js 26 (`engines`, also in `.nvmrc`). Set `SITE_URL` (e.g. `https://yourshop.com`) for the generated sitemap; on Vercel it falls back to the production domain.
 
 ## 🤝Contributing
 

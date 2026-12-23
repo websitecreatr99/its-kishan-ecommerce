@@ -122,13 +122,13 @@ const EnteringBox: React.FC<Props> = ({
               ? `/${linkHref}?redirect=${encodeURIComponent(redirect)}`
               : `/${linkHref}`
           }
-        >
-          <a className="block my-4">
-            <span className="text-sm text-palette-mute">
-              {title === "login" ? t.doHaveAnAccount : t.alreadyHaveAnAccount}
-            </span>
-            <span className="text-cyan-500">{t[`${linkHref}`]}</span>
-          </a>
+          className="block my-4">
+
+          <span className="text-sm text-palette-mute">
+            {title === "login" ? t.doHaveAnAccount : t.alreadyHaveAnAccount}
+          </span>
+          <span className="text-cyan-500">{t[`${linkHref}`]}</span>
+
         </Link>
       </div>
     </div>

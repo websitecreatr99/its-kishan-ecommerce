@@ -28,7 +28,7 @@ handler.post(async (req, res) => {
       email,
       isAdmin: isAdminEmail(email),
     };
-    res.send({ ...user, token: signToken(user) });
+    res.send({ ...user, token: await signToken(user) });
   } catch (err) {
     if (err instanceof DuplicateError) {
       return res.status(401).send({ message: "Email_already_exists" });

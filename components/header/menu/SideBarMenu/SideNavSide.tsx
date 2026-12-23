@@ -80,20 +80,22 @@ const SideNavSide = () => {
                 <hr className="mb-6" />
 
                 <div className=" ltr:pr-6 rtl:pl-6 pb-6 mb-3 border-b-2 border-slate-400-600">
-                  <Link href={`/${activeMenuItemText}`}>
-                    <a className="flex items-center justify-between">
-                      <div
-                        className="font-bold ltr:ml-6 rtl:mr-6"
-                        onClick={closeNavbar}
-                      >
-                        {t.seeAllProduct}
-                      </div>
-                      {locale === "en" ? (
-                        <HiChevronRight style={{ fontSize: "1.5rem" }} />
-                      ) : (
-                        <HiChevronLeft style={{ fontSize: "1.5rem" }} />
-                      )}
-                    </a>
+                  <Link
+                    href={`/${activeMenuItemText}`}
+                    className="flex items-center justify-between">
+
+                    <div
+                      className="font-bold ltr:ml-6 rtl:mr-6"
+                      onClick={closeNavbar}
+                    >
+                      {t.seeAllProduct}
+                    </div>
+                    {locale === "en" ? (
+                      <HiChevronRight style={{ fontSize: "1.5rem" }} />
+                    ) : (
+                      <HiChevronLeft style={{ fontSize: "1.5rem" }} />
+                    )}
+
                   </Link>
                 </div>
                 {dropDownList.map((item) => {

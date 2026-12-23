@@ -7,7 +7,7 @@ import { useDispatch, useSelector } from "react-redux";
 import Breadcrumb from "../../components/UI/Breadcrumb";
 import ProductPrice from "../../components/UI/ProductPrice";
 import { useLanguage } from "../../hooks/useLanguage";
-import { urlFor } from "../../lib/client";
+import { urlFor } from "../../lib/imageUrl";
 import { ICartRootState } from "../../lib/types/cart";
 import { IUserInfoRootState } from "../../lib/types/user";
 import type { ShippingAddress } from "../../lib/types/order";
@@ -134,11 +134,9 @@ const Checkout: NextPage = () => {
         {cart.items.length === 0 ? (
           <div className="text-center mt-12">
             <p className="text-palette-mute text-lg">{t.cartIsEmpty}</p>
-            <Link href="/">
-              <a className="inline-block mt-6 py-2 px-6 bg-palette-primary text-palette-side rounded-lg">
+            <Link href="/" className="inline-block mt-6 py-2 px-6 bg-palette-primary text-palette-side rounded-lg">
                 {t.continueShopping}
-              </a>
-            </Link>
+              </Link>
           </div>
         ) : (
           <form
@@ -240,11 +238,9 @@ const Checkout: NextPage = () => {
               <p className="text-xs text-palette-mute mt-3">
                 {isBankTransfer ? t.bankCheckoutNote : t.upiCheckoutNote}
               </p>
-              <Link href="/cart">
-                <a className="block text-center text-sm mt-4 underline">
+              <Link href="/cart" className="block text-center text-sm mt-4 underline">
                   {t.backToCart}
-                </a>
-              </Link>
+                </Link>
             </div>
           </form>
         )}

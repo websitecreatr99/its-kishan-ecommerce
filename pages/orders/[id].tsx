@@ -329,14 +329,10 @@ const OrderPage: NextPage = () => {
             </section>
 
             <div className="flex flex-wrap gap-4 justify-center mt-8">
-              <Link href="/orders">
-                <a className="py-2 px-6 border-2 rounded-lg">{t.orders}</a>
-              </Link>
-              <Link href="/">
-                <a className="py-2 px-6 bg-palette-primary text-palette-side rounded-lg">
+              <Link href="/orders" className="py-2 px-6 border-2 rounded-lg">{t.orders}</Link>
+              <Link href="/" className="py-2 px-6 bg-palette-primary text-palette-side rounded-lg">
                   {t.continueShopping}
-                </a>
-              </Link>
+                </Link>
             </div>
           </>
         )}

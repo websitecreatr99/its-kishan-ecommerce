@@ -14,7 +14,7 @@ handler.post(async (req, res) => {
   if (user && bcrypt.compareSync(password, user.password)) {
     const isAdmin = !!user.isAdmin || isAdminEmail(user.email);
     const info = { _id: user._id, name: user.name, email: user.email, isAdmin };
-    res.send({ ...info, token: signToken(info) });
+    res.send({ ...info, token: await signToken(info) });
   } else {
     res.status(401).send({ message: "Invalid_email_or_password" });
   }

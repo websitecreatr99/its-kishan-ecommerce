@@ -13,7 +13,7 @@ const handler = apiHandler();
 // UTR, or the NEFT/RTGS/IMPS reference for bank transfers. The order then
 // waits for an admin to confirm the money arrived.
 handler.post(async (req, res) => {
-  const user = requireUser(req, res);
+  const user = await requireUser(req, res);
   if (!user) return;
   const store = await getStore();
   const order = await store.getOrder(String(req.query.id));
