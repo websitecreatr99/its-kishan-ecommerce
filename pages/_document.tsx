@@ -14,7 +14,7 @@ export default function Document() {
           crossOrigin="anonymous"
         />
         <link
-          href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;600&family=Noto+Sans+Devanagari:wght@300;400;500;600&display=swap"
           rel="stylesheet"
         />
         <link rel="shortcut icon" href="/images/zishop.ico" />

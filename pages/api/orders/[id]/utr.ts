@@ -2,6 +2,7 @@ import { getStore, DuplicateError } from "../../../../lib/db";
 import { apiHandler } from "../../../../lib/apiHandler";
 import { requireUser } from "../../../../lib/apiAuth";
 import {
+  isManualMethod,
   isValidReference,
   normalizeReference,
 } from "../../../../utilities/paymentLimits";
@@ -20,8 +21,12 @@ handler.post(async (req, res) => {
   if (!order || order.userId !== user._id) {
     return res.status(404).send({ message: "Order_not_found" });
   }
+  const method = order.paymentMethod || "upi"; // old orders: upi
+  if (!isManualMethod(method)) {
+    return res.status(409).send({ message: "Order_is_paid_online" });
+  }
   const utr = normalizeReference(req.body?.utr);
-  if (!isValidReference(order.paymentMethod || "upi", utr)) {
+  if (!isValidReference(method, utr)) {
     return res.status(400).send({ message: "Invalid_UTR" });
   }
   try {

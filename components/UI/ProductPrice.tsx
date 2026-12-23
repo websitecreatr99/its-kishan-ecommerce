@@ -1,7 +1,6 @@
 import React from "react";
 import { useLanguage } from "../../hooks/useLanguage";
 import { calculateDiscountPercentage } from "../../utilities/calculateDiscountPercentage";
-import { changeNumbersFormatEnToFa } from "../../utilities/changeNumbersFormatEnToFa";
 import {
   inrCurrencyFormat,
   CURRENCY_SYMBOL,
@@ -31,8 +30,8 @@ const ProductPrice: React.FC<Props> = ({
   const textDiscountPriceSize = isLargeSize
     ? "text-md md:text-xl"
     : "text-[12px] md:text-md";
-  const justifyContent = isInSlider && locale === "fa" ? "flex-start" : "";
-  const flexDirection = isInSlider || locale === "en" ? "row" : "row-reverse";
+  const justifyContent = "";
+  const flexDirection = "row";
 
   return (
     <div>
@@ -65,9 +64,7 @@ const ProductPrice: React.FC<Props> = ({
             <span
               className="text-green-800 dark:text-green-200 ml-1 text-[12px] inline-block"
               style={{ direction: "ltr" }}
-            >{`(-%${
-              locale === "en" ? discount : changeNumbersFormatEnToFa(discount!)
-            })`}</span>
+            >{`(-${discount}%)`}</span>
           </div>
         ) : (
           <div>

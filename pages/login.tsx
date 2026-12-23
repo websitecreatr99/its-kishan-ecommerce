@@ -7,10 +7,12 @@ import EnteringBox from "../components/entering/EnteringBox";
 import { IUser, IUserInfoRootState } from "../lib/types/user";
 import { userInfoActions } from "../store/user-slice";
 import { getError } from "../utilities/error";
+import { useLanguage } from "../hooks/useLanguage";
 import { safeRedirect } from "../utilities/safeRedirect";
 import { useEffect, useState } from "react";
 import { useSelector } from "react-redux";
 const Login: NextPage = () => {
+  const { t } = useLanguage();
   const dispatch = useDispatch();
   const router = useRouter();
   const redirectTo = safeRedirect(router.query.redirect);
@@ -34,8 +36,7 @@ const Login: NextPage = () => {
       jsCookie.set("userInfo", JSON.stringify(data));
       router.push(redirectTo);
     } catch (err: any) {
-      setErrorMessage(getError(err));
-      console.log(getError(err));
+      setErrorMessage(getError(err, t));
     }
   }
   return (

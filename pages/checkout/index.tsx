@@ -1,4 +1,5 @@
 import type { NextPage } from "next";
+import axios from "axios";
 import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/router";
@@ -12,10 +13,16 @@ import { ICartRootState } from "../../lib/types/cart";
 import { IUserInfoRootState } from "../../lib/types/user";
 import type { ShippingAddress } from "../../lib/types/order";
 import { cartActions } from "../../store/cart-slice";
+import { inrCurrencyFormat } from "../../utilities/currencyFormat";
 import { authedApi } from "../../utilities/authedApi";
 import { getError } from "../../utilities/error";
-import { paymentMethodFor } from "../../utilities/paymentLimits";
-import { changeNumbersFormatEnToFa } from "../../utilities/changeNumbersFormatEnToFa";
+import {
+  methodsFor,
+  PaymentMethod,
+  PaymentOptions,
+  paypalEstimate,
+} from "../../utilities/paymentLimits";
+import PaymentMethodPicker from "../../components/payments/PaymentMethodPicker";
 
 const SHIPPING_STORAGE_KEY = "shippingAddress";
 
@@ -39,6 +46,8 @@ const Checkout: NextPage = () => {
   const [isPlacing, setIsPlacing] = useState(false);
   const [errorMessage, setErrorMessage] = useState("");
   const [shipping, setShipping] = useState<ShippingAddress>(emptyShipping);
+  const [paymentOpts, setPaymentOpts] = useState<PaymentOptions | null>(null);
+  const [chosenMethod, setChosenMethod] = useState<PaymentMethod | null>(null);
 
   const cart = useSelector((state: ICartRootState) => state.cart);
   const userInfo = useSelector(
@@ -68,11 +77,32 @@ const Checkout: NextPage = () => {
     }
   }, [userInfo]);
 
-  // Same rule as the server: UPI up to ₹1 lakh, bank transfer above.
-  const isBankTransfer = paymentMethodFor(cart.totalAmount) === "bank_transfer";
+  useEffect(() => {
+    axios
+      .get<PaymentOptions>("/api/payments/options")
+      .then(({ data }) => setPaymentOpts(data))
+      .catch(() => setPaymentOpts(null));
+  }, []);
 
-  const formatNumber = (n: number) =>
-    locale === "en" ? n : changeNumbersFormatEnToFa(n);
+  // Same rules as the server (UPI QR up to ₹1 lakh, bank transfer above).
+  const methods = paymentOpts ? methodsFor(paymentOpts, cart.totalAmount) : [];
+  const method: PaymentMethod | null =
+    chosenMethod && methods.includes(chosenMethod) ? chosenMethod : methods[0] ?? null;
+  const usdEstimate = paymentOpts ? paypalEstimate(paymentOpts, cart.totalAmount) : null;
+  const placeLabel: Record<PaymentMethod, string> = {
+    razorpay: t.placeOrderPay,
+    paypal: t.placeOrderPaypal,
+    upi: t.placeOrder,
+    bank_transfer: t.placeOrderBank,
+  };
+  const methodNote: Record<PaymentMethod, string> = {
+    razorpay: t.razorpayCheckoutNote,
+    paypal: t.paypalCheckoutNote,
+    upi: t.upiCheckoutNote,
+    bank_transfer: t.bankCheckoutNote,
+  };
+
+  const formatNumber = (n: number) => inrCurrencyFormat(n, locale);
 
   function onFieldChange(e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) {
     setShipping((s) => ({ ...s, [e.target.name]: e.target.value }));
@@ -90,13 +120,14 @@ const Checkout: NextPage = () => {
           quantity: item.quantity,
         })),
         shipping,
+        paymentMethod: method ?? undefined,
       });
       localStorage.setItem(SHIPPING_STORAGE_KEY, JSON.stringify(shipping));
       dispatch(cartActions.clearCart());
       router.push(`/orders/${data._id}?placed=1`);
     } catch (err: any) {
       setErrorMessage(
-        err?.response?.status === 401 ? t.sessionExpired : getError(err)
+        err?.response?.status === 401 ? t.sessionExpired : getError(err, t)
       );
       setIsPlacing(false);
     }
@@ -220,24 +251,39 @@ const Checkout: NextPage = () => {
                 <ProductPrice price={cart.totalAmount} />
               </div>
 
+              <h4 className="text-sm font-medium mt-4 mb-2">{t.paymentMethod}</h4>
+              {methods.length ? (
+                <PaymentMethodPicker
+                  methods={methods}
+                  value={method}
+                  onChange={setChosenMethod}
+                  paypalEstimate={
+                    usdEstimate && paymentOpts?.paypal
+                      ? `${paymentOpts.paypal.currency} ${usdEstimate}`
+                      : null
+                  }
+                  disabled={isPlacing}
+                />
+              ) : (
+                <p className="text-sm text-palette-mute">
+                  {paymentOpts ? t.noPaymentMethods : t.loadingPayment}
+                </p>
+              )}
+
               {errorMessage ? (
                 <p className="text-rose-600 text-sm my-2">{errorMessage}</p>
               ) : null}
 
               <button
                 type="submit"
-                disabled={isPlacing}
+                disabled={isPlacing || !method}
                 className="w-full mt-4 py-3 rounded-lg bg-palette-primary text-palette-side shadow-lg disabled:opacity-60 disabled:cursor-wait"
               >
-                {isPlacing
-                  ? t.placingOrder
-                  : isBankTransfer
-                  ? t.placeOrderBank
-                  : t.placeOrder}
+                {isPlacing ? t.placingOrder : method ? placeLabel[method] : t.placeOrder}
               </button>
-              <p className="text-xs text-palette-mute mt-3">
-                {isBankTransfer ? t.bankCheckoutNote : t.upiCheckoutNote}
-              </p>
+              {method ? (
+                <p className="text-xs text-palette-mute mt-3">{methodNote[method]}</p>
+              ) : null}
               <Link href="/cart" className="block text-center text-sm mt-4 underline">
                   {t.backToCart}
                 </Link>

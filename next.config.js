@@ -3,7 +3,7 @@
 const nextConfig = {
   reactStrictMode: true,
   i18n: {
-    locales: ["en", "fa"],
+    locales: ["en", "hi"],
     defaultLocale: "en",
     localeDetection: false,
   },

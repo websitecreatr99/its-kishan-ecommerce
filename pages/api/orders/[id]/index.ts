@@ -1,27 +1,36 @@
-import { getStore } from "../../../../lib/db";
 import { apiHandler } from "../../../../lib/apiHandler";
-import { requireUser } from "../../../../lib/apiAuth";
+import { loadOrderFor } from "../../../../lib/orderAccess";
 import { buildUpiPayment } from "../../../../lib/upi";
 import { buildBankTransfer } from "../../../../lib/bank";
+import { getPaypalConfig } from "../../../../lib/paypal";
+import { paymentOptions } from "../../../../lib/payments";
+import { methodsFor, paypalEstimate } from "../../../../utilities/paymentLimits";
 
 const handler = apiHandler();
 
-// GET /api/orders/:id – order details (+ UPI or bank details while unpaid).
-// Visible to the customer who placed it and to admins.
+// GET /api/orders/:id – order details, plus what the page needs to take the
+// payment while unpaid. Visible to the customer who placed it and to admins.
 handler.get(async (req, res) => {
-  const user = await requireUser(req, res);
-  if (!user) return;
-  const order = await (await getStore()).getOrder(String(req.query.id));
-  if (!order || (order.userId !== user._id && !user.isAdmin)) {
-    return res.status(404).send({ message: "Order_not_found" });
-  }
+  const order = await loadOrderFor(req, res, { allowAdmin: true });
+  if (!order) return;
   const unpaid =
     order.status === "awaiting_payment" || order.status === "payment_submitted";
-  const isBank = order.paymentMethod === "bank_transfer"; // old orders: upi
+  const opts = paymentOptions();
+  const paypal = getPaypalConfig();
   res.send({
     order,
-    upi: unpaid && !isBank ? buildUpiPayment(order) : null,
-    bank: unpaid && isBank ? buildBankTransfer(order) : null,
+    upi: unpaid && order.paymentMethod === "upi" ? buildUpiPayment(order) : null,
+    bank:
+      unpaid && order.paymentMethod === "bank_transfer" ? buildBankTransfer(order) : null,
+    methods: order.status === "awaiting_payment" ? methodsFor(opts, order.amountTotal) : [],
+    paypal:
+      unpaid && paypal
+        ? {
+            clientId: paypal.clientId,
+            currency: paypal.currency,
+            estimate: paypalEstimate(opts, order.amountTotal),
+          }
+        : null,
   });
 });
 

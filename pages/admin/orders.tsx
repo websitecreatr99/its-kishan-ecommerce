@@ -10,6 +10,7 @@ import { IUserInfoRootState } from "../../lib/types/user";
 import type { Order, OrderStatus } from "../../lib/types/order";
 import { authedApi } from "../../utilities/authedApi";
 import { getError } from "../../utilities/error";
+import { isGatewayMethod } from "../../utilities/paymentLimits";
 import {
   CURRENCY_SYMBOL,
   inrCurrencyFormat,
@@ -28,6 +29,12 @@ type Action = "mark_paid" | "reject_payment" | "cancel";
 
 const AdminOrders: NextPage = () => {
   const { t, locale } = useLanguage();
+  const methodName: Record<string, string> = {
+    razorpay: t.methodRazorpay,
+    paypal: t.methodPaypal,
+    upi: t.methodUpi,
+    bank_transfer: t.methodBank,
+  };
   const router = useRouter();
   const [mounted, setMounted] = useState(false);
   const [orders, setOrders] = useState<Order[]>([]);
@@ -51,9 +58,9 @@ const AdminOrders: NextPage = () => {
       setOrders(data);
       setError("");
     } catch (err) {
-      setError(getError(err));
+      setError(getError(err, t));
     }
-  }, [userInfo?.token, userInfo?.isAdmin]);
+  }, [userInfo?.token, userInfo?.isAdmin, t]);
 
   useEffect(() => {
     load();
@@ -76,7 +83,7 @@ const AdminOrders: NextPage = () => {
       });
       await load();
     } catch (err) {
-      setError(getError(err));
+      setError(getError(err, t));
     }
     setBusyId("");
   }
@@ -167,11 +174,16 @@ const AdminOrders: NextPage = () => {
                   </td>
                   <td className="p-3">
                     <p className="text-xs text-palette-mute">
-                      {order.paymentMethod === "bank_transfer"
-                        ? t.methodBank
-                        : t.methodUpi}
+                      {methodName[order.paymentMethod] || t.methodUpi}
                     </p>
-                    <p className="font-mono">{order.utr || "—"}</p>
+                    <p className="font-mono break-all">
+                      {order.utr || order.gatewayPaymentId || "—"}
+                    </p>
+                    {order.chargedAmount && order.chargedAmount.currency !== "INR" ? (
+                      <p className="text-xs text-palette-mute">
+                        {order.chargedAmount.currency} {order.chargedAmount.value}
+                      </p>
+                    ) : null}
                   </td>
                   <td className="p-3">
                     <OrderStatusBadge status={order.status} />
@@ -179,7 +191,8 @@ const AdminOrders: NextPage = () => {
                   <td className="p-3">
                     <div className="flex flex-wrap gap-2">
                       {order.status === "payment_submitted" ||
-                      order.status === "awaiting_payment" ? (
+                      (order.status === "awaiting_payment" &&
+                        !isGatewayMethod(order.paymentMethod)) ? (
                         <button
                           type="button"
                           disabled={busyId === order._id}

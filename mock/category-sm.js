@@ -27,13 +27,13 @@ export const categorySmContent = [
     bgc: "houseCategory",
     imgSrc: "house-category.webp",
     categoryTitle: "houseCategoryTitle",
-    href: "/house",
+    href: "/home",
   },
   {
     bgc: "toyCategory",
     imgSrc: "toy-category.webp",
     categoryTitle: "toyCategoryTitle",
-    href: "/toy",
+    href: "/toys",
   },
   {
     bgc: "stationeryCategory",
